@@ -1,0 +1,457 @@
+[
+    {
+        "key": "overall_splatter_1",
+        "name": {
+            "ja_JP": "バトル No.1",
+            "en_US": "#1 Overall Splatter"
+        }
+    },
+    {
+        "key": "overall_splatter_2",
+        "name": {
+            "ja_JP": "バトル No.2",
+            "en_US": "#2 Overall Splatter"
+        }
+    },
+    {
+        "key": "turf_inker_1",
+        "name": {
+            "ja_JP": "塗りポイント No.1",
+            "en_US": "#1 Turf Inker"
+        }
+    },
+    {
+        "key": "turf_inker_2",
+        "name": {
+            "ja_JP": "塗りポイント No.2",
+            "en_US": "#2 Turf Inker"
+        }
+    },
+    {
+        "key": "super_jump_spot_1",
+        "name": {
+            "ja_JP": "味方のジャンプ先 No.1",
+            "en_US": "#1 Super Jump Spot"
+        }
+    },
+    {
+        "key": "super_jump_spot_2",
+        "name": {
+            "ja_JP": "味方のジャンプ先 No.2",
+            "en_US": "#2 Super Jump Spot"
+        }
+    },
+    {
+        "key": "popular_target_1",
+        "name": {
+            "ja_JP": "注目された時間 No.1",
+            "en_US": "#1 Popular Target"
+        }
+    },
+    {
+        "key": "popular_target_2",
+        "name": {
+            "ja_JP": "注目された時間 No.2",
+            "en_US": "#2 Popular Target"
+        }
+    },
+    {
+        "key": "splat_assister_1",
+        "name": {
+            "ja_JP": "アシスト数 No.1",
+            "en_US": "#1 Splat Assister"
+        }
+    },
+    {
+        "key": "splat_assister_2",
+        "name": {
+            "ja_JP": "アシスト数 No.2",
+            "en_US": "#2 Splat Assister"
+        }
+    },
+    {
+        "key": "enemy_splatter_1",
+        "name": {
+            "ja_JP": "トドメ数 No.1",
+            "en_US": "#1 Enemy Splatter"
+        }
+    },
+    {
+        "key": "enemy_splatter_2",
+        "name": {
+            "ja_JP": "トドメ数 No.2",
+            "en_US": "#2 Enemy Splatter"
+        }
+    },
+    {
+        "key": "score_booster_1",
+        "name": {
+            "ja_JP": "カウント進行 No.1",
+            "en_US": "#1 Score Booster"
+        }
+    },
+    {
+        "key": "score_booster_2",
+        "name": {
+            "ja_JP": "カウント進行 No.2",
+            "en_US": "#2 Score Booster"
+        }
+    },
+    {
+        "key": "ground_traveler_1",
+        "name": {
+            "ja_JP": "移動距離 No.1",
+            "en_US": "#1 Ground Traveler"
+        }
+    },
+    {
+        "key": "ground_traveler_2",
+        "name": {
+            "ja_JP": "移動距離 No.2",
+            "en_US": "#2 Ground Traveler"
+        }
+    },
+    {
+        "key": "ink_consumer_1",
+        "name": {
+            "ja_JP": "インク消費量 No.1",
+            "en_US": "#1 Ink Consumer"
+        }
+    },
+    {
+        "key": "ink_consumer_2",
+        "name": {
+            "ja_JP": "インク消費量 No.2",
+            "en_US": "#2 Ink Consumer"
+        }
+    },
+    {
+        "key": "damage_taker_1",
+        "name": {
+            "ja_JP": "耐えたダメージ No.1",
+            "en_US": "#1 Damage Taker"
+        }
+    },
+    {
+        "key": "damage_taker_2",
+        "name": {
+            "ja_JP": "耐えたダメージ No.2",
+            "en_US": "#2 Damage Taker"
+        }
+    },
+    {
+        "key": "splat_zone_guard_1",
+        "name": {
+            "ja_JP": "ガチエリア前線キープ No.1",
+            "en_US": "#1 Splat Zone Guard"
+        }
+    },
+    {
+        "key": "splat_zone_guard_2",
+        "name": {
+            "ja_JP": "ガチエリア前線キープ No.2",
+            "en_US": "#2 Splat Zone Guard"
+        }
+    },
+    {
+        "key": "splat_zone_inker_1",
+        "name": {
+            "ja_JP": "ガチエリア塗り No.1",
+            "en_US": "#1 Splat Zone Inker"
+        }
+    },
+    {
+        "key": "splat_zone_inker_2",
+        "name": {
+            "ja_JP": "ガチエリア塗り No.2",
+            "en_US": "#2 Splat Zone Inker"
+        }
+    },
+    {
+        "key": "splat_zone_hero_1",
+        "name": {
+            "ja_JP": "ガチエリア関与 No.1",
+            "en_US": "#1 Splat Zone Hero"
+        }
+    },
+    {
+        "key": "splat_zone_hero_2",
+        "name": {
+            "ja_JP": "ガチエリア関与 No.2",
+            "en_US": "#2 Splat Zone Hero"
+        }
+    },
+    {
+        "key": "enemy_base_inker_1",
+        "name": {
+            "ja_JP": "アウェイ塗り No.1",
+            "en_US": "#1 Enemy-Base Inker"
+        }
+    },
+    {
+        "key": "enemy_base_inker_2",
+        "name": {
+            "ja_JP": "アウェイ塗り No.2",
+            "en_US": "#2 Enemy-Base Inker"
+        }
+    },
+    {
+        "key": "home_base_inker_1",
+        "name": {
+            "ja_JP": "ホーム塗り No.1",
+            "en_US": "#1 Home-Base Inker"
+        }
+    },
+    {
+        "key": "home_base_inker_2",
+        "name": {
+            "ja_JP": "ホーム塗り No.2",
+            "en_US": "#2 Home-Base Inker"
+        }
+    },
+    {
+        "key": "base_defender_1",
+        "name": {
+            "ja_JP": "ホーム防衛 No.1",
+            "en_US": "#1 Base Defender"
+        }
+    },
+    {
+        "key": "base_defender_2",
+        "name": {
+            "ja_JP": "ホーム防衛 No.2",
+            "en_US": "#2 Base Defender"
+        }
+    },
+    {
+        "key": "checkpoint_breaker_1",
+        "name": {
+            "ja_JP": "カンモン突破 No.1",
+            "en_US": "#1 Checkpoint Breaker"
+        }
+    },
+    {
+        "key": "checkpoint_breaker_2",
+        "name": {
+            "ja_JP": "カンモン突破 No.2",
+            "en_US": "#2 Checkpoint Breaker"
+        }
+    },
+    {
+        "key": "tower_stopper_1",
+        "name": {
+            "ja_JP": "ガチヤグラブロック No.1",
+            "en_US": "#1 Tower Stopper"
+        }
+    },
+    {
+        "key": "tower_stopper_2",
+        "name": {
+            "ja_JP": "ガチヤグラブロック No.2",
+            "en_US": "#2 Tower Stopper"
+        }
+    },
+    {
+        "key": "rainmaker_stopper_1",
+        "name": {
+            "ja_JP": "ガチホコブロック No.1",
+            "en_US": "#1 Rainmaker Stopper"
+        }
+    },
+    {
+        "key": "rainmaker_stopper_2",
+        "name": {
+            "ja_JP": "ガチホコブロック No.2",
+            "en_US": "#2 Rainmaker Stopper"
+        }
+    },
+    {
+        "key": "rainmaker_carrier_1",
+        "name": {
+            "ja_JP": "ガチホコ運んだ時間 No.1",
+            "en_US": "#1 Rainmaker Carrier"
+        }
+    },
+    {
+        "key": "rainmaker_carrier_2",
+        "name": {
+            "ja_JP": "ガチホコ運んだ時間 No.2",
+            "en_US": "#2 Rainmaker Carrier"
+        }
+    },
+    {
+        "key": "clam_carrier_1",
+        "name": {
+            "ja_JP": "ガチアサリ運んだ時間 No.1",
+            "en_US": "#1 Clam Carrier"
+        }
+    },
+    {
+        "key": "clam_carrier_2",
+        "name": {
+            "ja_JP": "ガチアサリ運んだ時間 No.2",
+            "en_US": "#2 Clam Carrier"
+        }
+    },
+    {
+        "key": "clam_stopper_1",
+        "name": {
+            "ja_JP": "ガチアサリブロック No.1",
+            "en_US": "#1 Clam Stopper"
+        }
+    },
+    {
+        "key": "clam_stopper_2",
+        "name": {
+            "ja_JP": "ガチアサリブロック No.2",
+            "en_US": "#2 Clam Stopper"
+        }
+    },
+    {
+        "key": "record_score_setter",
+        "name": {
+            "ja_JP": "ベストカウント更新",
+            "en_US": "Record-Score Setter"
+        }
+    },
+    {
+        "key": "first_splat",
+        "name": {
+            "ja_JP": "ファーストスプラット",
+            "en_US": "First Splat!"
+        }
+    },
+    {
+        "key": "special_amefurashi_1",
+        "name": {
+            "ja_JP": "アメフラシ No.1",
+            "en_US": "#1 Ink Storm User"
+        }
+    },
+    {
+        "key": "special_decoy_1",
+        "name": {
+            "ja_JP": "デコイチラシ No.1",
+            "en_US": "#1 Super Chump User"
+        }
+    },
+    {
+        "key": "special_energystand_1",
+        "name": {
+            "ja_JP": "エナジースタンド No.1",
+            "en_US": "#1 Tacticooler User"
+        }
+    },
+    {
+        "key": "special_greatbarrier_1",
+        "name": {
+            "ja_JP": "グレートバリア No.1",
+            "en_US": "#1 Big Bubbler User"
+        }
+    },
+    {
+        "key": "special_hopsonar_1",
+        "name": {
+            "ja_JP": "ホップソナー No.1",
+            "en_US": "#1 Wave Breaker User"
+        }
+    },
+    {
+        "key": "special_jetpack_1",
+        "name": {
+            "ja_JP": "ジェットパック No.1",
+            "en_US": "#1 Inkjet User"
+        }
+    },
+    {
+        "key": "special_kanitank_1",
+        "name": {
+            "ja_JP": "カニタンク No.1",
+            "en_US": "#1 Crab Tank User"
+        }
+    },
+    {
+        "key": "special_kyuinki_1",
+        "name": {
+            "ja_JP": "キューインキ No.1",
+            "en_US": "#1 Ink Vac User"
+        }
+    },
+    {
+        "key": "special_megaphone51_1",
+        "name": {
+            "ja_JP": "メガホンレーザー5.1ch No.1",
+            "en_US": "#1 Killer Wail 5.1 User"
+        }
+    },
+    {
+        "key": "special_missile_1",
+        "name": {
+            "ja_JP": "マルチミサイル No.1",
+            "en_US": "#1 Tenta Missiles User"
+        }
+    },
+    {
+        "key": "special_nicedama_1",
+        "name": {
+            "ja_JP": "ナイスダマ No.1",
+            "en_US": "#1 Booyah Bomb User"
+        }
+    },
+    {
+        "key": "special_sameride_1",
+        "name": {
+            "ja_JP": "サメライド No.1",
+            "en_US": "#1 Reefslider User"
+        }
+    },
+    {
+        "key": "special_shokuwander_1",
+        "name": {
+            "ja_JP": "ショクワンダー No.1",
+            "en_US": "#1 Zipcaster User"
+        }
+    },
+    {
+        "key": "special_suminagasheet_1",
+        "name": {
+            "ja_JP": "スミナガシート No.1",
+            "en_US": "#1 Splattercolor Screen User"
+        }
+    },
+    {
+        "key": "special_teioika_1",
+        "name": {
+            "ja_JP": "テイオウイカ No.1",
+            "en_US": "#1 Kraken Royale User"
+        }
+    },
+    {
+        "key": "special_tripletornado_1",
+        "name": {
+            "ja_JP": "トリプルトルネード No.1",
+            "en_US": "#1 Triple Inkstrike User"
+        }
+    },
+    {
+        "key": "special_ultra_chakuchi_1",
+        "name": {
+            "ja_JP": "ウルトラチャクチ No.1",
+            "en_US": "#1 Triple Splashdown User"
+        }
+    },
+    {
+        "key": "special_ultrahanko_1",
+        "name": {
+            "ja_JP": "ウルトラハンコ No.1",
+            "en_US": "#1 Ultra Stamp User"
+        }
+    },
+    {
+        "key": "special_ultrashot_1",
+        "name": {
+            "ja_JP": "ウルトラショット No.1",
+            "en_US": "#1 Trizooka User"
+        }
+    }
+]

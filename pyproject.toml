@@ -1,0 +1,30 @@
+# The Python side of this project. The analyzer itself is the Rust program under rust/; Python is
+# used for the tools under tools/ (training data, model files, accuracy), and the
+# Rust program takes two things from this environment (.venv) when they are there:
+#   - the OCR model, which ships inside the rapidocr package (group "ocr-model"; README: OCR モデル);
+#   - the CUDA 12 runtime and cuDNN 9 DLLs of the pip packages nvidia-*-cu12 (README: GPU). These
+#     are installed by hand (`uv pip install ...`, the command is in the README) and are not listed
+#     here: uv.lock was last made without the network, and their entries cannot be made that way.
+#     A plain `uv sync` removes what the lock does not list: use `uv sync --inexact` to keep them.
+# Nothing here is a package to build or install: the tools are run as files
+# (`.venv\Scripts\python tools\<tool>.py`). The stage 3D models (tools/stage3d) need their own
+# environment, .venv-sfm (Python 3.12 with PyTorch, pycolmap and kornia; README: モデルの作り方).
+[project]
+name = "s3-analyzer-tools"
+version = "0.2.0"
+description = "Python environment of the s3_analyzer tools"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.5.4",                      # most tools
+    "onnx>=1.23.2",                      # tools/make_argmax_model.py
+    "opencv-python-headless>=5.0.0.93",  # tools/scan_map_open.py, tools/stage_maps.py
+    "pillow>=13.0.0",                    # tools/gear_gt.py, overtime_label.py, scoreboard_gt.py, stage_maps.py
+]
+
+[dependency-groups]
+# installed by default (tool.uv.default-groups): carries PP-OCRv6_rec_small.onnx
+ocr-model = ["rapidocr>=3.10"]
+
+[tool.uv]
+package = false
+default-groups = ["ocr-model"]

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>job test</title>
+<style>body { font: 13px/1.5 monospace; background: #111; color: #ddd; padding: 12px; } pre { white-space: pre-wrap; }</style>
+</head>
+<body>
+<p>The review page's job worker on a clip: <code>job.html?file=clips/battle.mp4[&amp;jobs=N][&amp;cpu=1]</code> (the clip is fetched as a Blob and treated as a chosen file)</p>
+<pre id="out">running…</pre>
+<script type="module">
+import * as store from "../store.js";
+const q = new URLSearchParams(location.search);
+const out = document.getElementById("out");
+const log = [];
+const say = (s) => { log.push(s); out.textContent = log.slice(-40).join("\n"); };
+window.result = { progress: [], events: [] };
+const url = new URL(q.get("file") || "clips/battle.mp4", location.href);
+const name = url.pathname.split("/").pop();
+const blob = await (await fetch(url)).blob();
+const file = new File([blob], name, { type: blob.type, lastModified: 1700000000000 });
+const id = store.recordingId(file.name, file.size, file.lastModified);
+say(`file ${name} ${(file.size / 1e6).toFixed(1)} MB id ${id} isolated ${crossOriginIsolated}`);
+const w = new Worker(new URL("../review_job.js", import.meta.url), { type: "module" });
+const t0 = performance.now();
+let lastPhase = "";
+const pending = new Map();
+let rid = 0;
+const ask = (m) => new Promise((res) => { const r = ++rid; pending.set(r, res); w.postMessage({ ...m, rid: r }); });
+w.onerror = (e) => say("worker error: " + e.message);
+w.onmessage = async (e) => {
+  const m = e.data;
+  if (m.type === "reply") { pending.get(m.rid)(m); pending.delete(m.rid); return; }
+  if (m.type === "progress") {
+    window.result.progress.push([Math.round(performance.now() - t0), m.phase, +m.part.toFixed(3)]);
+    if (m.phase !== lastPhase || Math.random() < 0.05) { lastPhase = m.phase; say(`${((performance.now() - t0) / 1000).toFixed(1)}s ${m.phase} ${(m.part * 100).toFixed(0)}% ${m.remaining != null ? "left " + m.remaining.toFixed(0) + "s" : ""} ${m.workers ? "workers " + m.workers : ""} ${m.of ? m.done + "/" + m.of : ""}`); }
+    return;
+  }
+  window.result.events.push({ at: Math.round(performance.now() - t0), ...m, summary: m.summary, stats: m.stats });
+  say(`${((performance.now() - t0) / 1000).toFixed(1)}s ${m.type} ${JSON.stringify({ ...m, type: undefined, id: undefined })}`);
+  if (m.type === "read_done" || m.type === "finished" || m.type === "positions_skipped") {
+    const r = await ask({ type: "review", id, lang: q.get("lang") || "ja" });
+    if (r.json) {
+      const rv = JSON.parse(r.json);
+      window.result.review = rv;
+      for (const b of rv.battles) say(`  #${b.view.index} ${b.view.rule_ja} / ${b.view.stage_ja} ${b.view.result} count ${b.view.count_ours}-${b.view.count_theirs} K${b.view.kills} D${b.view.deaths} SP${b.view.specials} moments ${b.moments.length} track ${b.track.length} deaths placed ${b.deaths.filter(d => d.x != null).length}/${b.deaths.length}`);
+    } else say("review: " + JSON.stringify(r));
+    window.result.record = await store.recording(id);
+  }
+  if (m.type === "finished" || m.type === "failed" || m.type === "cancelled") window.done = true;
+};
+w.postMessage({ type: "analyse", id, file, name: file.name, jobs: q.get("jobs") ? +q.get("jobs") : undefined, cpuPositions: q.get("cpu") === "1" });
+</script>
+</body>
+</html>

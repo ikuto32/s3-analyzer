@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>decode test</title>
+<style>body { font: 13px/1.5 monospace; background: #111; color: #ddd; padding: 12px; } pre { white-space: pre-wrap; }</style>
+</head>
+<body>
+<p>Demuxer + WebCodecs check: <code>decode.html?files=clips/h264.mp4,clips/av1.mkv[&amp;prefer=software|hardware]</code></p>
+<pre id="out">running…</pre>
+<script type="module">
+const q = new URLSearchParams(location.search);
+const files = (q.get("files") || "clips/h264.mp4").split(",");
+const out = document.getElementById("out");
+const results = [];
+window.results = results;
+for (const f of files) {
+  const w = new Worker(new URL("./decode_worker.js", import.meta.url), { type: "module" });
+  const r = await new Promise((res) => { w.onmessage = (e) => res(e.data); w.onerror = (e) => res({ ok: false, error: e.message }); w.postMessage({ url: new URL(f, location.href).href, opts: { prefer: q.get("prefer") } }); });
+  w.terminate();
+  results.push({ file: f, ...r });
+  out.textContent = JSON.stringify(results, null, 1);
+}
+out.textContent = "done\n" + JSON.stringify(results, null, 1);
+window.done = true;
+</script>
+</body>
+</html>

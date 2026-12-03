@@ -1,0 +1,16 @@
+# Every text file is kept with LF line endings, in the repository and in every working copy.
+# (Until 2026-11-16, 77 files had CRLF and the rest LF: a tool that rewrote one of them, such as
+# MSYS `sed -i`, turned it into LF and showed every line as changed.)
+* text=auto eol=lf
+
+# never text, whatever their first bytes look like
+*.png binary
+*.jpg binary
+*.ico binary
+*.wasm binary
+*.onnx binary
+*.mp4 binary
+*.mkv binary
+*.webm binary
+*.gz binary
+*.npy binary

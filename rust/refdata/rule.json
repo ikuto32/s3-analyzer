@@ -1,0 +1,87 @@
+[
+    {
+        "key": "nawabari",
+        "aliases": [
+            "turf_war"
+        ],
+        "name": {
+            "en_US": "Turf War",
+            "ja_JP": "ナワバリバトル"
+        },
+        "short_name": {
+            "en_US": "TW",
+            "ja_JP": "ナワバリ"
+        }
+    },
+    {
+        "key": "area",
+        "aliases": [
+            "splat_zones"
+        ],
+        "name": {
+            "en_US": "Splat Zones",
+            "ja_JP": "ガチエリア"
+        },
+        "short_name": {
+            "en_US": "SZ",
+            "ja_JP": "エリア"
+        }
+    },
+    {
+        "key": "yagura",
+        "aliases": [
+            "loft",
+            "tower_control"
+        ],
+        "name": {
+            "en_US": "Tower Control",
+            "ja_JP": "ガチヤグラ"
+        },
+        "short_name": {
+            "en_US": "TC",
+            "ja_JP": "ヤグラ"
+        }
+    },
+    {
+        "key": "hoko",
+        "aliases": [
+            "goal",
+            "rainmaker"
+        ],
+        "name": {
+            "en_US": "Rainmaker",
+            "ja_JP": "ガチホコバトル"
+        },
+        "short_name": {
+            "en_US": "RM",
+            "ja_JP": "ホコ"
+        }
+    },
+    {
+        "key": "asari",
+        "aliases": [
+            "clam",
+            "clam_blitz"
+        ],
+        "name": {
+            "en_US": "Clam Blitz",
+            "ja_JP": "ガチアサリ"
+        },
+        "short_name": {
+            "en_US": "CB",
+            "ja_JP": "アサリ"
+        }
+    },
+    {
+        "key": "tricolor",
+        "aliases": [],
+        "name": {
+            "en_US": "Tricolor Turf War",
+            "ja_JP": "トリカラバトル"
+        },
+        "short_name": {
+            "en_US": "Tri",
+            "ja_JP": "トリカラ"
+        }
+    }
+]

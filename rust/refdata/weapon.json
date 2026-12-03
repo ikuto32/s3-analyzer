@@ -1,0 +1,6611 @@
+[
+    {
+        "key": "52gal",
+        "aliases": [
+            "52_gal",
+            "50"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": ".52 Gal",
+            "ja_JP": ".52ガロン"
+        },
+        "matching_range": 13.3,
+        "main": "52gal",
+        "sub": {
+            "key": "splashshield",
+            "aliases": [],
+            "name": {
+                "en_US": "Splash Wall",
+                "ja_JP": "スプラッシュシールド"
+            }
+        },
+        "special": {
+            "key": "megaphone51",
+            "aliases": [],
+            "name": {
+                "en_US": "Killer Wail 5.1",
+                "ja_JP": "メガホンレーザー5.1ch"
+            }
+        },
+        "reskin_of": "52gal"
+    },
+    {
+        "key": "52gal_deco",
+        "aliases": [
+            "51",
+            "52_gal_deco"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": ".52 Gal Deco",
+            "ja_JP": ".52ガロンデコ"
+        },
+        "matching_range": 13.3,
+        "main": "52gal",
+        "sub": {
+            "key": "curlingbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Curling Bomb",
+                "ja_JP": "カーリングボム"
+            }
+        },
+        "special": {
+            "key": "suminagasheet",
+            "aliases": [],
+            "name": {
+                "en_US": "Splattercolor Screen",
+                "ja_JP": "スミナガシート"
+            }
+        },
+        "reskin_of": "52gal_deco"
+    },
+    {
+        "key": "96gal",
+        "aliases": [
+            "96_gal",
+            "80"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": ".96 Gal",
+            "ja_JP": ".96ガロン"
+        },
+        "matching_range": 18,
+        "main": "96gal",
+        "sub": {
+            "key": "sprinkler",
+            "aliases": [],
+            "name": {
+                "en_US": "Sprinkler",
+                "ja_JP": "スプリンクラー"
+            }
+        },
+        "special": {
+            "key": "kyuinki",
+            "aliases": [],
+            "name": {
+                "en_US": "Ink Vac",
+                "ja_JP": "キューインキ"
+            }
+        },
+        "reskin_of": "96gal"
+    },
+    {
+        "key": "96gal_deco",
+        "aliases": [
+            "96_gal_deco",
+            "81"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": ".96 Gal Deco",
+            "ja_JP": ".96ガロンデコ"
+        },
+        "matching_range": 18,
+        "main": "96gal",
+        "sub": {
+            "key": "splashshield",
+            "aliases": [],
+            "name": {
+                "en_US": "Splash Wall",
+                "ja_JP": "スプラッシュシールド"
+            }
+        },
+        "special": {
+            "key": "teioika",
+            "aliases": [],
+            "name": {
+                "en_US": "Kraken Royale",
+                "ja_JP": "テイオウイカ"
+            }
+        },
+        "reskin_of": "96gal_deco"
+    },
+    {
+        "key": "96gal_sou",
+        "aliases": [
+            "82",
+            "clawz_96_gal"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "Clawz .96 Gal",
+            "ja_JP": ".96ガロン爪"
+        },
+        "matching_range": 18,
+        "main": "96gal",
+        "sub": {
+            "key": "linemarker",
+            "aliases": [],
+            "name": {
+                "en_US": "Angle Shooter",
+                "ja_JP": "ラインマーカー"
+            }
+        },
+        "special": {
+            "key": "energystand",
+            "aliases": [],
+            "name": {
+                "en_US": "Tacticooler",
+                "ja_JP": "エナジースタンド"
+            }
+        },
+        "reskin_of": "96gal_sou"
+    },
+    {
+        "key": "bold",
+        "aliases": [
+            "sploosh_o_matic",
+            "0"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "Sploosh-o-matic",
+            "ja_JP": "ボールドマーカー"
+        },
+        "matching_range": 8.2,
+        "main": "bold",
+        "sub": {
+            "key": "curlingbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Curling Bomb",
+                "ja_JP": "カーリングボム"
+            }
+        },
+        "special": {
+            "key": "ultrahanko",
+            "aliases": [],
+            "name": {
+                "en_US": "Ultra Stamp",
+                "ja_JP": "ウルトラハンコ"
+            }
+        },
+        "reskin_of": "bold"
+    },
+    {
+        "key": "bold_neo",
+        "aliases": [
+            "1",
+            "neo_sploosh_o_matic"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "Neo Sploosh-o-matic",
+            "ja_JP": "ボールドマーカーネオ"
+        },
+        "matching_range": 8.2,
+        "main": "bold",
+        "sub": {
+            "key": "jumpbeacon",
+            "aliases": [],
+            "name": {
+                "en_US": "Squid Beakon",
+                "ja_JP": "ジャンプビーコン"
+            }
+        },
+        "special": {
+            "key": "megaphone51",
+            "aliases": [],
+            "name": {
+                "en_US": "Killer Wail 5.1",
+                "ja_JP": "メガホンレーザー5.1ch"
+            }
+        },
+        "reskin_of": "bold_neo"
+    },
+    {
+        "key": "bottlegeyser",
+        "aliases": [
+            "squeezer",
+            "400"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "Squeezer",
+            "ja_JP": "ボトルガイザー"
+        },
+        "matching_range": 20,
+        "main": "bottlegeyser",
+        "sub": {
+            "key": "splashshield",
+            "aliases": [],
+            "name": {
+                "en_US": "Splash Wall",
+                "ja_JP": "スプラッシュシールド"
+            }
+        },
+        "special": {
+            "key": "ultrashot",
+            "aliases": [],
+            "name": {
+                "en_US": "Trizooka",
+                "ja_JP": "ウルトラショット"
+            }
+        },
+        "reskin_of": "bottlegeyser"
+    },
+    {
+        "key": "bottlegeyser_foil",
+        "aliases": [
+            "401",
+            "foil_squeezer"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "Foil Squeezer",
+            "ja_JP": "ボトルガイザーフォイル"
+        },
+        "matching_range": 20,
+        "main": "bottlegeyser",
+        "sub": {
+            "key": "robotbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Autobomb",
+                "ja_JP": "ロボットボム"
+            }
+        },
+        "special": {
+            "key": "suminagasheet",
+            "aliases": [],
+            "name": {
+                "en_US": "Splattercolor Screen",
+                "ja_JP": "スミナガシート"
+            }
+        },
+        "reskin_of": "bottlegeyser_foil"
+    },
+    {
+        "key": "heroshooter_replica",
+        "aliases": [
+            "hero_shot_replica",
+            "45"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "Hero Shot Replica",
+            "ja_JP": "ヒーローシューター レプリカ"
+        },
+        "matching_range": 12.9,
+        "main": "sshooter",
+        "sub": {
+            "key": "kyubanbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Suction Bomb",
+                "ja_JP": "キューバンボム"
+            }
+        },
+        "special": {
+            "key": "ultrashot",
+            "aliases": [],
+            "name": {
+                "en_US": "Trizooka",
+                "ja_JP": "ウルトラショット"
+            }
+        },
+        "reskin_of": "sshooter"
+    },
+    {
+        "key": "jetsweeper",
+        "aliases": [
+            "jet_squelcher",
+            "90"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "Jet Squelcher",
+            "ja_JP": "ジェットスイーパー"
+        },
+        "matching_range": 22.5,
+        "main": "jetsweeper",
+        "sub": {
+            "key": "linemarker",
+            "aliases": [],
+            "name": {
+                "en_US": "Angle Shooter",
+                "ja_JP": "ラインマーカー"
+            }
+        },
+        "special": {
+            "key": "kyuinki",
+            "aliases": [],
+            "name": {
+                "en_US": "Ink Vac",
+                "ja_JP": "キューインキ"
+            }
+        },
+        "reskin_of": "jetsweeper"
+    },
+    {
+        "key": "jetsweeper_cobr",
+        "aliases": [
+            "92",
+            "jet_squelcher_cob_r"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "Jet Squelcher COB-R",
+            "ja_JP": "ジェットスイーパーCOBR"
+        },
+        "matching_range": 22.5,
+        "main": "jetsweeper",
+        "sub": {
+            "key": "quickbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Burst Bomb",
+                "ja_JP": "クイックボム"
+            }
+        },
+        "special": {
+            "key": "ultra_chakuchi",
+            "aliases": [],
+            "name": {
+                "en_US": "Triple Splashdown",
+                "ja_JP": "ウルトラチャクチ"
+            }
+        },
+        "reskin_of": "jetsweeper_cobr"
+    },
+    {
+        "key": "jetsweeper_custom",
+        "aliases": [
+            "91",
+            "custom_jet_squelcher"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "Custom Jet Squelcher",
+            "ja_JP": "ジェットスイーパーカスタム"
+        },
+        "matching_range": 22.5,
+        "main": "jetsweeper",
+        "sub": {
+            "key": "poisonmist",
+            "aliases": [],
+            "name": {
+                "en_US": "Toxic Mist",
+                "ja_JP": "ポイズンミスト"
+            }
+        },
+        "special": {
+            "key": "amefurashi",
+            "aliases": [],
+            "name": {
+                "en_US": "Ink Storm",
+                "ja_JP": "アメフラシ"
+            }
+        },
+        "reskin_of": "jetsweeper_custom"
+    },
+    {
+        "key": "momiji",
+        "aliases": [
+            "11",
+            "custom_splattershot_jr"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "Custom Splattershot Jr.",
+            "ja_JP": "もみじシューター"
+        },
+        "matching_range": 11.3,
+        "main": "wakaba",
+        "sub": {
+            "key": "torpedo",
+            "aliases": [],
+            "name": {
+                "en_US": "Torpedo",
+                "ja_JP": "トーピード"
+            }
+        },
+        "special": {
+            "key": "hopsonar",
+            "aliases": [],
+            "name": {
+                "en_US": "Wave Breaker",
+                "ja_JP": "ホップソナー"
+            }
+        },
+        "reskin_of": "momiji"
+    },
+    {
+        "key": "nzap85",
+        "aliases": [
+            "n_zap_85",
+            "60"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "N-ZAP '85",
+            "ja_JP": "N-ZAP85"
+        },
+        "matching_range": 12.5,
+        "main": "nzap85",
+        "sub": {
+            "key": "kyubanbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Suction Bomb",
+                "ja_JP": "キューバンボム"
+            }
+        },
+        "special": {
+            "key": "energystand",
+            "aliases": [],
+            "name": {
+                "en_US": "Tacticooler",
+                "ja_JP": "エナジースタンド"
+            }
+        },
+        "reskin_of": "nzap85"
+    },
+    {
+        "key": "nzap89",
+        "aliases": [
+            "61",
+            "n_zap_89"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "N-ZAP '89",
+            "ja_JP": "N-ZAP89"
+        },
+        "matching_range": 12.5,
+        "main": "nzap85",
+        "sub": {
+            "key": "robotbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Autobomb",
+                "ja_JP": "ロボットボム"
+            }
+        },
+        "special": {
+            "key": "decoy",
+            "aliases": [],
+            "name": {
+                "en_US": "Super Chump",
+                "ja_JP": "デコイチラシ"
+            }
+        },
+        "reskin_of": "nzap89"
+    },
+    {
+        "key": "octoshooter_replica",
+        "aliases": [
+            "46",
+            "octo_shot_replica"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "Octo Shot Replica",
+            "ja_JP": "オクタシューター レプリカ"
+        },
+        "matching_range": 12.9,
+        "main": "sshooter",
+        "sub": {
+            "key": "splashbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Splat Bomb",
+                "ja_JP": "スプラッシュボム"
+            }
+        },
+        "special": {
+            "key": "tripletornado",
+            "aliases": [],
+            "name": {
+                "en_US": "Triple Inkstrike",
+                "ja_JP": "トリプルトルネード"
+            }
+        },
+        "reskin_of": "sshooter_collabo"
+    },
+    {
+        "key": "order_shooter_replica",
+        "aliases": [
+            "47",
+            "order_shot_replica"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "Order Shot Replica",
+            "ja_JP": "オーダーシューター レプリカ"
+        },
+        "matching_range": 12.9,
+        "main": "sshooter",
+        "sub": {
+            "key": "kyubanbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Suction Bomb",
+                "ja_JP": "キューバンボム"
+            }
+        },
+        "special": {
+            "key": "ultrashot",
+            "aliases": [],
+            "name": {
+                "en_US": "Trizooka",
+                "ja_JP": "ウルトラショット"
+            }
+        },
+        "reskin_of": "sshooter"
+    },
+    {
+        "key": "petshooter_replica",
+        "aliases": [
+            "48",
+            "plastic_bottle_shot_replica"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "Plastic-Bottle Shot Replica",
+            "ja_JP": "PETシューター レプリカ"
+        },
+        "matching_range": 12.9,
+        "main": "sshooter",
+        "sub": {
+            "key": "splashbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Splat Bomb",
+                "ja_JP": "スプラッシュボム"
+            }
+        },
+        "special": {
+            "key": "tripletornado",
+            "aliases": [],
+            "name": {
+                "en_US": "Triple Inkstrike",
+                "ja_JP": "トリプルトルネード"
+            }
+        },
+        "reskin_of": "sshooter_collabo"
+    },
+    {
+        "key": "prime",
+        "aliases": [
+            "splattershot_pro",
+            "70"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "Splattershot Pro",
+            "ja_JP": "プライムシューター"
+        },
+        "matching_range": 17,
+        "main": "prime",
+        "sub": {
+            "key": "linemarker",
+            "aliases": [],
+            "name": {
+                "en_US": "Angle Shooter",
+                "ja_JP": "ラインマーカー"
+            }
+        },
+        "special": {
+            "key": "kanitank",
+            "aliases": [],
+            "name": {
+                "en_US": "Crab Tank",
+                "ja_JP": "カニタンク"
+            }
+        },
+        "reskin_of": "prime"
+    },
+    {
+        "key": "prime_collabo",
+        "aliases": [
+            "71",
+            "forge_splattershot_pro"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "Forge Splattershot Pro",
+            "ja_JP": "プライムシューターコラボ"
+        },
+        "matching_range": 17,
+        "main": "prime",
+        "sub": {
+            "key": "kyubanbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Suction Bomb",
+                "ja_JP": "キューバンボム"
+            }
+        },
+        "special": {
+            "key": "nicedama",
+            "aliases": [],
+            "name": {
+                "en_US": "Booyah Bomb",
+                "ja_JP": "ナイスダマ"
+            }
+        },
+        "reskin_of": "prime_collabo"
+    },
+    {
+        "key": "prime_frzn",
+        "aliases": [
+            "72",
+            "splattershot_pro_frz_n"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "Splattershot Pro FRZ-N",
+            "ja_JP": "プライムシューターFRZN"
+        },
+        "matching_range": 17,
+        "main": "prime",
+        "sub": {
+            "key": "splashbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Splat Bomb",
+                "ja_JP": "スプラッシュボム"
+            }
+        },
+        "special": {
+            "key": "missile",
+            "aliases": [],
+            "name": {
+                "en_US": "Tenta Missiles",
+                "ja_JP": "マルチミサイル"
+            }
+        },
+        "reskin_of": "prime_frzn"
+    },
+    {
+        "key": "promodeler_mg",
+        "aliases": [
+            "aerospray_mg",
+            "30"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "Aerospray MG",
+            "ja_JP": "プロモデラーMG"
+        },
+        "matching_range": 11.3,
+        "main": "promodeler_mg",
+        "sub": {
+            "key": "tansanbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Fizzy Bomb",
+                "ja_JP": "タンサンボム"
+            }
+        },
+        "special": {
+            "key": "sameride",
+            "aliases": [],
+            "name": {
+                "en_US": "Reefslider",
+                "ja_JP": "サメライド"
+            }
+        },
+        "reskin_of": "promodeler_mg"
+    },
+    {
+        "key": "promodeler_rg",
+        "aliases": [
+            "31",
+            "aerospray_rg"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "Aerospray RG",
+            "ja_JP": "プロモデラーRG"
+        },
+        "matching_range": 11.3,
+        "main": "promodeler_mg",
+        "sub": {
+            "key": "sprinkler",
+            "aliases": [],
+            "name": {
+                "en_US": "Sprinkler",
+                "ja_JP": "スプリンクラー"
+            }
+        },
+        "special": {
+            "key": "nicedama",
+            "aliases": [],
+            "name": {
+                "en_US": "Booyah Bomb",
+                "ja_JP": "ナイスダマ"
+            }
+        },
+        "reskin_of": "promodeler_rg"
+    },
+    {
+        "key": "promodeler_sai",
+        "aliases": [
+            "32",
+            "colorz_aerospray"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "Colorz Aerospray",
+            "ja_JP": "プロモデラー彩"
+        },
+        "matching_range": 11.3,
+        "main": "promodeler_mg",
+        "sub": {
+            "key": "quickbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Burst Bomb",
+                "ja_JP": "クイックボム"
+            }
+        },
+        "special": {
+            "key": "suminagasheet",
+            "aliases": [],
+            "name": {
+                "en_US": "Splattercolor Screen",
+                "ja_JP": "スミナガシート"
+            }
+        },
+        "reskin_of": "promodeler_sai"
+    },
+    {
+        "key": "sharp",
+        "aliases": [
+            "splash_o_matic",
+            "20"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "Splash-o-matic",
+            "ja_JP": "シャープマーカー"
+        },
+        "matching_range": 12.1,
+        "main": "sharp",
+        "sub": {
+            "key": "quickbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Burst Bomb",
+                "ja_JP": "クイックボム"
+            }
+        },
+        "special": {
+            "key": "kanitank",
+            "aliases": [],
+            "name": {
+                "en_US": "Crab Tank",
+                "ja_JP": "カニタンク"
+            }
+        },
+        "reskin_of": "sharp"
+    },
+    {
+        "key": "sharp_geck",
+        "aliases": [
+            "22",
+            "splash_o_matic_gck_o"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "Splash-o-matic GCK-O",
+            "ja_JP": "シャープマーカーGECK"
+        },
+        "matching_range": 12.1,
+        "main": "sharp",
+        "sub": {
+            "key": "poisonmist",
+            "aliases": [],
+            "name": {
+                "en_US": "Toxic Mist",
+                "ja_JP": "ポイズンミスト"
+            }
+        },
+        "special": {
+            "key": "amefurashi",
+            "aliases": [],
+            "name": {
+                "en_US": "Ink Storm",
+                "ja_JP": "アメフラシ"
+            }
+        },
+        "reskin_of": "sharp_geck"
+    },
+    {
+        "key": "sharp_neo",
+        "aliases": [
+            "21",
+            "neo_splash_o_matic"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "Neo Splash-o-matic",
+            "ja_JP": "シャープマーカーネオ"
+        },
+        "matching_range": 12.1,
+        "main": "sharp",
+        "sub": {
+            "key": "kyubanbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Suction Bomb",
+                "ja_JP": "キューバンボム"
+            }
+        },
+        "special": {
+            "key": "tripletornado",
+            "aliases": [],
+            "name": {
+                "en_US": "Triple Inkstrike",
+                "ja_JP": "トリプルトルネード"
+            }
+        },
+        "reskin_of": "sharp_neo"
+    },
+    {
+        "key": "spaceshooter",
+        "aliases": [
+            "splattershot_nova",
+            "100"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "Splattershot Nova",
+            "ja_JP": "スペースシューター"
+        },
+        "matching_range": 16,
+        "main": "spaceshooter",
+        "sub": {
+            "key": "pointsensor",
+            "aliases": [],
+            "name": {
+                "en_US": "Point Sensor",
+                "ja_JP": "ポイントセンサー"
+            }
+        },
+        "special": {
+            "key": "megaphone51",
+            "aliases": [],
+            "name": {
+                "en_US": "Killer Wail 5.1",
+                "ja_JP": "メガホンレーザー5.1ch"
+            }
+        },
+        "reskin_of": "spaceshooter"
+    },
+    {
+        "key": "spaceshooter_collabo",
+        "aliases": [
+            "101",
+            "annaki_splattershot_nova"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "Annaki Splattershot Nova",
+            "ja_JP": "スペースシューターコラボ"
+        },
+        "matching_range": 16,
+        "main": "spaceshooter",
+        "sub": {
+            "key": "trap",
+            "aliases": [],
+            "name": {
+                "en_US": "Ink Mine",
+                "ja_JP": "トラップ"
+            }
+        },
+        "special": {
+            "key": "jetpack",
+            "aliases": [],
+            "name": {
+                "en_US": "Inkjet",
+                "ja_JP": "ジェットパック"
+            }
+        },
+        "reskin_of": "spaceshooter_collabo"
+    },
+    {
+        "key": "sshooter",
+        "aliases": [
+            "splattershot",
+            "40"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "Splattershot",
+            "ja_JP": "スプラシューター"
+        },
+        "matching_range": 12.9,
+        "main": "sshooter",
+        "sub": {
+            "key": "kyubanbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Suction Bomb",
+                "ja_JP": "キューバンボム"
+            }
+        },
+        "special": {
+            "key": "ultrashot",
+            "aliases": [],
+            "name": {
+                "en_US": "Trizooka",
+                "ja_JP": "ウルトラショット"
+            }
+        },
+        "reskin_of": "sshooter"
+    },
+    {
+        "key": "sshooter_collabo",
+        "aliases": [
+            "41",
+            "tentatek_splattershot"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "Tentatek Splattershot",
+            "ja_JP": "スプラシューターコラボ"
+        },
+        "matching_range": 12.9,
+        "main": "sshooter",
+        "sub": {
+            "key": "splashbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Splat Bomb",
+                "ja_JP": "スプラッシュボム"
+            }
+        },
+        "special": {
+            "key": "tripletornado",
+            "aliases": [],
+            "name": {
+                "en_US": "Triple Inkstrike",
+                "ja_JP": "トリプルトルネード"
+            }
+        },
+        "reskin_of": "sshooter_collabo"
+    },
+    {
+        "key": "sshooter_kou",
+        "aliases": [
+            "42",
+            "glamorz_splattershot"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "Glamorz Splattershot",
+            "ja_JP": "スプラシューター煌"
+        },
+        "matching_range": 12.9,
+        "main": "sshooter",
+        "sub": {
+            "key": "quickbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Burst Bomb",
+                "ja_JP": "クイックボム"
+            }
+        },
+        "special": {
+            "key": "teioika",
+            "aliases": [],
+            "name": {
+                "en_US": "Kraken Royale",
+                "ja_JP": "テイオウイカ"
+            }
+        },
+        "reskin_of": "sshooter_kou"
+    },
+    {
+        "key": "wakaba",
+        "aliases": [
+            "splattershot_jr",
+            "10"
+        ],
+        "type": {
+            "key": "shooter",
+            "aliases": [],
+            "name": {
+                "en_US": "Shooters",
+                "ja_JP": "シューター"
+            }
+        },
+        "name": {
+            "en_US": "Splattershot Jr.",
+            "ja_JP": "わかばシューター"
+        },
+        "matching_range": 11.3,
+        "main": "wakaba",
+        "sub": {
+            "key": "splashbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Splat Bomb",
+                "ja_JP": "スプラッシュボム"
+            }
+        },
+        "special": {
+            "key": "greatbarrier",
+            "aliases": [],
+            "name": {
+                "en_US": "Big Bubbler",
+                "ja_JP": "グレートバリア"
+            }
+        },
+        "reskin_of": "wakaba"
+    },
+    {
+        "key": "clashblaster",
+        "aliases": [
+            "clash_blaster",
+            "230"
+        ],
+        "type": {
+            "key": "blaster",
+            "aliases": [],
+            "name": {
+                "en_US": "Blasters",
+                "ja_JP": "ブラスター"
+            }
+        },
+        "name": {
+            "en_US": "Clash Blaster",
+            "ja_JP": "クラッシュブラスター"
+        },
+        "matching_range": 11,
+        "main": "clashblaster",
+        "sub": {
+            "key": "splashbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Splat Bomb",
+                "ja_JP": "スプラッシュボム"
+            }
+        },
+        "special": {
+            "key": "ultrashot",
+            "aliases": [],
+            "name": {
+                "en_US": "Trizooka",
+                "ja_JP": "ウルトラショット"
+            }
+        },
+        "reskin_of": "clashblaster"
+    },
+    {
+        "key": "clashblaster_neo",
+        "aliases": [
+            "231",
+            "clash_blaster_neo"
+        ],
+        "type": {
+            "key": "blaster",
+            "aliases": [],
+            "name": {
+                "en_US": "Blasters",
+                "ja_JP": "ブラスター"
+            }
+        },
+        "name": {
+            "en_US": "Clash Blaster Neo",
+            "ja_JP": "クラッシュブラスターネオ"
+        },
+        "matching_range": 11,
+        "main": "clashblaster",
+        "sub": {
+            "key": "curlingbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Curling Bomb",
+                "ja_JP": "カーリングボム"
+            }
+        },
+        "special": {
+            "key": "decoy",
+            "aliases": [],
+            "name": {
+                "en_US": "Super Chump",
+                "ja_JP": "デコイチラシ"
+            }
+        },
+        "reskin_of": "clashblaster_neo"
+    },
+    {
+        "key": "hotblaster",
+        "aliases": [
+            "blaster",
+            "210"
+        ],
+        "type": {
+            "key": "blaster",
+            "aliases": [],
+            "name": {
+                "en_US": "Blasters",
+                "ja_JP": "ブラスター"
+            }
+        },
+        "name": {
+            "en_US": "Blaster",
+            "ja_JP": "ホットブラスター"
+        },
+        "matching_range": 13.3,
+        "main": "hotblaster",
+        "sub": {
+            "key": "robotbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Autobomb",
+                "ja_JP": "ロボットボム"
+            }
+        },
+        "special": {
+            "key": "greatbarrier",
+            "aliases": [],
+            "name": {
+                "en_US": "Big Bubbler",
+                "ja_JP": "グレートバリア"
+            }
+        },
+        "reskin_of": "hotblaster"
+    },
+    {
+        "key": "hotblaster_custom",
+        "aliases": [
+            "211",
+            "custom_blaster"
+        ],
+        "type": {
+            "key": "blaster",
+            "aliases": [],
+            "name": {
+                "en_US": "Blasters",
+                "ja_JP": "ブラスター"
+            }
+        },
+        "name": {
+            "en_US": "Custom Blaster",
+            "ja_JP": "ホットブラスターカスタム"
+        },
+        "matching_range": 13.3,
+        "main": "hotblaster",
+        "sub": {
+            "key": "pointsensor",
+            "aliases": [],
+            "name": {
+                "en_US": "Point Sensor",
+                "ja_JP": "ポイントセンサー"
+            }
+        },
+        "special": {
+            "key": "ultra_chakuchi",
+            "aliases": [],
+            "name": {
+                "en_US": "Triple Splashdown",
+                "ja_JP": "ウルトラチャクチ"
+            }
+        },
+        "reskin_of": "hotblaster_custom"
+    },
+    {
+        "key": "hotblaster_en",
+        "aliases": [
+            "212",
+            "gleamz_blaster"
+        ],
+        "type": {
+            "key": "blaster",
+            "aliases": [],
+            "name": {
+                "en_US": "Blasters",
+                "ja_JP": "ブラスター"
+            }
+        },
+        "name": {
+            "en_US": "Gleamz Blaster",
+            "ja_JP": "ホットブラスター艶"
+        },
+        "matching_range": 13.3,
+        "main": "hotblaster",
+        "sub": {
+            "key": "jumpbeacon",
+            "aliases": [],
+            "name": {
+                "en_US": "Squid Beakon",
+                "ja_JP": "ジャンプビーコン"
+            }
+        },
+        "special": {
+            "key": "kanitank",
+            "aliases": [],
+            "name": {
+                "en_US": "Crab Tank",
+                "ja_JP": "カニタンク"
+            }
+        },
+        "reskin_of": "hotblaster_en"
+    },
+    {
+        "key": "longblaster",
+        "aliases": [
+            "range_blaster",
+            "220"
+        ],
+        "type": {
+            "key": "blaster",
+            "aliases": [],
+            "name": {
+                "en_US": "Blasters",
+                "ja_JP": "ブラスター"
+            }
+        },
+        "name": {
+            "en_US": "Range Blaster",
+            "ja_JP": "ロングブラスター"
+        },
+        "matching_range": 17,
+        "main": "longblaster",
+        "sub": {
+            "key": "kyubanbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Suction Bomb",
+                "ja_JP": "キューバンボム"
+            }
+        },
+        "special": {
+            "key": "hopsonar",
+            "aliases": [],
+            "name": {
+                "en_US": "Wave Breaker",
+                "ja_JP": "ホップソナー"
+            }
+        },
+        "reskin_of": "longblaster"
+    },
+    {
+        "key": "longblaster_custom",
+        "aliases": [
+            "221",
+            "custom_range_blaster"
+        ],
+        "type": {
+            "key": "blaster",
+            "aliases": [],
+            "name": {
+                "en_US": "Blasters",
+                "ja_JP": "ブラスター"
+            }
+        },
+        "name": {
+            "en_US": "Custom Range Blaster",
+            "ja_JP": "ロングブラスターカスタム"
+        },
+        "matching_range": 17,
+        "main": "longblaster",
+        "sub": {
+            "key": "splashbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Splat Bomb",
+                "ja_JP": "スプラッシュボム"
+            }
+        },
+        "special": {
+            "key": "teioika",
+            "aliases": [],
+            "name": {
+                "en_US": "Kraken Royale",
+                "ja_JP": "テイオウイカ"
+            }
+        },
+        "reskin_of": "longblaster_custom"
+    },
+    {
+        "key": "nova",
+        "aliases": [
+            "luna_blaster",
+            "200"
+        ],
+        "type": {
+            "key": "blaster",
+            "aliases": [],
+            "name": {
+                "en_US": "Blasters",
+                "ja_JP": "ブラスター"
+            }
+        },
+        "name": {
+            "en_US": "Luna Blaster",
+            "ja_JP": "ノヴァブラスター"
+        },
+        "matching_range": 11.2,
+        "main": "nova",
+        "sub": {
+            "key": "splashbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Splat Bomb",
+                "ja_JP": "スプラッシュボム"
+            }
+        },
+        "special": {
+            "key": "shokuwander",
+            "aliases": [],
+            "name": {
+                "en_US": "Zipcaster",
+                "ja_JP": "ショクワンダー"
+            }
+        },
+        "reskin_of": "nova"
+    },
+    {
+        "key": "nova_neo",
+        "aliases": [
+            "201",
+            "luna_blaster_neo"
+        ],
+        "type": {
+            "key": "blaster",
+            "aliases": [],
+            "name": {
+                "en_US": "Blasters",
+                "ja_JP": "ブラスター"
+            }
+        },
+        "name": {
+            "en_US": "Luna Blaster Neo",
+            "ja_JP": "ノヴァブラスターネオ"
+        },
+        "matching_range": 11.2,
+        "main": "nova",
+        "sub": {
+            "key": "tansanbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Fizzy Bomb",
+                "ja_JP": "タンサンボム"
+            }
+        },
+        "special": {
+            "key": "ultrahanko",
+            "aliases": [],
+            "name": {
+                "en_US": "Ultra Stamp",
+                "ja_JP": "ウルトラハンコ"
+            }
+        },
+        "reskin_of": "nova_neo"
+    },
+    {
+        "key": "order_blaster_replica",
+        "aliases": [
+            "205"
+        ],
+        "type": {
+            "key": "blaster",
+            "aliases": [],
+            "name": {
+                "en_US": "Blasters",
+                "ja_JP": "ブラスター"
+            }
+        },
+        "name": {
+            "en_US": "Order Blaster Replica",
+            "ja_JP": "オーダーブラスター レプリカ"
+        },
+        "matching_range": 11.2,
+        "main": "nova",
+        "sub": {
+            "key": "splashbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Splat Bomb",
+                "ja_JP": "スプラッシュボム"
+            }
+        },
+        "special": {
+            "key": "shokuwander",
+            "aliases": [],
+            "name": {
+                "en_US": "Zipcaster",
+                "ja_JP": "ショクワンダー"
+            }
+        },
+        "reskin_of": "nova"
+    },
+    {
+        "key": "rapid",
+        "aliases": [
+            "rapid_blaster",
+            "240"
+        ],
+        "type": {
+            "key": "blaster",
+            "aliases": [],
+            "name": {
+                "en_US": "Blasters",
+                "ja_JP": "ブラスター"
+            }
+        },
+        "name": {
+            "en_US": "Rapid Blaster",
+            "ja_JP": "ラピッドブラスター"
+        },
+        "matching_range": 16.7,
+        "main": "rapid",
+        "sub": {
+            "key": "trap",
+            "aliases": [],
+            "name": {
+                "en_US": "Ink Mine",
+                "ja_JP": "トラップ"
+            }
+        },
+        "special": {
+            "key": "tripletornado",
+            "aliases": [],
+            "name": {
+                "en_US": "Triple Inkstrike",
+                "ja_JP": "トリプルトルネード"
+            }
+        },
+        "reskin_of": "rapid"
+    },
+    {
+        "key": "rapid_deco",
+        "aliases": [
+            "241",
+            "rapid_blaster_deco"
+        ],
+        "type": {
+            "key": "blaster",
+            "aliases": [],
+            "name": {
+                "en_US": "Blasters",
+                "ja_JP": "ブラスター"
+            }
+        },
+        "name": {
+            "en_US": "Rapid Blaster Deco",
+            "ja_JP": "ラピッドブラスターデコ"
+        },
+        "matching_range": 16.7,
+        "main": "rapid",
+        "sub": {
+            "key": "torpedo",
+            "aliases": [],
+            "name": {
+                "en_US": "Torpedo",
+                "ja_JP": "トーピード"
+            }
+        },
+        "special": {
+            "key": "jetpack",
+            "aliases": [],
+            "name": {
+                "en_US": "Inkjet",
+                "ja_JP": "ジェットパック"
+            }
+        },
+        "reskin_of": "rapid_deco"
+    },
+    {
+        "key": "rapid_elite",
+        "aliases": [
+            "rapid_blaster_pro",
+            "250"
+        ],
+        "type": {
+            "key": "blaster",
+            "aliases": [],
+            "name": {
+                "en_US": "Blasters",
+                "ja_JP": "ブラスター"
+            }
+        },
+        "name": {
+            "en_US": "Rapid Blaster Pro",
+            "ja_JP": "Rブラスターエリート"
+        },
+        "matching_range": 19.2,
+        "main": "rapid_elite",
+        "sub": {
+            "key": "poisonmist",
+            "aliases": [],
+            "name": {
+                "en_US": "Toxic Mist",
+                "ja_JP": "ポイズンミスト"
+            }
+        },
+        "special": {
+            "key": "kyuinki",
+            "aliases": [],
+            "name": {
+                "en_US": "Ink Vac",
+                "ja_JP": "キューインキ"
+            }
+        },
+        "reskin_of": "rapid_elite"
+    },
+    {
+        "key": "rapid_elite_deco",
+        "aliases": [
+            "251",
+            "rapid_blaster_pro_deco"
+        ],
+        "type": {
+            "key": "blaster",
+            "aliases": [],
+            "name": {
+                "en_US": "Blasters",
+                "ja_JP": "ブラスター"
+            }
+        },
+        "name": {
+            "en_US": "Rapid Blaster Pro Deco",
+            "ja_JP": "Rブラスターエリートデコ"
+        },
+        "matching_range": 19.2,
+        "main": "rapid_elite",
+        "sub": {
+            "key": "linemarker",
+            "aliases": [],
+            "name": {
+                "en_US": "Angle Shooter",
+                "ja_JP": "ラインマーカー"
+            }
+        },
+        "special": {
+            "key": "megaphone51",
+            "aliases": [],
+            "name": {
+                "en_US": "Killer Wail 5.1",
+                "ja_JP": "メガホンレーザー5.1ch"
+            }
+        },
+        "reskin_of": "rapid_elite_deco"
+    },
+    {
+        "key": "rapid_elite_wntr",
+        "aliases": [
+            "252",
+            "rapid_blaster_pro_wnt_r"
+        ],
+        "type": {
+            "key": "blaster",
+            "aliases": [],
+            "name": {
+                "en_US": "Blasters",
+                "ja_JP": "ブラスター"
+            }
+        },
+        "name": {
+            "en_US": "Rapid Blaster Pro WNT-R",
+            "ja_JP": "RブラスターエリートWNTR"
+        },
+        "matching_range": 19.2,
+        "main": "rapid_elite",
+        "sub": {
+            "key": "kyubanbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Suction Bomb",
+                "ja_JP": "キューバンボム"
+            }
+        },
+        "special": {
+            "key": "energystand",
+            "aliases": [],
+            "name": {
+                "en_US": "Tacticooler",
+                "ja_JP": "エナジースタンド"
+            }
+        },
+        "reskin_of": "rapid_elite_wntr"
+    },
+    {
+        "key": "sblast91",
+        "aliases": [
+            "261",
+            "s_blast_91"
+        ],
+        "type": {
+            "key": "blaster",
+            "aliases": [],
+            "name": {
+                "en_US": "Blasters",
+                "ja_JP": "ブラスター"
+            }
+        },
+        "name": {
+            "en_US": "S-BLAST '91",
+            "ja_JP": "S-BLAST91"
+        },
+        "matching_range": 16.5,
+        "main": "sblast92",
+        "sub": {
+            "key": "quickbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Burst Bomb",
+                "ja_JP": "クイックボム"
+            }
+        },
+        "special": {
+            "key": "nicedama",
+            "aliases": [],
+            "name": {
+                "en_US": "Booyah Bomb",
+                "ja_JP": "ナイスダマ"
+            }
+        },
+        "reskin_of": "sblast91"
+    },
+    {
+        "key": "sblast92",
+        "aliases": [
+            "260",
+            "s_blast_92"
+        ],
+        "type": {
+            "key": "blaster",
+            "aliases": [],
+            "name": {
+                "en_US": "Blasters",
+                "ja_JP": "ブラスター"
+            }
+        },
+        "name": {
+            "en_US": "S-BLAST '92",
+            "ja_JP": "S-BLAST92"
+        },
+        "matching_range": 16.5,
+        "main": "sblast92",
+        "sub": {
+            "key": "sprinkler",
+            "aliases": [],
+            "name": {
+                "en_US": "Sprinkler",
+                "ja_JP": "スプリンクラー"
+            }
+        },
+        "special": {
+            "key": "sameride",
+            "aliases": [],
+            "name": {
+                "en_US": "Reefslider",
+                "ja_JP": "サメライド"
+            }
+        },
+        "reskin_of": "sblast92"
+    },
+    {
+        "key": "h3reelgun",
+        "aliases": [
+            "h_3_nozzlenose",
+            "310"
+        ],
+        "type": {
+            "key": "reelgun",
+            "aliases": [],
+            "name": {
+                "en_US": "Nozzlenoses",
+                "ja_JP": "リールガン"
+            }
+        },
+        "name": {
+            "en_US": "H-3 Nozzlenose",
+            "ja_JP": "H3リールガン"
+        },
+        "matching_range": 17,
+        "main": "h3reelgun",
+        "sub": {
+            "key": "pointsensor",
+            "aliases": [],
+            "name": {
+                "en_US": "Point Sensor",
+                "ja_JP": "ポイントセンサー"
+            }
+        },
+        "special": {
+            "key": "energystand",
+            "aliases": [],
+            "name": {
+                "en_US": "Tacticooler",
+                "ja_JP": "エナジースタンド"
+            }
+        },
+        "reskin_of": "h3reelgun"
+    },
+    {
+        "key": "h3reelgun_d",
+        "aliases": [
+            "311",
+            "h_3_nozzlenose_d"
+        ],
+        "type": {
+            "key": "reelgun",
+            "aliases": [],
+            "name": {
+                "en_US": "Nozzlenoses",
+                "ja_JP": "リールガン"
+            }
+        },
+        "name": {
+            "en_US": "H-3 Nozzlenose D",
+            "ja_JP": "H3リールガンD"
+        },
+        "matching_range": 17,
+        "main": "h3reelgun",
+        "sub": {
+            "key": "splashshield",
+            "aliases": [],
+            "name": {
+                "en_US": "Splash Wall",
+                "ja_JP": "スプラッシュシールド"
+            }
+        },
+        "special": {
+            "key": "greatbarrier",
+            "aliases": [],
+            "name": {
+                "en_US": "Big Bubbler",
+                "ja_JP": "グレートバリア"
+            }
+        },
+        "reskin_of": "h3reelgun_d"
+    },
+    {
+        "key": "h3reelgun_snak",
+        "aliases": [
+            "312",
+            "h_3_nozzlenose_vip_r"
+        ],
+        "type": {
+            "key": "reelgun",
+            "aliases": [],
+            "name": {
+                "en_US": "Nozzlenoses",
+                "ja_JP": "リールガン"
+            }
+        },
+        "name": {
+            "en_US": "H-3 Nozzlenose VIP-R",
+            "ja_JP": "H3リールガンSNAK"
+        },
+        "matching_range": 17,
+        "main": "h3reelgun",
+        "sub": {
+            "key": "kyubanbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Suction Bomb",
+                "ja_JP": "キューバンボム"
+            }
+        },
+        "special": {
+            "key": "tripletornado",
+            "aliases": [],
+            "name": {
+                "en_US": "Triple Inkstrike",
+                "ja_JP": "トリプルトルネード"
+            }
+        },
+        "reskin_of": "h3reelgun_snak"
+    },
+    {
+        "key": "l3reelgun",
+        "aliases": [
+            "l_3_nozzlenose",
+            "300"
+        ],
+        "type": {
+            "key": "reelgun",
+            "aliases": [],
+            "name": {
+                "en_US": "Nozzlenoses",
+                "ja_JP": "リールガン"
+            }
+        },
+        "name": {
+            "en_US": "L-3 Nozzlenose",
+            "ja_JP": "L3リールガン"
+        },
+        "matching_range": 13.5,
+        "main": "l3reelgun",
+        "sub": {
+            "key": "curlingbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Curling Bomb",
+                "ja_JP": "カーリングボム"
+            }
+        },
+        "special": {
+            "key": "kanitank",
+            "aliases": [],
+            "name": {
+                "en_US": "Crab Tank",
+                "ja_JP": "カニタンク"
+            }
+        },
+        "reskin_of": "l3reelgun"
+    },
+    {
+        "key": "l3reelgun_d",
+        "aliases": [
+            "301",
+            "l_3_nozzlenose_d"
+        ],
+        "type": {
+            "key": "reelgun",
+            "aliases": [],
+            "name": {
+                "en_US": "Nozzlenoses",
+                "ja_JP": "リールガン"
+            }
+        },
+        "name": {
+            "en_US": "L-3 Nozzlenose D",
+            "ja_JP": "L3リールガンD"
+        },
+        "matching_range": 13.5,
+        "main": "l3reelgun",
+        "sub": {
+            "key": "quickbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Burst Bomb",
+                "ja_JP": "クイックボム"
+            }
+        },
+        "special": {
+            "key": "ultrahanko",
+            "aliases": [],
+            "name": {
+                "en_US": "Ultra Stamp",
+                "ja_JP": "ウルトラハンコ"
+            }
+        },
+        "reskin_of": "l3reelgun_d"
+    },
+    {
+        "key": "l3reelgun_haku",
+        "aliases": [
+            "302",
+            "glitterz_l_3_nozzlenose"
+        ],
+        "type": {
+            "key": "reelgun",
+            "aliases": [],
+            "name": {
+                "en_US": "Nozzlenoses",
+                "ja_JP": "リールガン"
+            }
+        },
+        "name": {
+            "en_US": "Glitterz L-3 Nozzlenose",
+            "ja_JP": "L3リールガン箔"
+        },
+        "matching_range": 13.5,
+        "main": "l3reelgun",
+        "sub": {
+            "key": "splashbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Splat Bomb",
+                "ja_JP": "スプラッシュボム"
+            }
+        },
+        "special": {
+            "key": "jetpack",
+            "aliases": [],
+            "name": {
+                "en_US": "Inkjet",
+                "ja_JP": "ジェットパック"
+            }
+        },
+        "reskin_of": "l3reelgun_haku"
+    },
+    {
+        "key": "dualsweeper",
+        "aliases": [
+            "dualie_squelchers",
+            "5030"
+        ],
+        "type": {
+            "key": "maneuver",
+            "aliases": [],
+            "name": {
+                "en_US": "Dualies",
+                "ja_JP": "マニューバー"
+            }
+        },
+        "name": {
+            "en_US": "Dualie Squelchers",
+            "ja_JP": "デュアルスイーパー"
+        },
+        "matching_range": 17,
+        "main": "dualsweeper",
+        "sub": {
+            "key": "splashbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Splat Bomb",
+                "ja_JP": "スプラッシュボム"
+            }
+        },
+        "special": {
+            "key": "hopsonar",
+            "aliases": [],
+            "name": {
+                "en_US": "Wave Breaker",
+                "ja_JP": "ホップソナー"
+            }
+        },
+        "reskin_of": "dualsweeper"
+    },
+    {
+        "key": "dualsweeper_custom",
+        "aliases": [
+            "5031",
+            "custom_dualie_squelchers"
+        ],
+        "type": {
+            "key": "maneuver",
+            "aliases": [],
+            "name": {
+                "en_US": "Dualies",
+                "ja_JP": "マニューバー"
+            }
+        },
+        "name": {
+            "en_US": "Custom Dualie Squelchers",
+            "ja_JP": "デュアルスイーパーカスタム"
+        },
+        "matching_range": 17,
+        "main": "dualsweeper",
+        "sub": {
+            "key": "jumpbeacon",
+            "aliases": [],
+            "name": {
+                "en_US": "Squid Beakon",
+                "ja_JP": "ジャンプビーコン"
+            }
+        },
+        "special": {
+            "key": "decoy",
+            "aliases": [],
+            "name": {
+                "en_US": "Super Chump",
+                "ja_JP": "デコイチラシ"
+            }
+        },
+        "reskin_of": "dualsweeper_custom"
+    },
+    {
+        "key": "dualsweeper_tei",
+        "aliases": [
+            "5032",
+            "hoofz_dualie_squelchers"
+        ],
+        "type": {
+            "key": "maneuver",
+            "aliases": [],
+            "name": {
+                "en_US": "Dualies",
+                "ja_JP": "マニューバー"
+            }
+        },
+        "name": {
+            "en_US": "Hoofz Dualie Squelchers",
+            "ja_JP": "デュアルスイーパー蹄"
+        },
+        "matching_range": 17,
+        "main": "dualsweeper",
+        "sub": {
+            "key": "pointsensor",
+            "aliases": [],
+            "name": {
+                "en_US": "Point Sensor",
+                "ja_JP": "ポイントセンサー"
+            }
+        },
+        "special": {
+            "key": "suminagasheet",
+            "aliases": [],
+            "name": {
+                "en_US": "Splattercolor Screen",
+                "ja_JP": "スミナガシート"
+            }
+        },
+        "reskin_of": "dualsweeper_tei"
+    },
+    {
+        "key": "gaen_ff",
+        "aliases": [
+            "5050",
+            "douser_dualies_ff"
+        ],
+        "type": {
+            "key": "maneuver",
+            "aliases": [],
+            "name": {
+                "en_US": "Dualies",
+                "ja_JP": "マニューバー"
+            }
+        },
+        "name": {
+            "en_US": "Douser Dualies FF",
+            "ja_JP": "ガエンFF"
+        },
+        "matching_range": 19.1,
+        "main": "gaen_ff",
+        "sub": {
+            "key": "trap",
+            "aliases": [],
+            "name": {
+                "en_US": "Ink Mine",
+                "ja_JP": "トラップ"
+            }
+        },
+        "special": {
+            "key": "megaphone51",
+            "aliases": [],
+            "name": {
+                "en_US": "Killer Wail 5.1",
+                "ja_JP": "メガホンレーザー5.1ch"
+            }
+        },
+        "reskin_of": "gaen_ff"
+    },
+    {
+        "key": "gaen_ff_custom",
+        "aliases": [
+            "5051",
+            "custom_douser_dualies_ff"
+        ],
+        "type": {
+            "key": "maneuver",
+            "aliases": [],
+            "name": {
+                "en_US": "Dualies",
+                "ja_JP": "マニューバー"
+            }
+        },
+        "name": {
+            "en_US": "Custom Douser Dualies FF",
+            "ja_JP": "ガエンFFカスタム"
+        },
+        "matching_range": 19.1,
+        "main": "gaen_ff",
+        "sub": {
+            "key": "quickbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Burst Bomb",
+                "ja_JP": "クイックボム"
+            }
+        },
+        "special": {
+            "key": "tripletornado",
+            "aliases": [],
+            "name": {
+                "en_US": "Triple Inkstrike",
+                "ja_JP": "トリプルトルネード"
+            }
+        },
+        "reskin_of": "gaen_ff_custom"
+    },
+    {
+        "key": "kelvin525",
+        "aliases": [
+            "glooga_dualies",
+            "5020"
+        ],
+        "type": {
+            "key": "maneuver",
+            "aliases": [],
+            "name": {
+                "en_US": "Dualies",
+                "ja_JP": "マニューバー"
+            }
+        },
+        "name": {
+            "en_US": "Glooga Dualies",
+            "ja_JP": "ケルビン525"
+        },
+        "matching_range": 16,
+        "main": "kelvin525",
+        "sub": {
+            "key": "splashshield",
+            "aliases": [],
+            "name": {
+                "en_US": "Splash Wall",
+                "ja_JP": "スプラッシュシールド"
+            }
+        },
+        "special": {
+            "key": "nicedama",
+            "aliases": [],
+            "name": {
+                "en_US": "Booyah Bomb",
+                "ja_JP": "ナイスダマ"
+            }
+        },
+        "reskin_of": "kelvin525"
+    },
+    {
+        "key": "kelvin525_deco",
+        "aliases": [
+            "5021",
+            "glooga_dualies_deco"
+        ],
+        "type": {
+            "key": "maneuver",
+            "aliases": [],
+            "name": {
+                "en_US": "Dualies",
+                "ja_JP": "マニューバー"
+            }
+        },
+        "name": {
+            "en_US": "Glooga Dualies Deco",
+            "ja_JP": "ケルビン525デコ"
+        },
+        "matching_range": 16,
+        "main": "kelvin525",
+        "sub": {
+            "key": "pointsensor",
+            "aliases": [],
+            "name": {
+                "en_US": "Point Sensor",
+                "ja_JP": "ポイントセンサー"
+            }
+        },
+        "special": {
+            "key": "ultrashot",
+            "aliases": [],
+            "name": {
+                "en_US": "Trizooka",
+                "ja_JP": "ウルトラショット"
+            }
+        },
+        "reskin_of": "kelvin525_deco"
+    },
+    {
+        "key": "maneuver",
+        "aliases": [
+            "splat_dualies",
+            "5010"
+        ],
+        "type": {
+            "key": "maneuver",
+            "aliases": [],
+            "name": {
+                "en_US": "Dualies",
+                "ja_JP": "マニューバー"
+            }
+        },
+        "name": {
+            "en_US": "Splat Dualies",
+            "ja_JP": "スプラマニューバー"
+        },
+        "matching_range": 12.5,
+        "main": "maneuver",
+        "sub": {
+            "key": "kyubanbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Suction Bomb",
+                "ja_JP": "キューバンボム"
+            }
+        },
+        "special": {
+            "key": "kanitank",
+            "aliases": [],
+            "name": {
+                "en_US": "Crab Tank",
+                "ja_JP": "カニタンク"
+            }
+        },
+        "reskin_of": "maneuver"
+    },
+    {
+        "key": "maneuver_collabo",
+        "aliases": [
+            "5011",
+            "enperry_splat_dualies"
+        ],
+        "type": {
+            "key": "maneuver",
+            "aliases": [],
+            "name": {
+                "en_US": "Dualies",
+                "ja_JP": "マニューバー"
+            }
+        },
+        "name": {
+            "en_US": "Enperry Splat Dualies",
+            "ja_JP": "スプラマニューバーコラボ"
+        },
+        "matching_range": 12.5,
+        "main": "maneuver",
+        "sub": {
+            "key": "curlingbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Curling Bomb",
+                "ja_JP": "カーリングボム"
+            }
+        },
+        "special": {
+            "key": "ultra_chakuchi",
+            "aliases": [],
+            "name": {
+                "en_US": "Triple Splashdown",
+                "ja_JP": "ウルトラチャクチ"
+            }
+        },
+        "reskin_of": "maneuver_collabo"
+    },
+    {
+        "key": "maneuver_you",
+        "aliases": [
+            "5012",
+            "twinklez_splat_dualies"
+        ],
+        "type": {
+            "key": "maneuver",
+            "aliases": [],
+            "name": {
+                "en_US": "Dualies",
+                "ja_JP": "マニューバー"
+            }
+        },
+        "name": {
+            "en_US": "Twinklez Splat Dualies",
+            "ja_JP": "スプラマニューバー耀"
+        },
+        "matching_range": 12.5,
+        "main": "maneuver",
+        "sub": {
+            "key": "tansanbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Fizzy Bomb",
+                "ja_JP": "タンサンボム"
+            }
+        },
+        "special": {
+            "key": "greatbarrier",
+            "aliases": [],
+            "name": {
+                "en_US": "Big Bubbler",
+                "ja_JP": "グレートバリア"
+            }
+        },
+        "reskin_of": "maneuver_you"
+    },
+    {
+        "key": "order_maneuver_replica",
+        "aliases": [
+            "5015",
+            "order_dualie_replicas"
+        ],
+        "type": {
+            "key": "maneuver",
+            "aliases": [],
+            "name": {
+                "en_US": "Dualies",
+                "ja_JP": "マニューバー"
+            }
+        },
+        "name": {
+            "en_US": "Order Dualie Replicas",
+            "ja_JP": "オーダーマニューバー レプリカ"
+        },
+        "matching_range": 12.5,
+        "main": "maneuver",
+        "sub": {
+            "key": "kyubanbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Suction Bomb",
+                "ja_JP": "キューバンボム"
+            }
+        },
+        "special": {
+            "key": "kanitank",
+            "aliases": [],
+            "name": {
+                "en_US": "Crab Tank",
+                "ja_JP": "カニタンク"
+            }
+        },
+        "reskin_of": "maneuver"
+    },
+    {
+        "key": "quadhopper_black",
+        "aliases": [
+            "dark_tetra_dualies",
+            "5040"
+        ],
+        "type": {
+            "key": "maneuver",
+            "aliases": [],
+            "name": {
+                "en_US": "Dualies",
+                "ja_JP": "マニューバー"
+            }
+        },
+        "name": {
+            "en_US": "Dark Tetra Dualies",
+            "ja_JP": "クアッドホッパーブラック"
+        },
+        "matching_range": 14,
+        "main": "quadhopper_black",
+        "sub": {
+            "key": "robotbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Autobomb",
+                "ja_JP": "ロボットボム"
+            }
+        },
+        "special": {
+            "key": "sameride",
+            "aliases": [],
+            "name": {
+                "en_US": "Reefslider",
+                "ja_JP": "サメライド"
+            }
+        },
+        "reskin_of": "quadhopper_black"
+    },
+    {
+        "key": "quadhopper_white",
+        "aliases": [
+            "5041",
+            "light_tetra_dualies"
+        ],
+        "type": {
+            "key": "maneuver",
+            "aliases": [],
+            "name": {
+                "en_US": "Dualies",
+                "ja_JP": "マニューバー"
+            }
+        },
+        "name": {
+            "en_US": "Light Tetra Dualies",
+            "ja_JP": "クアッドホッパーホワイト"
+        },
+        "matching_range": 14,
+        "main": "quadhopper_black",
+        "sub": {
+            "key": "sprinkler",
+            "aliases": [],
+            "name": {
+                "en_US": "Sprinkler",
+                "ja_JP": "スプリンクラー"
+            }
+        },
+        "special": {
+            "key": "shokuwander",
+            "aliases": [],
+            "name": {
+                "en_US": "Zipcaster",
+                "ja_JP": "ショクワンダー"
+            }
+        },
+        "reskin_of": "quadhopper_white"
+    },
+    {
+        "key": "sputtery",
+        "aliases": [
+            "dapple_dualies",
+            "5000"
+        ],
+        "type": {
+            "key": "maneuver",
+            "aliases": [],
+            "name": {
+                "en_US": "Dualies",
+                "ja_JP": "マニューバー"
+            }
+        },
+        "name": {
+            "en_US": "Dapple Dualies",
+            "ja_JP": "スパッタリー"
+        },
+        "matching_range": 9.8,
+        "main": "sputtery",
+        "sub": {
+            "key": "jumpbeacon",
+            "aliases": [],
+            "name": {
+                "en_US": "Squid Beakon",
+                "ja_JP": "ジャンプビーコン"
+            }
+        },
+        "special": {
+            "key": "energystand",
+            "aliases": [],
+            "name": {
+                "en_US": "Tacticooler",
+                "ja_JP": "エナジースタンド"
+            }
+        },
+        "reskin_of": "sputtery"
+    },
+    {
+        "key": "sputtery_hue",
+        "aliases": [
+            "5001",
+            "dapple_dualies_nouveau"
+        ],
+        "type": {
+            "key": "maneuver",
+            "aliases": [],
+            "name": {
+                "en_US": "Dualies",
+                "ja_JP": "マニューバー"
+            }
+        },
+        "name": {
+            "en_US": "Dapple Dualies Nouveau",
+            "ja_JP": "スパッタリー・ヒュー"
+        },
+        "matching_range": 9.8,
+        "main": "sputtery",
+        "sub": {
+            "key": "torpedo",
+            "aliases": [],
+            "name": {
+                "en_US": "Torpedo",
+                "ja_JP": "トーピード"
+            }
+        },
+        "special": {
+            "key": "sameride",
+            "aliases": [],
+            "name": {
+                "en_US": "Reefslider",
+                "ja_JP": "サメライド"
+            }
+        },
+        "reskin_of": "sputtery_hue"
+    },
+    {
+        "key": "sputtery_owl",
+        "aliases": [
+            "5002",
+            "dapple_dualies_noc_t"
+        ],
+        "type": {
+            "key": "maneuver",
+            "aliases": [],
+            "name": {
+                "en_US": "Dualies",
+                "ja_JP": "マニューバー"
+            }
+        },
+        "name": {
+            "en_US": "Dapple Dualies NOC-T",
+            "ja_JP": "スパッタリーOWL"
+        },
+        "matching_range": 9.8,
+        "main": "sputtery",
+        "sub": {
+            "key": "splashbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Splat Bomb",
+                "ja_JP": "スプラッシュボム"
+            }
+        },
+        "special": {
+            "key": "megaphone51",
+            "aliases": [],
+            "name": {
+                "en_US": "Killer Wail 5.1",
+                "ja_JP": "メガホンレーザー5.1ch"
+            }
+        },
+        "reskin_of": "sputtery_owl"
+    },
+    {
+        "key": "carbon",
+        "aliases": [
+            "carbon_roller",
+            "1000"
+        ],
+        "type": {
+            "key": "roller",
+            "aliases": [],
+            "name": {
+                "en_US": "Rollers",
+                "ja_JP": "ローラー"
+            }
+        },
+        "name": {
+            "en_US": "Carbon Roller",
+            "ja_JP": "カーボンローラー"
+        },
+        "matching_range": 9.5,
+        "main": "carbon",
+        "sub": {
+            "key": "robotbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Autobomb",
+                "ja_JP": "ロボットボム"
+            }
+        },
+        "special": {
+            "key": "shokuwander",
+            "aliases": [],
+            "name": {
+                "en_US": "Zipcaster",
+                "ja_JP": "ショクワンダー"
+            }
+        },
+        "reskin_of": "carbon"
+    },
+    {
+        "key": "carbon_angl",
+        "aliases": [
+            "1002",
+            "carbon_roller_ang_l"
+        ],
+        "type": {
+            "key": "roller",
+            "aliases": [],
+            "name": {
+                "en_US": "Rollers",
+                "ja_JP": "ローラー"
+            }
+        },
+        "name": {
+            "en_US": "Carbon Roller ANG-L",
+            "ja_JP": "カーボンローラーANGL"
+        },
+        "matching_range": 9.5,
+        "main": "carbon",
+        "sub": {
+            "key": "tansanbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Fizzy Bomb",
+                "ja_JP": "タンサンボム"
+            }
+        },
+        "special": {
+            "key": "decoy",
+            "aliases": [],
+            "name": {
+                "en_US": "Super Chump",
+                "ja_JP": "デコイチラシ"
+            }
+        },
+        "reskin_of": "carbon_angl"
+    },
+    {
+        "key": "carbon_deco",
+        "aliases": [
+            "1001",
+            "carbon_roller_deco"
+        ],
+        "type": {
+            "key": "roller",
+            "aliases": [],
+            "name": {
+                "en_US": "Rollers",
+                "ja_JP": "ローラー"
+            }
+        },
+        "name": {
+            "en_US": "Carbon Roller Deco",
+            "ja_JP": "カーボンローラーデコ"
+        },
+        "matching_range": 9.5,
+        "main": "carbon",
+        "sub": {
+            "key": "quickbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Burst Bomb",
+                "ja_JP": "クイックボム"
+            }
+        },
+        "special": {
+            "key": "ultrashot",
+            "aliases": [],
+            "name": {
+                "en_US": "Trizooka",
+                "ja_JP": "ウルトラショット"
+            }
+        },
+        "reskin_of": "carbon_deco"
+    },
+    {
+        "key": "dynamo",
+        "aliases": [
+            "dynamo_roller",
+            "1020"
+        ],
+        "type": {
+            "key": "roller",
+            "aliases": [],
+            "name": {
+                "en_US": "Rollers",
+                "ja_JP": "ローラー"
+            }
+        },
+        "name": {
+            "en_US": "Dynamo Roller",
+            "ja_JP": "ダイナモローラー"
+        },
+        "matching_range": 18.5,
+        "main": "dynamo",
+        "sub": {
+            "key": "sprinkler",
+            "aliases": [],
+            "name": {
+                "en_US": "Sprinkler",
+                "ja_JP": "スプリンクラー"
+            }
+        },
+        "special": {
+            "key": "energystand",
+            "aliases": [],
+            "name": {
+                "en_US": "Tacticooler",
+                "ja_JP": "エナジースタンド"
+            }
+        },
+        "reskin_of": "dynamo"
+    },
+    {
+        "key": "dynamo_mei",
+        "aliases": [
+            "1022",
+            "starz_dynamo_roller"
+        ],
+        "type": {
+            "key": "roller",
+            "aliases": [],
+            "name": {
+                "en_US": "Rollers",
+                "ja_JP": "ローラー"
+            }
+        },
+        "name": {
+            "en_US": "Starz Dynamo Roller",
+            "ja_JP": "ダイナモローラー冥"
+        },
+        "matching_range": 18.5,
+        "main": "dynamo",
+        "sub": {
+            "key": "pointsensor",
+            "aliases": [],
+            "name": {
+                "en_US": "Point Sensor",
+                "ja_JP": "ポイントセンサー"
+            }
+        },
+        "special": {
+            "key": "megaphone51",
+            "aliases": [],
+            "name": {
+                "en_US": "Killer Wail 5.1",
+                "ja_JP": "メガホンレーザー5.1ch"
+            }
+        },
+        "reskin_of": "dynamo_mei"
+    },
+    {
+        "key": "dynamo_tesla",
+        "aliases": [
+            "1021",
+            "gold_dynamo_roller"
+        ],
+        "type": {
+            "key": "roller",
+            "aliases": [],
+            "name": {
+                "en_US": "Rollers",
+                "ja_JP": "ローラー"
+            }
+        },
+        "name": {
+            "en_US": "Gold Dynamo Roller",
+            "ja_JP": "ダイナモローラーテスラ"
+        },
+        "matching_range": 18.5,
+        "main": "dynamo",
+        "sub": {
+            "key": "splashbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Splat Bomb",
+                "ja_JP": "スプラッシュボム"
+            }
+        },
+        "special": {
+            "key": "decoy",
+            "aliases": [],
+            "name": {
+                "en_US": "Super Chump",
+                "ja_JP": "デコイチラシ"
+            }
+        },
+        "reskin_of": "dynamo_tesla"
+    },
+    {
+        "key": "order_roller_replica",
+        "aliases": [
+            "1015"
+        ],
+        "type": {
+            "key": "roller",
+            "aliases": [],
+            "name": {
+                "en_US": "Rollers",
+                "ja_JP": "ローラー"
+            }
+        },
+        "name": {
+            "en_US": "Order Roller Replica",
+            "ja_JP": "オーダーローラー レプリカ"
+        },
+        "matching_range": 11.8,
+        "main": "splatroller",
+        "sub": {
+            "key": "curlingbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Curling Bomb",
+                "ja_JP": "カーリングボム"
+            }
+        },
+        "special": {
+            "key": "greatbarrier",
+            "aliases": [],
+            "name": {
+                "en_US": "Big Bubbler",
+                "ja_JP": "グレートバリア"
+            }
+        },
+        "reskin_of": "splatroller"
+    },
+    {
+        "key": "splatroller",
+        "aliases": [
+            "splat_roller",
+            "1010"
+        ],
+        "type": {
+            "key": "roller",
+            "aliases": [],
+            "name": {
+                "en_US": "Rollers",
+                "ja_JP": "ローラー"
+            }
+        },
+        "name": {
+            "en_US": "Splat Roller",
+            "ja_JP": "スプラローラー"
+        },
+        "matching_range": 11.8,
+        "main": "splatroller",
+        "sub": {
+            "key": "curlingbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Curling Bomb",
+                "ja_JP": "カーリングボム"
+            }
+        },
+        "special": {
+            "key": "greatbarrier",
+            "aliases": [],
+            "name": {
+                "en_US": "Big Bubbler",
+                "ja_JP": "グレートバリア"
+            }
+        },
+        "reskin_of": "splatroller"
+    },
+    {
+        "key": "splatroller_collabo",
+        "aliases": [
+            "krak_on_splat_roller",
+            "1011"
+        ],
+        "type": {
+            "key": "roller",
+            "aliases": [],
+            "name": {
+                "en_US": "Rollers",
+                "ja_JP": "ローラー"
+            }
+        },
+        "name": {
+            "en_US": "Krak-On Splat Roller",
+            "ja_JP": "スプラローラーコラボ"
+        },
+        "matching_range": 11.8,
+        "main": "splatroller",
+        "sub": {
+            "key": "jumpbeacon",
+            "aliases": [],
+            "name": {
+                "en_US": "Squid Beakon",
+                "ja_JP": "ジャンプビーコン"
+            }
+        },
+        "special": {
+            "key": "teioika",
+            "aliases": [],
+            "name": {
+                "en_US": "Kraken Royale",
+                "ja_JP": "テイオウイカ"
+            }
+        },
+        "reskin_of": "splatroller_collabo"
+    },
+    {
+        "key": "variableroller",
+        "aliases": [
+            "flingza_roller",
+            "1030"
+        ],
+        "type": {
+            "key": "roller",
+            "aliases": [],
+            "name": {
+                "en_US": "Rollers",
+                "ja_JP": "ローラー"
+            }
+        },
+        "name": {
+            "en_US": "Flingza Roller",
+            "ja_JP": "ヴァリアブルローラー"
+        },
+        "matching_range": 14,
+        "main": "variableroller",
+        "sub": {
+            "key": "trap",
+            "aliases": [],
+            "name": {
+                "en_US": "Ink Mine",
+                "ja_JP": "トラップ"
+            }
+        },
+        "special": {
+            "key": "missile",
+            "aliases": [],
+            "name": {
+                "en_US": "Tenta Missiles",
+                "ja_JP": "マルチミサイル"
+            }
+        },
+        "reskin_of": "variableroller"
+    },
+    {
+        "key": "variableroller_foil",
+        "aliases": [
+            "1031",
+            "foil_flingza_roller"
+        ],
+        "type": {
+            "key": "roller",
+            "aliases": [],
+            "name": {
+                "en_US": "Rollers",
+                "ja_JP": "ローラー"
+            }
+        },
+        "name": {
+            "en_US": "Foil Flingza Roller",
+            "ja_JP": "ヴァリアブルローラーフォイル"
+        },
+        "matching_range": 14,
+        "main": "variableroller",
+        "sub": {
+            "key": "kyubanbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Suction Bomb",
+                "ja_JP": "キューバンボム"
+            }
+        },
+        "special": {
+            "key": "suminagasheet",
+            "aliases": [],
+            "name": {
+                "en_US": "Splattercolor Screen",
+                "ja_JP": "スミナガシート"
+            }
+        },
+        "reskin_of": "variableroller_foil"
+    },
+    {
+        "key": "wideroller",
+        "aliases": [
+            "big_swig_roller",
+            "1040"
+        ],
+        "type": {
+            "key": "roller",
+            "aliases": [],
+            "name": {
+                "en_US": "Rollers",
+                "ja_JP": "ローラー"
+            }
+        },
+        "name": {
+            "en_US": "Big Swig Roller",
+            "ja_JP": "ワイドローラー"
+        },
+        "matching_range": 12.5,
+        "main": "wideroller",
+        "sub": {
+            "key": "splashshield",
+            "aliases": [],
+            "name": {
+                "en_US": "Splash Wall",
+                "ja_JP": "スプラッシュシールド"
+            }
+        },
+        "special": {
+            "key": "kyuinki",
+            "aliases": [],
+            "name": {
+                "en_US": "Ink Vac",
+                "ja_JP": "キューインキ"
+            }
+        },
+        "reskin_of": "wideroller"
+    },
+    {
+        "key": "wideroller_collabo",
+        "aliases": [
+            "1041",
+            "big_swig_roller_express"
+        ],
+        "type": {
+            "key": "roller",
+            "aliases": [],
+            "name": {
+                "en_US": "Rollers",
+                "ja_JP": "ローラー"
+            }
+        },
+        "name": {
+            "en_US": "Big Swig Roller Express",
+            "ja_JP": "ワイドローラーコラボ"
+        },
+        "matching_range": 12.5,
+        "main": "wideroller",
+        "sub": {
+            "key": "linemarker",
+            "aliases": [],
+            "name": {
+                "en_US": "Angle Shooter",
+                "ja_JP": "ラインマーカー"
+            }
+        },
+        "special": {
+            "key": "amefurashi",
+            "aliases": [],
+            "name": {
+                "en_US": "Ink Storm",
+                "ja_JP": "アメフラシ"
+            }
+        },
+        "reskin_of": "wideroller_collabo"
+    },
+    {
+        "key": "wideroller_waku",
+        "aliases": [
+            "1042",
+            "planetz_big_swig_roller"
+        ],
+        "type": {
+            "key": "roller",
+            "aliases": [],
+            "name": {
+                "en_US": "Rollers",
+                "ja_JP": "ローラー"
+            }
+        },
+        "name": {
+            "en_US": "Planetz Big Swig Roller",
+            "ja_JP": "ワイドローラー惑"
+        },
+        "matching_range": 12.5,
+        "main": "wideroller",
+        "sub": {
+            "key": "torpedo",
+            "aliases": [],
+            "name": {
+                "en_US": "Torpedo",
+                "ja_JP": "トーピード"
+            }
+        },
+        "special": {
+            "key": "ultra_chakuchi",
+            "aliases": [],
+            "name": {
+                "en_US": "Triple Splashdown",
+                "ja_JP": "ウルトラチャクチ"
+            }
+        },
+        "reskin_of": "wideroller_waku"
+    },
+    {
+        "key": "fincent",
+        "aliases": [
+            "vincent",
+            "1120",
+            "painbrush"
+        ],
+        "type": {
+            "key": "brush",
+            "aliases": [],
+            "name": {
+                "en_US": "Brushes",
+                "ja_JP": "フデ"
+            }
+        },
+        "name": {
+            "en_US": "Painbrush",
+            "ja_JP": "フィンセント"
+        },
+        "matching_range": 13.1,
+        "main": "fincent",
+        "sub": {
+            "key": "curlingbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Curling Bomb",
+                "ja_JP": "カーリングボム"
+            }
+        },
+        "special": {
+            "key": "hopsonar",
+            "aliases": [],
+            "name": {
+                "en_US": "Wave Breaker",
+                "ja_JP": "ホップソナー"
+            }
+        },
+        "reskin_of": "fincent"
+    },
+    {
+        "key": "fincent_brnz",
+        "aliases": [
+            "1122",
+            "painbrush_brn_z"
+        ],
+        "type": {
+            "key": "brush",
+            "aliases": [],
+            "name": {
+                "en_US": "Brushes",
+                "ja_JP": "フデ"
+            }
+        },
+        "name": {
+            "en_US": "Painbrush BRN-Z",
+            "ja_JP": "フィンセントBRNZ"
+        },
+        "matching_range": 13.1,
+        "main": "fincent",
+        "sub": {
+            "key": "splashshield",
+            "aliases": [],
+            "name": {
+                "en_US": "Splash Wall",
+                "ja_JP": "スプラッシュシールド"
+            }
+        },
+        "special": {
+            "key": "ultrashot",
+            "aliases": [],
+            "name": {
+                "en_US": "Trizooka",
+                "ja_JP": "ウルトラショット"
+            }
+        },
+        "reskin_of": "fincent_brnz"
+    },
+    {
+        "key": "fincent_hue",
+        "aliases": [
+            "1121",
+            "vincent_hue",
+            "painbrush_nouveau"
+        ],
+        "type": {
+            "key": "brush",
+            "aliases": [],
+            "name": {
+                "en_US": "Brushes",
+                "ja_JP": "フデ"
+            }
+        },
+        "name": {
+            "en_US": "Painbrush Nouveau",
+            "ja_JP": "フィンセント・ヒュー"
+        },
+        "matching_range": 13.1,
+        "main": "fincent",
+        "sub": {
+            "key": "pointsensor",
+            "aliases": [],
+            "name": {
+                "en_US": "Point Sensor",
+                "ja_JP": "ポイントセンサー"
+            }
+        },
+        "special": {
+            "key": "missile",
+            "aliases": [],
+            "name": {
+                "en_US": "Tenta Missiles",
+                "ja_JP": "マルチミサイル"
+            }
+        },
+        "reskin_of": "fincent_hue"
+    },
+    {
+        "key": "hokusai",
+        "aliases": [
+            "octobrush",
+            "1110"
+        ],
+        "type": {
+            "key": "brush",
+            "aliases": [],
+            "name": {
+                "en_US": "Brushes",
+                "ja_JP": "フデ"
+            }
+        },
+        "name": {
+            "en_US": "Octobrush",
+            "ja_JP": "ホクサイ"
+        },
+        "matching_range": 10.5,
+        "main": "hokusai",
+        "sub": {
+            "key": "kyubanbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Suction Bomb",
+                "ja_JP": "キューバンボム"
+            }
+        },
+        "special": {
+            "key": "shokuwander",
+            "aliases": [],
+            "name": {
+                "en_US": "Zipcaster",
+                "ja_JP": "ショクワンダー"
+            }
+        },
+        "reskin_of": "hokusai"
+    },
+    {
+        "key": "hokusai_hue",
+        "aliases": [
+            "1111",
+            "octobrush_nouveau"
+        ],
+        "type": {
+            "key": "brush",
+            "aliases": [],
+            "name": {
+                "en_US": "Brushes",
+                "ja_JP": "フデ"
+            }
+        },
+        "name": {
+            "en_US": "Octobrush Nouveau",
+            "ja_JP": "ホクサイ・ヒュー"
+        },
+        "matching_range": 10.5,
+        "main": "hokusai",
+        "sub": {
+            "key": "jumpbeacon",
+            "aliases": [],
+            "name": {
+                "en_US": "Squid Beakon",
+                "ja_JP": "ジャンプビーコン"
+            }
+        },
+        "special": {
+            "key": "amefurashi",
+            "aliases": [],
+            "name": {
+                "en_US": "Ink Storm",
+                "ja_JP": "アメフラシ"
+            }
+        },
+        "reskin_of": "hokusai_hue"
+    },
+    {
+        "key": "hokusai_sui",
+        "aliases": [
+            "1112",
+            "cometz_octobrush"
+        ],
+        "type": {
+            "key": "brush",
+            "aliases": [],
+            "name": {
+                "en_US": "Brushes",
+                "ja_JP": "フデ"
+            }
+        },
+        "name": {
+            "en_US": "Cometz Octobrush",
+            "ja_JP": "ホクサイ彗"
+        },
+        "matching_range": 10.5,
+        "main": "hokusai",
+        "sub": {
+            "key": "robotbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Autobomb",
+                "ja_JP": "ロボットボム"
+            }
+        },
+        "special": {
+            "key": "teioika",
+            "aliases": [],
+            "name": {
+                "en_US": "Kraken Royale",
+                "ja_JP": "テイオウイカ"
+            }
+        },
+        "reskin_of": "hokusai_sui"
+    },
+    {
+        "key": "order_brush_replica",
+        "aliases": [
+            "1115",
+            "orderbrush_replica"
+        ],
+        "type": {
+            "key": "brush",
+            "aliases": [],
+            "name": {
+                "en_US": "Brushes",
+                "ja_JP": "フデ"
+            }
+        },
+        "name": {
+            "en_US": "Orderbrush Replica",
+            "ja_JP": "オーダーブラシ レプリカ"
+        },
+        "matching_range": 10.5,
+        "main": "hokusai",
+        "sub": {
+            "key": "kyubanbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Suction Bomb",
+                "ja_JP": "キューバンボム"
+            }
+        },
+        "special": {
+            "key": "shokuwander",
+            "aliases": [],
+            "name": {
+                "en_US": "Zipcaster",
+                "ja_JP": "ショクワンダー"
+            }
+        },
+        "reskin_of": "hokusai"
+    },
+    {
+        "key": "pablo",
+        "aliases": [
+            "inkbrush",
+            "1100"
+        ],
+        "type": {
+            "key": "brush",
+            "aliases": [],
+            "name": {
+                "en_US": "Brushes",
+                "ja_JP": "フデ"
+            }
+        },
+        "name": {
+            "en_US": "Inkbrush",
+            "ja_JP": "パブロ"
+        },
+        "matching_range": 7,
+        "main": "pablo",
+        "sub": {
+            "key": "splashbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Splat Bomb",
+                "ja_JP": "スプラッシュボム"
+            }
+        },
+        "special": {
+            "key": "megaphone51",
+            "aliases": [],
+            "name": {
+                "en_US": "Killer Wail 5.1",
+                "ja_JP": "メガホンレーザー5.1ch"
+            }
+        },
+        "reskin_of": "pablo"
+    },
+    {
+        "key": "pablo_hue",
+        "aliases": [
+            "1101",
+            "inkbrush_nouveau"
+        ],
+        "type": {
+            "key": "brush",
+            "aliases": [],
+            "name": {
+                "en_US": "Brushes",
+                "ja_JP": "フデ"
+            }
+        },
+        "name": {
+            "en_US": "Inkbrush Nouveau",
+            "ja_JP": "パブロ・ヒュー"
+        },
+        "matching_range": 7,
+        "main": "pablo",
+        "sub": {
+            "key": "trap",
+            "aliases": [],
+            "name": {
+                "en_US": "Ink Mine",
+                "ja_JP": "トラップ"
+            }
+        },
+        "special": {
+            "key": "ultrahanko",
+            "aliases": [],
+            "name": {
+                "en_US": "Ultra Stamp",
+                "ja_JP": "ウルトラハンコ"
+            }
+        },
+        "reskin_of": "pablo_hue"
+    },
+    {
+        "key": "dentalwiper_mint",
+        "aliases": [
+            "8020",
+            "mint_decavitator"
+        ],
+        "type": {
+            "key": "wiper",
+            "aliases": [],
+            "name": {
+                "en_US": "Splatanas",
+                "ja_JP": "ワイパー"
+            }
+        },
+        "name": {
+            "en_US": "Mint Decavitator",
+            "ja_JP": "デンタルワイパーミント"
+        },
+        "matching_range": 15,
+        "main": "dentalwiper_mint",
+        "sub": {
+            "key": "kyubanbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Suction Bomb",
+                "ja_JP": "キューバンボム"
+            }
+        },
+        "special": {
+            "key": "greatbarrier",
+            "aliases": [],
+            "name": {
+                "en_US": "Big Bubbler",
+                "ja_JP": "グレートバリア"
+            }
+        },
+        "reskin_of": "dentalwiper_mint"
+    },
+    {
+        "key": "dentalwiper_sumi",
+        "aliases": [
+            "8021",
+            "charcoal_decavitator"
+        ],
+        "type": {
+            "key": "wiper",
+            "aliases": [],
+            "name": {
+                "en_US": "Splatanas",
+                "ja_JP": "ワイパー"
+            }
+        },
+        "name": {
+            "en_US": "Charcoal Decavitator",
+            "ja_JP": "デンタルワイパースミ"
+        },
+        "matching_range": 15,
+        "main": "dentalwiper_mint",
+        "sub": {
+            "key": "splashshield",
+            "aliases": [],
+            "name": {
+                "en_US": "Splash Wall",
+                "ja_JP": "スプラッシュシールド"
+            }
+        },
+        "special": {
+            "key": "jetpack",
+            "aliases": [],
+            "name": {
+                "en_US": "Inkjet",
+                "ja_JP": "ジェットパック"
+            }
+        },
+        "reskin_of": "dentalwiper_sumi"
+    },
+    {
+        "key": "drivewiper",
+        "aliases": [
+            "splatana_wiper",
+            "8010"
+        ],
+        "type": {
+            "key": "wiper",
+            "aliases": [],
+            "name": {
+                "en_US": "Splatanas",
+                "ja_JP": "ワイパー"
+            }
+        },
+        "name": {
+            "en_US": "Splatana Wiper",
+            "ja_JP": "ドライブワイパー"
+        },
+        "matching_range": 13,
+        "main": "drivewiper",
+        "sub": {
+            "key": "torpedo",
+            "aliases": [],
+            "name": {
+                "en_US": "Torpedo",
+                "ja_JP": "トーピード"
+            }
+        },
+        "special": {
+            "key": "ultrahanko",
+            "aliases": [],
+            "name": {
+                "en_US": "Ultra Stamp",
+                "ja_JP": "ウルトラハンコ"
+            }
+        },
+        "reskin_of": "drivewiper"
+    },
+    {
+        "key": "drivewiper_deco",
+        "aliases": [
+            "8011",
+            "splatana_wiper_deco"
+        ],
+        "type": {
+            "key": "wiper",
+            "aliases": [],
+            "name": {
+                "en_US": "Splatanas",
+                "ja_JP": "ワイパー"
+            }
+        },
+        "name": {
+            "en_US": "Splatana Wiper Deco",
+            "ja_JP": "ドライブワイパーデコ"
+        },
+        "matching_range": 13,
+        "main": "drivewiper",
+        "sub": {
+            "key": "jumpbeacon",
+            "aliases": [],
+            "name": {
+                "en_US": "Squid Beakon",
+                "ja_JP": "ジャンプビーコン"
+            }
+        },
+        "special": {
+            "key": "missile",
+            "aliases": [],
+            "name": {
+                "en_US": "Tenta Missiles",
+                "ja_JP": "マルチミサイル"
+            }
+        },
+        "reskin_of": "drivewiper_deco"
+    },
+    {
+        "key": "drivewiper_rust",
+        "aliases": [
+            "8012",
+            "splatana_wiper_rus_t"
+        ],
+        "type": {
+            "key": "wiper",
+            "aliases": [],
+            "name": {
+                "en_US": "Splatanas",
+                "ja_JP": "ワイパー"
+            }
+        },
+        "name": {
+            "en_US": "Splatana Wiper RUS-T",
+            "ja_JP": "ドライブワイパーRUST"
+        },
+        "matching_range": 13,
+        "main": "drivewiper",
+        "sub": {
+            "key": "curlingbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Curling Bomb",
+                "ja_JP": "カーリングボム"
+            }
+        },
+        "special": {
+            "key": "ultrashot",
+            "aliases": [],
+            "name": {
+                "en_US": "Trizooka",
+                "ja_JP": "ウルトラショット"
+            }
+        },
+        "reskin_of": "drivewiper_rust"
+    },
+    {
+        "key": "jimuwiper",
+        "aliases": [
+            "splatana_stamper",
+            "8000"
+        ],
+        "type": {
+            "key": "wiper",
+            "aliases": [],
+            "name": {
+                "en_US": "Splatanas",
+                "ja_JP": "ワイパー"
+            }
+        },
+        "name": {
+            "en_US": "Splatana Stamper",
+            "ja_JP": "ジムワイパー"
+        },
+        "matching_range": 16.5,
+        "main": "jimuwiper",
+        "sub": {
+            "key": "quickbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Burst Bomb",
+                "ja_JP": "クイックボム"
+            }
+        },
+        "special": {
+            "key": "shokuwander",
+            "aliases": [],
+            "name": {
+                "en_US": "Zipcaster",
+                "ja_JP": "ショクワンダー"
+            }
+        },
+        "reskin_of": "jimuwiper"
+    },
+    {
+        "key": "jimuwiper_fuu",
+        "aliases": [
+            "8002",
+            "stickerz_splatana_stamper"
+        ],
+        "type": {
+            "key": "wiper",
+            "aliases": [],
+            "name": {
+                "en_US": "Splatanas",
+                "ja_JP": "ワイパー"
+            }
+        },
+        "name": {
+            "en_US": "Stickerz Splatana Stamper",
+            "ja_JP": "ジムワイパー封"
+        },
+        "matching_range": 16.5,
+        "main": "jimuwiper",
+        "sub": {
+            "key": "robotbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Autobomb",
+                "ja_JP": "ロボットボム"
+            }
+        },
+        "special": {
+            "key": "nicedama",
+            "aliases": [],
+            "name": {
+                "en_US": "Booyah Bomb",
+                "ja_JP": "ナイスダマ"
+            }
+        },
+        "reskin_of": "jimuwiper_fuu"
+    },
+    {
+        "key": "jimuwiper_hue",
+        "aliases": [
+            "8001",
+            "neo_splatana_stamper",
+            "splatana_stamper_nouveau"
+        ],
+        "type": {
+            "key": "wiper",
+            "aliases": [],
+            "name": {
+                "en_US": "Splatanas",
+                "ja_JP": "ワイパー"
+            }
+        },
+        "name": {
+            "en_US": "Splatana Stamper Nouveau",
+            "ja_JP": "ジムワイパー・ヒュー"
+        },
+        "matching_range": 16.5,
+        "main": "jimuwiper",
+        "sub": {
+            "key": "poisonmist",
+            "aliases": [],
+            "name": {
+                "en_US": "Toxic Mist",
+                "ja_JP": "ポイズンミスト"
+            }
+        },
+        "special": {
+            "key": "kanitank",
+            "aliases": [],
+            "name": {
+                "en_US": "Crab Tank",
+                "ja_JP": "カニタンク"
+            }
+        },
+        "reskin_of": "jimuwiper_hue"
+    },
+    {
+        "key": "order_wiper_replica",
+        "aliases": [
+            "8005",
+            "order_splatana_replica"
+        ],
+        "type": {
+            "key": "wiper",
+            "aliases": [],
+            "name": {
+                "en_US": "Splatanas",
+                "ja_JP": "ワイパー"
+            }
+        },
+        "name": {
+            "en_US": "Order Splatana Replica",
+            "ja_JP": "オーダーワイパー レプリカ"
+        },
+        "matching_range": 16.5,
+        "main": "jimuwiper",
+        "sub": {
+            "key": "quickbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Burst Bomb",
+                "ja_JP": "クイックボム"
+            }
+        },
+        "special": {
+            "key": "shokuwander",
+            "aliases": [],
+            "name": {
+                "en_US": "Zipcaster",
+                "ja_JP": "ショクワンダー"
+            }
+        },
+        "reskin_of": "jimuwiper"
+    },
+    {
+        "key": "bamboo14mk1",
+        "aliases": [
+            "bamboozler_14_mk_i",
+            "2050"
+        ],
+        "type": {
+            "key": "charger",
+            "aliases": [],
+            "name": {
+                "en_US": "Chargers",
+                "ja_JP": "チャージャー"
+            }
+        },
+        "name": {
+            "en_US": "Bamboozler 14 Mk I",
+            "ja_JP": "14式竹筒銃・甲"
+        },
+        "matching_range": 21,
+        "main": "bamboo14mk1",
+        "sub": {
+            "key": "robotbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Autobomb",
+                "ja_JP": "ロボットボム"
+            }
+        },
+        "special": {
+            "key": "megaphone51",
+            "aliases": [],
+            "name": {
+                "en_US": "Killer Wail 5.1",
+                "ja_JP": "メガホンレーザー5.1ch"
+            }
+        },
+        "reskin_of": "bamboo14mk1"
+    },
+    {
+        "key": "bamboo14mk2",
+        "aliases": [
+            "2051",
+            "bamboozler_14_mk_ii"
+        ],
+        "type": {
+            "key": "charger",
+            "aliases": [],
+            "name": {
+                "en_US": "Chargers",
+                "ja_JP": "チャージャー"
+            }
+        },
+        "name": {
+            "en_US": "Bamboozler 14 Mk II",
+            "ja_JP": "14式竹筒銃・乙"
+        },
+        "matching_range": 21,
+        "main": "bamboo14mk1",
+        "sub": {
+            "key": "tansanbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Fizzy Bomb",
+                "ja_JP": "タンサンボム"
+            }
+        },
+        "special": {
+            "key": "decoy",
+            "aliases": [],
+            "name": {
+                "en_US": "Super Chump",
+                "ja_JP": "デコイチラシ"
+            }
+        },
+        "reskin_of": "bamboo14mk2"
+    },
+    {
+        "key": "liter4k",
+        "aliases": [
+            "e_liter_4k",
+            "2030"
+        ],
+        "type": {
+            "key": "charger",
+            "aliases": [],
+            "name": {
+                "en_US": "Chargers",
+                "ja_JP": "チャージャー"
+            }
+        },
+        "name": {
+            "en_US": "E-liter 4K",
+            "ja_JP": "リッター4K"
+        },
+        "matching_range": 31,
+        "main": "liter4k",
+        "sub": {
+            "key": "trap",
+            "aliases": [],
+            "name": {
+                "en_US": "Ink Mine",
+                "ja_JP": "トラップ"
+            }
+        },
+        "special": {
+            "key": "hopsonar",
+            "aliases": [],
+            "name": {
+                "en_US": "Wave Breaker",
+                "ja_JP": "ホップソナー"
+            }
+        },
+        "reskin_of": "liter4k"
+    },
+    {
+        "key": "liter4k_custom",
+        "aliases": [
+            "2031",
+            "custom_e_liter_4k"
+        ],
+        "type": {
+            "key": "charger",
+            "aliases": [],
+            "name": {
+                "en_US": "Chargers",
+                "ja_JP": "チャージャー"
+            }
+        },
+        "name": {
+            "en_US": "Custom E-liter 4K",
+            "ja_JP": "リッター4Kカスタム"
+        },
+        "matching_range": 31,
+        "main": "liter4k",
+        "sub": {
+            "key": "jumpbeacon",
+            "aliases": [],
+            "name": {
+                "en_US": "Squid Beakon",
+                "ja_JP": "ジャンプビーコン"
+            }
+        },
+        "special": {
+            "key": "teioika",
+            "aliases": [],
+            "name": {
+                "en_US": "Kraken Royale",
+                "ja_JP": "テイオウイカ"
+            }
+        },
+        "reskin_of": "liter4k_custom"
+    },
+    {
+        "key": "liter4k_scope",
+        "aliases": [
+            "e_liter_4k_scope",
+            "2040"
+        ],
+        "type": {
+            "key": "charger",
+            "aliases": [],
+            "name": {
+                "en_US": "Chargers",
+                "ja_JP": "チャージャー"
+            }
+        },
+        "name": {
+            "en_US": "E-liter 4K Scope",
+            "ja_JP": "4Kスコープ"
+        },
+        "matching_range": 33,
+        "main": "liter4k_scope",
+        "sub": {
+            "key": "trap",
+            "aliases": [],
+            "name": {
+                "en_US": "Ink Mine",
+                "ja_JP": "トラップ"
+            }
+        },
+        "special": {
+            "key": "hopsonar",
+            "aliases": [],
+            "name": {
+                "en_US": "Wave Breaker",
+                "ja_JP": "ホップソナー"
+            }
+        },
+        "reskin_of": "liter4k_scope"
+    },
+    {
+        "key": "liter4k_scope_custom",
+        "aliases": [
+            "2041",
+            "custom_e_liter_4k_scope"
+        ],
+        "type": {
+            "key": "charger",
+            "aliases": [],
+            "name": {
+                "en_US": "Chargers",
+                "ja_JP": "チャージャー"
+            }
+        },
+        "name": {
+            "en_US": "Custom E-liter 4K Scope",
+            "ja_JP": "4Kスコープカスタム"
+        },
+        "matching_range": 33,
+        "main": "liter4k_scope",
+        "sub": {
+            "key": "jumpbeacon",
+            "aliases": [],
+            "name": {
+                "en_US": "Squid Beakon",
+                "ja_JP": "ジャンプビーコン"
+            }
+        },
+        "special": {
+            "key": "teioika",
+            "aliases": [],
+            "name": {
+                "en_US": "Kraken Royale",
+                "ja_JP": "テイオウイカ"
+            }
+        },
+        "reskin_of": "liter4k_scope_custom"
+    },
+    {
+        "key": "order_charger_replica",
+        "aliases": [
+            "2015"
+        ],
+        "type": {
+            "key": "charger",
+            "aliases": [],
+            "name": {
+                "en_US": "Chargers",
+                "ja_JP": "チャージャー"
+            }
+        },
+        "name": {
+            "en_US": "Order Charger Replica",
+            "ja_JP": "オーダーチャージャー レプリカ"
+        },
+        "matching_range": 26,
+        "main": "splatcharger",
+        "sub": {
+            "key": "splashbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Splat Bomb",
+                "ja_JP": "スプラッシュボム"
+            }
+        },
+        "special": {
+            "key": "kyuinki",
+            "aliases": [],
+            "name": {
+                "en_US": "Ink Vac",
+                "ja_JP": "キューインキ"
+            }
+        },
+        "reskin_of": "splatcharger"
+    },
+    {
+        "key": "rpen_5b",
+        "aliases": [
+            "2071",
+            "snipewriter_5b"
+        ],
+        "type": {
+            "key": "charger",
+            "aliases": [],
+            "name": {
+                "en_US": "Chargers",
+                "ja_JP": "チャージャー"
+            }
+        },
+        "name": {
+            "en_US": "Snipewriter 5B",
+            "ja_JP": "R-PEN/5B"
+        },
+        "matching_range": 26,
+        "main": "rpen_5h",
+        "sub": {
+            "key": "splashshield",
+            "aliases": [],
+            "name": {
+                "en_US": "Splash Wall",
+                "ja_JP": "スプラッシュシールド"
+            }
+        },
+        "special": {
+            "key": "amefurashi",
+            "aliases": [],
+            "name": {
+                "en_US": "Ink Storm",
+                "ja_JP": "アメフラシ"
+            }
+        },
+        "reskin_of": "rpen_5b"
+    },
+    {
+        "key": "rpen_5h",
+        "aliases": [
+            "snipewriter_5h",
+            "2070"
+        ],
+        "type": {
+            "key": "charger",
+            "aliases": [],
+            "name": {
+                "en_US": "Chargers",
+                "ja_JP": "チャージャー"
+            }
+        },
+        "name": {
+            "en_US": "Snipewriter 5H",
+            "ja_JP": "R-PEN/5H"
+        },
+        "matching_range": 26,
+        "main": "rpen_5h",
+        "sub": {
+            "key": "sprinkler",
+            "aliases": [],
+            "name": {
+                "en_US": "Sprinkler",
+                "ja_JP": "スプリンクラー"
+            }
+        },
+        "special": {
+            "key": "energystand",
+            "aliases": [],
+            "name": {
+                "en_US": "Tacticooler",
+                "ja_JP": "エナジースタンド"
+            }
+        },
+        "reskin_of": "rpen_5h"
+    },
+    {
+        "key": "soytuber",
+        "aliases": [
+            "goo_tuber",
+            "2060"
+        ],
+        "type": {
+            "key": "charger",
+            "aliases": [],
+            "name": {
+                "en_US": "Chargers",
+                "ja_JP": "チャージャー"
+            }
+        },
+        "name": {
+            "en_US": "Goo Tuber",
+            "ja_JP": "ソイチューバー"
+        },
+        "matching_range": 21,
+        "main": "soytuber",
+        "sub": {
+            "key": "torpedo",
+            "aliases": [],
+            "name": {
+                "en_US": "Torpedo",
+                "ja_JP": "トーピード"
+            }
+        },
+        "special": {
+            "key": "missile",
+            "aliases": [],
+            "name": {
+                "en_US": "Tenta Missiles",
+                "ja_JP": "マルチミサイル"
+            }
+        },
+        "reskin_of": "soytuber"
+    },
+    {
+        "key": "soytuber_custom",
+        "aliases": [
+            "2061",
+            "custom_goo_tuber"
+        ],
+        "type": {
+            "key": "charger",
+            "aliases": [],
+            "name": {
+                "en_US": "Chargers",
+                "ja_JP": "チャージャー"
+            }
+        },
+        "name": {
+            "en_US": "Custom Goo Tuber",
+            "ja_JP": "ソイチューバーカスタム"
+        },
+        "matching_range": 21,
+        "main": "soytuber",
+        "sub": {
+            "key": "tansanbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Fizzy Bomb",
+                "ja_JP": "タンサンボム"
+            }
+        },
+        "special": {
+            "key": "ultrahanko",
+            "aliases": [],
+            "name": {
+                "en_US": "Ultra Stamp",
+                "ja_JP": "ウルトラハンコ"
+            }
+        },
+        "reskin_of": "soytuber_custom"
+    },
+    {
+        "key": "splatcharger",
+        "aliases": [
+            "splat_charger",
+            "2010"
+        ],
+        "type": {
+            "key": "charger",
+            "aliases": [],
+            "name": {
+                "en_US": "Chargers",
+                "ja_JP": "チャージャー"
+            }
+        },
+        "name": {
+            "en_US": "Splat Charger",
+            "ja_JP": "スプラチャージャー"
+        },
+        "matching_range": 26,
+        "main": "splatcharger",
+        "sub": {
+            "key": "splashbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Splat Bomb",
+                "ja_JP": "スプラッシュボム"
+            }
+        },
+        "special": {
+            "key": "kyuinki",
+            "aliases": [],
+            "name": {
+                "en_US": "Ink Vac",
+                "ja_JP": "キューインキ"
+            }
+        },
+        "reskin_of": "splatcharger"
+    },
+    {
+        "key": "splatcharger_collabo",
+        "aliases": [
+            "2011",
+            "z_f_splat_charger"
+        ],
+        "type": {
+            "key": "charger",
+            "aliases": [],
+            "name": {
+                "en_US": "Chargers",
+                "ja_JP": "チャージャー"
+            }
+        },
+        "name": {
+            "en_US": "Z+F Splat Charger",
+            "ja_JP": "スプラチャージャーコラボ"
+        },
+        "matching_range": 26,
+        "main": "splatcharger",
+        "sub": {
+            "key": "splashshield",
+            "aliases": [],
+            "name": {
+                "en_US": "Splash Wall",
+                "ja_JP": "スプラッシュシールド"
+            }
+        },
+        "special": {
+            "key": "tripletornado",
+            "aliases": [],
+            "name": {
+                "en_US": "Triple Inkstrike",
+                "ja_JP": "トリプルトルネード"
+            }
+        },
+        "reskin_of": "splatcharger_collabo"
+    },
+    {
+        "key": "splatcharger_frst",
+        "aliases": [
+            "2012",
+            "splat_charger_cam_o"
+        ],
+        "type": {
+            "key": "charger",
+            "aliases": [],
+            "name": {
+                "en_US": "Chargers",
+                "ja_JP": "チャージャー"
+            }
+        },
+        "name": {
+            "en_US": "Splat Charger CAM-O",
+            "ja_JP": "スプラチャージャーFRST"
+        },
+        "matching_range": 26,
+        "main": "splatcharger",
+        "sub": {
+            "key": "sprinkler",
+            "aliases": [],
+            "name": {
+                "en_US": "Sprinkler",
+                "ja_JP": "スプリンクラー"
+            }
+        },
+        "special": {
+            "key": "kanitank",
+            "aliases": [],
+            "name": {
+                "en_US": "Crab Tank",
+                "ja_JP": "カニタンク"
+            }
+        },
+        "reskin_of": "splatcharger_frst"
+    },
+    {
+        "key": "splatscope",
+        "aliases": [
+            "splatterscope",
+            "2020"
+        ],
+        "type": {
+            "key": "charger",
+            "aliases": [],
+            "name": {
+                "en_US": "Chargers",
+                "ja_JP": "チャージャー"
+            }
+        },
+        "name": {
+            "en_US": "Splatterscope",
+            "ja_JP": "スプラスコープ"
+        },
+        "matching_range": 26.5,
+        "main": "splatscope",
+        "sub": {
+            "key": "splashbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Splat Bomb",
+                "ja_JP": "スプラッシュボム"
+            }
+        },
+        "special": {
+            "key": "kyuinki",
+            "aliases": [],
+            "name": {
+                "en_US": "Ink Vac",
+                "ja_JP": "キューインキ"
+            }
+        },
+        "reskin_of": "splatscope"
+    },
+    {
+        "key": "splatscope_collabo",
+        "aliases": [
+            "2021",
+            "z_f_splatterscope"
+        ],
+        "type": {
+            "key": "charger",
+            "aliases": [],
+            "name": {
+                "en_US": "Chargers",
+                "ja_JP": "チャージャー"
+            }
+        },
+        "name": {
+            "en_US": "Z+F Splatterscope",
+            "ja_JP": "スプラスコープコラボ"
+        },
+        "matching_range": 26.5,
+        "main": "splatscope",
+        "sub": {
+            "key": "splashshield",
+            "aliases": [],
+            "name": {
+                "en_US": "Splash Wall",
+                "ja_JP": "スプラッシュシールド"
+            }
+        },
+        "special": {
+            "key": "tripletornado",
+            "aliases": [],
+            "name": {
+                "en_US": "Triple Inkstrike",
+                "ja_JP": "トリプルトルネード"
+            }
+        },
+        "reskin_of": "splatscope_collabo"
+    },
+    {
+        "key": "splatscope_frst",
+        "aliases": [
+            "2022",
+            "splatterscope_cam_o"
+        ],
+        "type": {
+            "key": "charger",
+            "aliases": [],
+            "name": {
+                "en_US": "Chargers",
+                "ja_JP": "チャージャー"
+            }
+        },
+        "name": {
+            "en_US": "Splatterscope CAM-O",
+            "ja_JP": "スプラスコープFRST"
+        },
+        "matching_range": 26.5,
+        "main": "splatscope",
+        "sub": {
+            "key": "sprinkler",
+            "aliases": [],
+            "name": {
+                "en_US": "Sprinkler",
+                "ja_JP": "スプリンクラー"
+            }
+        },
+        "special": {
+            "key": "kanitank",
+            "aliases": [],
+            "name": {
+                "en_US": "Crab Tank",
+                "ja_JP": "カニタンク"
+            }
+        },
+        "reskin_of": "splatscope_frst"
+    },
+    {
+        "key": "squiclean_a",
+        "aliases": [
+            "classic_squiffer",
+            "2000"
+        ],
+        "type": {
+            "key": "charger",
+            "aliases": [],
+            "name": {
+                "en_US": "Chargers",
+                "ja_JP": "チャージャー"
+            }
+        },
+        "name": {
+            "en_US": "Classic Squiffer",
+            "ja_JP": "スクイックリンα"
+        },
+        "matching_range": 18.5,
+        "main": "squiclean_a",
+        "sub": {
+            "key": "pointsensor",
+            "aliases": [],
+            "name": {
+                "en_US": "Point Sensor",
+                "ja_JP": "ポイントセンサー"
+            }
+        },
+        "special": {
+            "key": "greatbarrier",
+            "aliases": [],
+            "name": {
+                "en_US": "Big Bubbler",
+                "ja_JP": "グレートバリア"
+            }
+        },
+        "reskin_of": "squiclean_a"
+    },
+    {
+        "key": "squiclean_b",
+        "aliases": [
+            "2001",
+            "new_squiffer"
+        ],
+        "type": {
+            "key": "charger",
+            "aliases": [],
+            "name": {
+                "en_US": "Chargers",
+                "ja_JP": "チャージャー"
+            }
+        },
+        "name": {
+            "en_US": "New Squiffer",
+            "ja_JP": "スクイックリンβ"
+        },
+        "matching_range": 18.5,
+        "main": "squiclean_a",
+        "sub": {
+            "key": "robotbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Autobomb",
+                "ja_JP": "ロボットボム"
+            }
+        },
+        "special": {
+            "key": "shokuwander",
+            "aliases": [],
+            "name": {
+                "en_US": "Zipcaster",
+                "ja_JP": "ショクワンダー"
+            }
+        },
+        "reskin_of": "squiclean_b"
+    },
+    {
+        "key": "bucketslosher",
+        "aliases": [
+            "slosher",
+            "3000"
+        ],
+        "type": {
+            "key": "slosher",
+            "aliases": [],
+            "name": {
+                "en_US": "Sloshers",
+                "ja_JP": "スロッシャー"
+            }
+        },
+        "name": {
+            "en_US": "Slosher",
+            "ja_JP": "バケットスロッシャー"
+        },
+        "matching_range": 14.5,
+        "main": "bucketslosher",
+        "sub": {
+            "key": "splashbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Splat Bomb",
+                "ja_JP": "スプラッシュボム"
+            }
+        },
+        "special": {
+            "key": "tripletornado",
+            "aliases": [],
+            "name": {
+                "en_US": "Triple Inkstrike",
+                "ja_JP": "トリプルトルネード"
+            }
+        },
+        "reskin_of": "bucketslosher"
+    },
+    {
+        "key": "bucketslosher_deco",
+        "aliases": [
+            "3001",
+            "slosher_deco"
+        ],
+        "type": {
+            "key": "slosher",
+            "aliases": [],
+            "name": {
+                "en_US": "Sloshers",
+                "ja_JP": "スロッシャー"
+            }
+        },
+        "name": {
+            "en_US": "Slosher Deco",
+            "ja_JP": "バケットスロッシャーデコ"
+        },
+        "matching_range": 14.5,
+        "main": "bucketslosher",
+        "sub": {
+            "key": "linemarker",
+            "aliases": [],
+            "name": {
+                "en_US": "Angle Shooter",
+                "ja_JP": "ラインマーカー"
+            }
+        },
+        "special": {
+            "key": "shokuwander",
+            "aliases": [],
+            "name": {
+                "en_US": "Zipcaster",
+                "ja_JP": "ショクワンダー"
+            }
+        },
+        "reskin_of": "bucketslosher_deco"
+    },
+    {
+        "key": "explosher",
+        "aliases": [
+            "3040"
+        ],
+        "type": {
+            "key": "slosher",
+            "aliases": [],
+            "name": {
+                "en_US": "Sloshers",
+                "ja_JP": "スロッシャー"
+            }
+        },
+        "name": {
+            "en_US": "Explosher",
+            "ja_JP": "エクスプロッシャー"
+        },
+        "matching_range": 20.7,
+        "main": "explosher",
+        "sub": {
+            "key": "pointsensor",
+            "aliases": [],
+            "name": {
+                "en_US": "Point Sensor",
+                "ja_JP": "ポイントセンサー"
+            }
+        },
+        "special": {
+            "key": "amefurashi",
+            "aliases": [],
+            "name": {
+                "en_US": "Ink Storm",
+                "ja_JP": "アメフラシ"
+            }
+        },
+        "reskin_of": "explosher"
+    },
+    {
+        "key": "explosher_custom",
+        "aliases": [
+            "3041",
+            "custom_explosher"
+        ],
+        "type": {
+            "key": "slosher",
+            "aliases": [],
+            "name": {
+                "en_US": "Sloshers",
+                "ja_JP": "スロッシャー"
+            }
+        },
+        "name": {
+            "en_US": "Custom Explosher",
+            "ja_JP": "エクスプロッシャーカスタム"
+        },
+        "matching_range": 20.7,
+        "main": "explosher",
+        "sub": {
+            "key": "splashshield",
+            "aliases": [],
+            "name": {
+                "en_US": "Splash Wall",
+                "ja_JP": "スプラッシュシールド"
+            }
+        },
+        "special": {
+            "key": "ultra_chakuchi",
+            "aliases": [],
+            "name": {
+                "en_US": "Triple Splashdown",
+                "ja_JP": "ウルトラチャクチ"
+            }
+        },
+        "reskin_of": "explosher_custom"
+    },
+    {
+        "key": "furo",
+        "aliases": [
+            "bloblobber",
+            "3030"
+        ],
+        "type": {
+            "key": "slosher",
+            "aliases": [],
+            "name": {
+                "en_US": "Sloshers",
+                "ja_JP": "スロッシャー"
+            }
+        },
+        "name": {
+            "en_US": "Bloblobber",
+            "ja_JP": "オーバーフロッシャー"
+        },
+        "matching_range": 15,
+        "main": "furo",
+        "sub": {
+            "key": "sprinkler",
+            "aliases": [],
+            "name": {
+                "en_US": "Sprinkler",
+                "ja_JP": "スプリンクラー"
+            }
+        },
+        "special": {
+            "key": "amefurashi",
+            "aliases": [],
+            "name": {
+                "en_US": "Ink Storm",
+                "ja_JP": "アメフラシ"
+            }
+        },
+        "reskin_of": "furo"
+    },
+    {
+        "key": "furo_deco",
+        "aliases": [
+            "3031",
+            "bloblobber_deco"
+        ],
+        "type": {
+            "key": "slosher",
+            "aliases": [],
+            "name": {
+                "en_US": "Sloshers",
+                "ja_JP": "スロッシャー"
+            }
+        },
+        "name": {
+            "en_US": "Bloblobber Deco",
+            "ja_JP": "オーバーフロッシャーデコ"
+        },
+        "matching_range": 15,
+        "main": "furo",
+        "sub": {
+            "key": "linemarker",
+            "aliases": [],
+            "name": {
+                "en_US": "Angle Shooter",
+                "ja_JP": "ラインマーカー"
+            }
+        },
+        "special": {
+            "key": "teioika",
+            "aliases": [],
+            "name": {
+                "en_US": "Kraken Royale",
+                "ja_JP": "テイオウイカ"
+            }
+        },
+        "reskin_of": "furo_deco"
+    },
+    {
+        "key": "hissen",
+        "aliases": [
+            "tri_slosher",
+            "3010"
+        ],
+        "type": {
+            "key": "slosher",
+            "aliases": [],
+            "name": {
+                "en_US": "Sloshers",
+                "ja_JP": "スロッシャー"
+            }
+        },
+        "name": {
+            "en_US": "Tri-Slosher",
+            "ja_JP": "ヒッセン"
+        },
+        "matching_range": 11,
+        "main": "hissen",
+        "sub": {
+            "key": "poisonmist",
+            "aliases": [],
+            "name": {
+                "en_US": "Toxic Mist",
+                "ja_JP": "ポイズンミスト"
+            }
+        },
+        "special": {
+            "key": "jetpack",
+            "aliases": [],
+            "name": {
+                "en_US": "Inkjet",
+                "ja_JP": "ジェットパック"
+            }
+        },
+        "reskin_of": "hissen"
+    },
+    {
+        "key": "hissen_ash",
+        "aliases": [
+            "3012",
+            "tri_slosher_ash_n"
+        ],
+        "type": {
+            "key": "slosher",
+            "aliases": [],
+            "name": {
+                "en_US": "Sloshers",
+                "ja_JP": "スロッシャー"
+            }
+        },
+        "name": {
+            "en_US": "Tri-Slosher ASH-N",
+            "ja_JP": "ヒッセンASH"
+        },
+        "matching_range": 11,
+        "main": "hissen",
+        "sub": {
+            "key": "splashbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Splat Bomb",
+                "ja_JP": "スプラッシュボム"
+            }
+        },
+        "special": {
+            "key": "suminagasheet",
+            "aliases": [],
+            "name": {
+                "en_US": "Splattercolor Screen",
+                "ja_JP": "スミナガシート"
+            }
+        },
+        "reskin_of": "hissen_ash"
+    },
+    {
+        "key": "hissen_hue",
+        "aliases": [
+            "3011",
+            "tri_slosher_nouveau"
+        ],
+        "type": {
+            "key": "slosher",
+            "aliases": [],
+            "name": {
+                "en_US": "Sloshers",
+                "ja_JP": "スロッシャー"
+            }
+        },
+        "name": {
+            "en_US": "Tri-Slosher Nouveau",
+            "ja_JP": "ヒッセン・ヒュー"
+        },
+        "matching_range": 11,
+        "main": "hissen",
+        "sub": {
+            "key": "tansanbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Fizzy Bomb",
+                "ja_JP": "タンサンボム"
+            }
+        },
+        "special": {
+            "key": "energystand",
+            "aliases": [],
+            "name": {
+                "en_US": "Tacticooler",
+                "ja_JP": "エナジースタンド"
+            }
+        },
+        "reskin_of": "hissen_hue"
+    },
+    {
+        "key": "moprin",
+        "aliases": [
+            "3050",
+            "dread_wringer"
+        ],
+        "type": {
+            "key": "slosher",
+            "aliases": [],
+            "name": {
+                "en_US": "Sloshers",
+                "ja_JP": "スロッシャー"
+            }
+        },
+        "name": {
+            "en_US": "Dread Wringer",
+            "ja_JP": "モップリン"
+        },
+        "matching_range": 15.5,
+        "main": "moprin",
+        "sub": {
+            "key": "kyubanbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Suction Bomb",
+                "ja_JP": "キューバンボム"
+            }
+        },
+        "special": {
+            "key": "sameride",
+            "aliases": [],
+            "name": {
+                "en_US": "Reefslider",
+                "ja_JP": "サメライド"
+            }
+        },
+        "reskin_of": "moprin"
+    },
+    {
+        "key": "moprin_d",
+        "aliases": [
+            "3051",
+            "dread_wringer_d"
+        ],
+        "type": {
+            "key": "slosher",
+            "aliases": [],
+            "name": {
+                "en_US": "Sloshers",
+                "ja_JP": "スロッシャー"
+            }
+        },
+        "name": {
+            "en_US": "Dread Wringer D",
+            "ja_JP": "モップリンD"
+        },
+        "matching_range": 15.5,
+        "main": "moprin",
+        "sub": {
+            "key": "jumpbeacon",
+            "aliases": [],
+            "name": {
+                "en_US": "Squid Beakon",
+                "ja_JP": "ジャンプビーコン"
+            }
+        },
+        "special": {
+            "key": "hopsonar",
+            "aliases": [],
+            "name": {
+                "en_US": "Wave Breaker",
+                "ja_JP": "ホップソナー"
+            }
+        },
+        "reskin_of": "moprin_d"
+    },
+    {
+        "key": "moprin_kaku",
+        "aliases": [
+            "3052",
+            "hornz_dread_wringer"
+        ],
+        "type": {
+            "key": "slosher",
+            "aliases": [],
+            "name": {
+                "en_US": "Sloshers",
+                "ja_JP": "スロッシャー"
+            }
+        },
+        "name": {
+            "en_US": "Hornz Dread Wringer",
+            "ja_JP": "モップリン角"
+        },
+        "matching_range": 15.5,
+        "main": "moprin",
+        "sub": {
+            "key": "curlingbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Curling Bomb",
+                "ja_JP": "カーリングボム"
+            }
+        },
+        "special": {
+            "key": "kanitank",
+            "aliases": [],
+            "name": {
+                "en_US": "Crab Tank",
+                "ja_JP": "カニタンク"
+            }
+        },
+        "reskin_of": "moprin_kaku"
+    },
+    {
+        "key": "order_slosher_replica",
+        "aliases": [
+            "3005"
+        ],
+        "type": {
+            "key": "slosher",
+            "aliases": [],
+            "name": {
+                "en_US": "Sloshers",
+                "ja_JP": "スロッシャー"
+            }
+        },
+        "name": {
+            "en_US": "Order Slosher Replica",
+            "ja_JP": "オーダースロッシャー レプリカ"
+        },
+        "matching_range": 14.5,
+        "main": "bucketslosher",
+        "sub": {
+            "key": "splashbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Splat Bomb",
+                "ja_JP": "スプラッシュボム"
+            }
+        },
+        "special": {
+            "key": "tripletornado",
+            "aliases": [],
+            "name": {
+                "en_US": "Triple Inkstrike",
+                "ja_JP": "トリプルトルネード"
+            }
+        },
+        "reskin_of": "bucketslosher"
+    },
+    {
+        "key": "screwslosher",
+        "aliases": [
+            "sloshing_machine",
+            "3020"
+        ],
+        "type": {
+            "key": "slosher",
+            "aliases": [],
+            "name": {
+                "en_US": "Sloshers",
+                "ja_JP": "スロッシャー"
+            }
+        },
+        "name": {
+            "en_US": "Sloshing Machine",
+            "ja_JP": "スクリュースロッシャー"
+        },
+        "matching_range": 14.7,
+        "main": "screwslosher",
+        "sub": {
+            "key": "tansanbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Fizzy Bomb",
+                "ja_JP": "タンサンボム"
+            }
+        },
+        "special": {
+            "key": "nicedama",
+            "aliases": [],
+            "name": {
+                "en_US": "Booyah Bomb",
+                "ja_JP": "ナイスダマ"
+            }
+        },
+        "reskin_of": "screwslosher"
+    },
+    {
+        "key": "screwslosher_neo",
+        "aliases": [
+            "3021",
+            "sloshing_machine_neo"
+        ],
+        "type": {
+            "key": "slosher",
+            "aliases": [],
+            "name": {
+                "en_US": "Sloshers",
+                "ja_JP": "スロッシャー"
+            }
+        },
+        "name": {
+            "en_US": "Sloshing Machine Neo",
+            "ja_JP": "スクリュースロッシャーネオ"
+        },
+        "matching_range": 14.7,
+        "main": "screwslosher",
+        "sub": {
+            "key": "pointsensor",
+            "aliases": [],
+            "name": {
+                "en_US": "Point Sensor",
+                "ja_JP": "ポイントセンサー"
+            }
+        },
+        "special": {
+            "key": "ultrashot",
+            "aliases": [],
+            "name": {
+                "en_US": "Trizooka",
+                "ja_JP": "ウルトラショット"
+            }
+        },
+        "reskin_of": "screwslosher_neo"
+    },
+    {
+        "key": "barrelspinner",
+        "aliases": [
+            "heavy_splatling",
+            "4010"
+        ],
+        "type": {
+            "key": "spinner",
+            "aliases": [],
+            "name": {
+                "en_US": "Splatlings",
+                "ja_JP": "スピナー"
+            }
+        },
+        "name": {
+            "en_US": "Heavy Splatling",
+            "ja_JP": "バレルスピナー"
+        },
+        "matching_range": 21,
+        "main": "barrelspinner",
+        "sub": {
+            "key": "sprinkler",
+            "aliases": [],
+            "name": {
+                "en_US": "Sprinkler",
+                "ja_JP": "スプリンクラー"
+            }
+        },
+        "special": {
+            "key": "hopsonar",
+            "aliases": [],
+            "name": {
+                "en_US": "Wave Breaker",
+                "ja_JP": "ホップソナー"
+            }
+        },
+        "reskin_of": "barrelspinner"
+    },
+    {
+        "key": "barrelspinner_deco",
+        "aliases": [
+            "4011",
+            "heavy_splatling_deco"
+        ],
+        "type": {
+            "key": "spinner",
+            "aliases": [],
+            "name": {
+                "en_US": "Splatlings",
+                "ja_JP": "スピナー"
+            }
+        },
+        "name": {
+            "en_US": "Heavy Splatling Deco",
+            "ja_JP": "バレルスピナーデコ"
+        },
+        "matching_range": 21,
+        "main": "barrelspinner",
+        "sub": {
+            "key": "pointsensor",
+            "aliases": [],
+            "name": {
+                "en_US": "Point Sensor",
+                "ja_JP": "ポイントセンサー"
+            }
+        },
+        "special": {
+            "key": "teioika",
+            "aliases": [],
+            "name": {
+                "en_US": "Kraken Royale",
+                "ja_JP": "テイオウイカ"
+            }
+        },
+        "reskin_of": "barrelspinner_deco"
+    },
+    {
+        "key": "examiner",
+        "aliases": [
+            "4050",
+            "heavy_edit_splatling"
+        ],
+        "type": {
+            "key": "spinner",
+            "aliases": [],
+            "name": {
+                "en_US": "Splatlings",
+                "ja_JP": "スピナー"
+            }
+        },
+        "name": {
+            "en_US": "Heavy Edit Splatling",
+            "ja_JP": "イグザミナー"
+        },
+        "matching_range": 17,
+        "main": "examiner",
+        "sub": {
+            "key": "curlingbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Curling Bomb",
+                "ja_JP": "カーリングボム"
+            }
+        },
+        "special": {
+            "key": "energystand",
+            "aliases": [],
+            "name": {
+                "en_US": "Tacticooler",
+                "ja_JP": "エナジースタンド"
+            }
+        },
+        "reskin_of": "examiner"
+    },
+    {
+        "key": "examiner_hue",
+        "aliases": [
+            "4051",
+            "heavy_edit_splatling_nouveau"
+        ],
+        "type": {
+            "key": "spinner",
+            "aliases": [],
+            "name": {
+                "en_US": "Splatlings",
+                "ja_JP": "スピナー"
+            }
+        },
+        "name": {
+            "en_US": "Heavy Edit Splatling Nouveau",
+            "ja_JP": "イグザミナー・ヒュー"
+        },
+        "matching_range": 17,
+        "main": "examiner",
+        "sub": {
+            "key": "splashbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Splat Bomb",
+                "ja_JP": "スプラッシュボム"
+            }
+        },
+        "special": {
+            "key": "kanitank",
+            "aliases": [],
+            "name": {
+                "en_US": "Crab Tank",
+                "ja_JP": "カニタンク"
+            }
+        },
+        "reskin_of": "examiner_hue"
+    },
+    {
+        "key": "hydra",
+        "aliases": [
+            "hydra_splatling",
+            "4020"
+        ],
+        "type": {
+            "key": "spinner",
+            "aliases": [],
+            "name": {
+                "en_US": "Splatlings",
+                "ja_JP": "スピナー"
+            }
+        },
+        "name": {
+            "en_US": "Hydra Splatling",
+            "ja_JP": "ハイドラント"
+        },
+        "matching_range": 24.5,
+        "main": "hydra",
+        "sub": {
+            "key": "robotbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Autobomb",
+                "ja_JP": "ロボットボム"
+            }
+        },
+        "special": {
+            "key": "nicedama",
+            "aliases": [],
+            "name": {
+                "en_US": "Booyah Bomb",
+                "ja_JP": "ナイスダマ"
+            }
+        },
+        "reskin_of": "hydra"
+    },
+    {
+        "key": "hydra_atsu",
+        "aliases": [
+            "4022",
+            "torrentz_hydra_splatling"
+        ],
+        "type": {
+            "key": "spinner",
+            "aliases": [],
+            "name": {
+                "en_US": "Splatlings",
+                "ja_JP": "スピナー"
+            }
+        },
+        "name": {
+            "en_US": "Torrentz Hydra Splatling",
+            "ja_JP": "ハイドラント圧"
+        },
+        "matching_range": 24.5,
+        "main": "hydra",
+        "sub": {
+            "key": "sprinkler",
+            "aliases": [],
+            "name": {
+                "en_US": "Sprinkler",
+                "ja_JP": "スプリンクラー"
+            }
+        },
+        "special": {
+            "key": "greatbarrier",
+            "aliases": [],
+            "name": {
+                "en_US": "Big Bubbler",
+                "ja_JP": "グレートバリア"
+            }
+        },
+        "reskin_of": "hydra_atsu"
+    },
+    {
+        "key": "hydra_custom",
+        "aliases": [
+            "4021",
+            "custom_hydra_splatling"
+        ],
+        "type": {
+            "key": "spinner",
+            "aliases": [],
+            "name": {
+                "en_US": "Splatlings",
+                "ja_JP": "スピナー"
+            }
+        },
+        "name": {
+            "en_US": "Custom Hydra Splatling",
+            "ja_JP": "ハイドラントカスタム"
+        },
+        "matching_range": 24.5,
+        "main": "hydra",
+        "sub": {
+            "key": "trap",
+            "aliases": [],
+            "name": {
+                "en_US": "Ink Mine",
+                "ja_JP": "トラップ"
+            }
+        },
+        "special": {
+            "key": "suminagasheet",
+            "aliases": [],
+            "name": {
+                "en_US": "Splattercolor Screen",
+                "ja_JP": "スミナガシート"
+            }
+        },
+        "reskin_of": "hydra_custom"
+    },
+    {
+        "key": "kugelschreiber",
+        "aliases": [
+            "ballpoint_splatling",
+            "4030"
+        ],
+        "type": {
+            "key": "spinner",
+            "aliases": [],
+            "name": {
+                "en_US": "Splatlings",
+                "ja_JP": "スピナー"
+            }
+        },
+        "name": {
+            "en_US": "Ballpoint Splatling",
+            "ja_JP": "クーゲルシュライバー"
+        },
+        "matching_range": 24.5,
+        "main": "kugelschreiber",
+        "sub": {
+            "key": "tansanbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Fizzy Bomb",
+                "ja_JP": "タンサンボム"
+            }
+        },
+        "special": {
+            "key": "jetpack",
+            "aliases": [],
+            "name": {
+                "en_US": "Inkjet",
+                "ja_JP": "ジェットパック"
+            }
+        },
+        "reskin_of": "kugelschreiber"
+    },
+    {
+        "key": "kugelschreiber_hue",
+        "aliases": [
+            "4031",
+            "ballpoint_splatling_nouveau"
+        ],
+        "type": {
+            "key": "spinner",
+            "aliases": [],
+            "name": {
+                "en_US": "Splatlings",
+                "ja_JP": "スピナー"
+            }
+        },
+        "name": {
+            "en_US": "Ballpoint Splatling Nouveau",
+            "ja_JP": "クーゲルシュライバー・ヒュー"
+        },
+        "matching_range": 24.5,
+        "main": "kugelschreiber",
+        "sub": {
+            "key": "trap",
+            "aliases": [],
+            "name": {
+                "en_US": "Ink Mine",
+                "ja_JP": "トラップ"
+            }
+        },
+        "special": {
+            "key": "kyuinki",
+            "aliases": [],
+            "name": {
+                "en_US": "Ink Vac",
+                "ja_JP": "キューインキ"
+            }
+        },
+        "reskin_of": "kugelschreiber_hue"
+    },
+    {
+        "key": "nautilus47",
+        "aliases": [
+            "nautilus_47",
+            "4040"
+        ],
+        "type": {
+            "key": "spinner",
+            "aliases": [],
+            "name": {
+                "en_US": "Splatlings",
+                "ja_JP": "スピナー"
+            }
+        },
+        "name": {
+            "en_US": "Nautilus 47",
+            "ja_JP": "ノーチラス47"
+        },
+        "matching_range": 18,
+        "main": "nautilus47",
+        "sub": {
+            "key": "pointsensor",
+            "aliases": [],
+            "name": {
+                "en_US": "Point Sensor",
+                "ja_JP": "ポイントセンサー"
+            }
+        },
+        "special": {
+            "key": "amefurashi",
+            "aliases": [],
+            "name": {
+                "en_US": "Ink Storm",
+                "ja_JP": "アメフラシ"
+            }
+        },
+        "reskin_of": "nautilus47"
+    },
+    {
+        "key": "nautilus79",
+        "aliases": [
+            "4041",
+            "nautilus_79"
+        ],
+        "type": {
+            "key": "spinner",
+            "aliases": [],
+            "name": {
+                "en_US": "Splatlings",
+                "ja_JP": "スピナー"
+            }
+        },
+        "name": {
+            "en_US": "Nautilus 79",
+            "ja_JP": "ノーチラス79"
+        },
+        "matching_range": 18,
+        "main": "nautilus47",
+        "sub": {
+            "key": "kyubanbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Suction Bomb",
+                "ja_JP": "キューバンボム"
+            }
+        },
+        "special": {
+            "key": "ultra_chakuchi",
+            "aliases": [],
+            "name": {
+                "en_US": "Triple Splashdown",
+                "ja_JP": "ウルトラチャクチ"
+            }
+        },
+        "reskin_of": "nautilus79"
+    },
+    {
+        "key": "order_spinner_replica",
+        "aliases": [
+            "4015",
+            "order_splatling_replica"
+        ],
+        "type": {
+            "key": "spinner",
+            "aliases": [],
+            "name": {
+                "en_US": "Splatlings",
+                "ja_JP": "スピナー"
+            }
+        },
+        "name": {
+            "en_US": "Order Splatling Replica",
+            "ja_JP": "オーダースピナー レプリカ"
+        },
+        "matching_range": 21,
+        "main": "barrelspinner",
+        "sub": {
+            "key": "sprinkler",
+            "aliases": [],
+            "name": {
+                "en_US": "Sprinkler",
+                "ja_JP": "スプリンクラー"
+            }
+        },
+        "special": {
+            "key": "hopsonar",
+            "aliases": [],
+            "name": {
+                "en_US": "Wave Breaker",
+                "ja_JP": "ホップソナー"
+            }
+        },
+        "reskin_of": "barrelspinner"
+    },
+    {
+        "key": "splatspinner",
+        "aliases": [
+            "mini_splatling",
+            "4000"
+        ],
+        "type": {
+            "key": "spinner",
+            "aliases": [],
+            "name": {
+                "en_US": "Splatlings",
+                "ja_JP": "スピナー"
+            }
+        },
+        "name": {
+            "en_US": "Mini Splatling",
+            "ja_JP": "スプラスピナー"
+        },
+        "matching_range": 15,
+        "main": "splatspinner",
+        "sub": {
+            "key": "quickbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Burst Bomb",
+                "ja_JP": "クイックボム"
+            }
+        },
+        "special": {
+            "key": "ultrahanko",
+            "aliases": [],
+            "name": {
+                "en_US": "Ultra Stamp",
+                "ja_JP": "ウルトラハンコ"
+            }
+        },
+        "reskin_of": "splatspinner"
+    },
+    {
+        "key": "splatspinner_collabo",
+        "aliases": [
+            "4001",
+            "zink_mini_splatling"
+        ],
+        "type": {
+            "key": "spinner",
+            "aliases": [],
+            "name": {
+                "en_US": "Splatlings",
+                "ja_JP": "スピナー"
+            }
+        },
+        "name": {
+            "en_US": "Zink Mini Splatling",
+            "ja_JP": "スプラスピナーコラボ"
+        },
+        "matching_range": 15,
+        "main": "splatspinner",
+        "sub": {
+            "key": "poisonmist",
+            "aliases": [],
+            "name": {
+                "en_US": "Toxic Mist",
+                "ja_JP": "ポイズンミスト"
+            }
+        },
+        "special": {
+            "key": "greatbarrier",
+            "aliases": [],
+            "name": {
+                "en_US": "Big Bubbler",
+                "ja_JP": "グレートバリア"
+            }
+        },
+        "reskin_of": "splatspinner_collabo"
+    },
+    {
+        "key": "splatspinner_pytn",
+        "aliases": [
+            "4002",
+            "mini_splatling_rtl_r"
+        ],
+        "type": {
+            "key": "spinner",
+            "aliases": [],
+            "name": {
+                "en_US": "Splatlings",
+                "ja_JP": "スピナー"
+            }
+        },
+        "name": {
+            "en_US": "Mini Splatling RTL-R",
+            "ja_JP": "スプラスピナーPYTN"
+        },
+        "matching_range": 15,
+        "main": "splatspinner",
+        "sub": {
+            "key": "jumpbeacon",
+            "aliases": [],
+            "name": {
+                "en_US": "Squid Beakon",
+                "ja_JP": "ジャンプビーコン"
+            }
+        },
+        "special": {
+            "key": "ultrashot",
+            "aliases": [],
+            "name": {
+                "en_US": "Trizooka",
+                "ja_JP": "ウルトラショット"
+            }
+        },
+        "reskin_of": "splatspinner_pytn"
+    },
+    {
+        "key": "brella24mk1",
+        "aliases": [
+            "6030",
+            "recycled_brella_24_mk_i"
+        ],
+        "type": {
+            "key": "brella",
+            "aliases": [],
+            "name": {
+                "en_US": "Brellas",
+                "ja_JP": "シェルター"
+            }
+        },
+        "name": {
+            "en_US": "Recycled Brella 24 Mk I",
+            "ja_JP": "24式張替傘・甲"
+        },
+        "matching_range": 14.5,
+        "main": "brella24mk1",
+        "sub": {
+            "key": "linemarker",
+            "aliases": [],
+            "name": {
+                "en_US": "Angle Shooter",
+                "ja_JP": "ラインマーカー"
+            }
+        },
+        "special": {
+            "key": "greatbarrier",
+            "aliases": [],
+            "name": {
+                "en_US": "Big Bubbler",
+                "ja_JP": "グレートバリア"
+            }
+        },
+        "reskin_of": "brella24mk1"
+    },
+    {
+        "key": "brella24mk2",
+        "aliases": [
+            "6031",
+            "recycled_brella_24_mk_ii"
+        ],
+        "type": {
+            "key": "brella",
+            "aliases": [],
+            "name": {
+                "en_US": "Brellas",
+                "ja_JP": "シェルター"
+            }
+        },
+        "name": {
+            "en_US": "Recycled Brella 24 Mk II",
+            "ja_JP": "24式張替傘・乙"
+        },
+        "matching_range": 14.5,
+        "main": "brella24mk1",
+        "sub": {
+            "key": "poisonmist",
+            "aliases": [],
+            "name": {
+                "en_US": "Toxic Mist",
+                "ja_JP": "ポイズンミスト"
+            }
+        },
+        "special": {
+            "key": "ultra_chakuchi",
+            "aliases": [],
+            "name": {
+                "en_US": "Triple Splashdown",
+                "ja_JP": "ウルトラチャクチ"
+            }
+        },
+        "reskin_of": "brella24mk2"
+    },
+    {
+        "key": "campingshelter",
+        "aliases": [
+            "tenta_brella",
+            "6010"
+        ],
+        "type": {
+            "key": "brella",
+            "aliases": [],
+            "name": {
+                "en_US": "Brellas",
+                "ja_JP": "シェルター"
+            }
+        },
+        "name": {
+            "en_US": "Tenta Brella",
+            "ja_JP": "キャンピングシェルター"
+        },
+        "matching_range": 15,
+        "main": "campingshelter",
+        "sub": {
+            "key": "jumpbeacon",
+            "aliases": [],
+            "name": {
+                "en_US": "Squid Beakon",
+                "ja_JP": "ジャンプビーコン"
+            }
+        },
+        "special": {
+            "key": "kyuinki",
+            "aliases": [],
+            "name": {
+                "en_US": "Ink Vac",
+                "ja_JP": "キューインキ"
+            }
+        },
+        "reskin_of": "campingshelter"
+    },
+    {
+        "key": "campingshelter_crem",
+        "aliases": [
+            "6012",
+            "tenta_brella_cre_m"
+        ],
+        "type": {
+            "key": "brella",
+            "aliases": [],
+            "name": {
+                "en_US": "Brellas",
+                "ja_JP": "シェルター"
+            }
+        },
+        "name": {
+            "en_US": "Tenta Brella CRE-M",
+            "ja_JP": "キャンピングシェルターCREM"
+        },
+        "matching_range": 15,
+        "main": "campingshelter",
+        "sub": {
+            "key": "poisonmist",
+            "aliases": [],
+            "name": {
+                "en_US": "Toxic Mist",
+                "ja_JP": "ポイズンミスト"
+            }
+        },
+        "special": {
+            "key": "decoy",
+            "aliases": [],
+            "name": {
+                "en_US": "Super Chump",
+                "ja_JP": "デコイチラシ"
+            }
+        },
+        "reskin_of": "campingshelter_crem"
+    },
+    {
+        "key": "campingshelter_sorella",
+        "aliases": [
+            "6011",
+            "tenta_sorella_brella"
+        ],
+        "type": {
+            "key": "brella",
+            "aliases": [],
+            "name": {
+                "en_US": "Brellas",
+                "ja_JP": "シェルター"
+            }
+        },
+        "name": {
+            "en_US": "Tenta Sorella Brella",
+            "ja_JP": "キャンピングシェルターソレーラ"
+        },
+        "matching_range": 15,
+        "main": "campingshelter",
+        "sub": {
+            "key": "trap",
+            "aliases": [],
+            "name": {
+                "en_US": "Ink Mine",
+                "ja_JP": "トラップ"
+            }
+        },
+        "special": {
+            "key": "ultrashot",
+            "aliases": [],
+            "name": {
+                "en_US": "Trizooka",
+                "ja_JP": "ウルトラショット"
+            }
+        },
+        "reskin_of": "campingshelter_sorella"
+    },
+    {
+        "key": "order_shelter_replica",
+        "aliases": [
+            "6005",
+            "order_brella_replica"
+        ],
+        "type": {
+            "key": "brella",
+            "aliases": [],
+            "name": {
+                "en_US": "Brellas",
+                "ja_JP": "シェルター"
+            }
+        },
+        "name": {
+            "en_US": "Order Brella Replica",
+            "ja_JP": "オーダーシェルター レプリカ"
+        },
+        "matching_range": 12.5,
+        "main": "parashelter",
+        "sub": {
+            "key": "sprinkler",
+            "aliases": [],
+            "name": {
+                "en_US": "Sprinkler",
+                "ja_JP": "スプリンクラー"
+            }
+        },
+        "special": {
+            "key": "tripletornado",
+            "aliases": [],
+            "name": {
+                "en_US": "Triple Inkstrike",
+                "ja_JP": "トリプルトルネード"
+            }
+        },
+        "reskin_of": "parashelter"
+    },
+    {
+        "key": "parashelter",
+        "aliases": [
+            "splat_brella",
+            "6000"
+        ],
+        "type": {
+            "key": "brella",
+            "aliases": [],
+            "name": {
+                "en_US": "Brellas",
+                "ja_JP": "シェルター"
+            }
+        },
+        "name": {
+            "en_US": "Splat Brella",
+            "ja_JP": "パラシェルター"
+        },
+        "matching_range": 12.5,
+        "main": "parashelter",
+        "sub": {
+            "key": "sprinkler",
+            "aliases": [],
+            "name": {
+                "en_US": "Sprinkler",
+                "ja_JP": "スプリンクラー"
+            }
+        },
+        "special": {
+            "key": "tripletornado",
+            "aliases": [],
+            "name": {
+                "en_US": "Triple Inkstrike",
+                "ja_JP": "トリプルトルネード"
+            }
+        },
+        "reskin_of": "parashelter"
+    },
+    {
+        "key": "parashelter_sorella",
+        "aliases": [
+            "6001",
+            "sorella_brella"
+        ],
+        "type": {
+            "key": "brella",
+            "aliases": [],
+            "name": {
+                "en_US": "Brellas",
+                "ja_JP": "シェルター"
+            }
+        },
+        "name": {
+            "en_US": "Sorella Brella",
+            "ja_JP": "パラシェルターソレーラ"
+        },
+        "matching_range": 12.5,
+        "main": "parashelter",
+        "sub": {
+            "key": "robotbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Autobomb",
+                "ja_JP": "ロボットボム"
+            }
+        },
+        "special": {
+            "key": "jetpack",
+            "aliases": [],
+            "name": {
+                "en_US": "Inkjet",
+                "ja_JP": "ジェットパック"
+            }
+        },
+        "reskin_of": "parashelter_sorella"
+    },
+    {
+        "key": "spygadget",
+        "aliases": [
+            "undercover_brella",
+            "6020"
+        ],
+        "type": {
+            "key": "brella",
+            "aliases": [],
+            "name": {
+                "en_US": "Brellas",
+                "ja_JP": "シェルター"
+            }
+        },
+        "name": {
+            "en_US": "Undercover Brella",
+            "ja_JP": "スパイガジェット"
+        },
+        "matching_range": 11.8,
+        "main": "spygadget",
+        "sub": {
+            "key": "trap",
+            "aliases": [],
+            "name": {
+                "en_US": "Ink Mine",
+                "ja_JP": "トラップ"
+            }
+        },
+        "special": {
+            "key": "sameride",
+            "aliases": [],
+            "name": {
+                "en_US": "Reefslider",
+                "ja_JP": "サメライド"
+            }
+        },
+        "reskin_of": "spygadget"
+    },
+    {
+        "key": "spygadget_ryo",
+        "aliases": [
+            "6022",
+            "patternz_undercover_brella"
+        ],
+        "type": {
+            "key": "brella",
+            "aliases": [],
+            "name": {
+                "en_US": "Brellas",
+                "ja_JP": "シェルター"
+            }
+        },
+        "name": {
+            "en_US": "Patternz Undercover Brella",
+            "ja_JP": "スパイガジェット繚"
+        },
+        "matching_range": 11.8,
+        "main": "spygadget",
+        "sub": {
+            "key": "curlingbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Curling Bomb",
+                "ja_JP": "カーリングボム"
+            }
+        },
+        "special": {
+            "key": "megaphone51",
+            "aliases": [],
+            "name": {
+                "en_US": "Killer Wail 5.1",
+                "ja_JP": "メガホンレーザー5.1ch"
+            }
+        },
+        "reskin_of": "spygadget_ryo"
+    },
+    {
+        "key": "spygadget_sorella",
+        "aliases": [
+            "6021",
+            "undercover_sorella_brella"
+        ],
+        "type": {
+            "key": "brella",
+            "aliases": [],
+            "name": {
+                "en_US": "Brellas",
+                "ja_JP": "シェルター"
+            }
+        },
+        "name": {
+            "en_US": "Undercover Sorella Brella",
+            "ja_JP": "スパイガジェットソレーラ"
+        },
+        "matching_range": 11.8,
+        "main": "spygadget",
+        "sub": {
+            "key": "torpedo",
+            "aliases": [],
+            "name": {
+                "en_US": "Torpedo",
+                "ja_JP": "トーピード"
+            }
+        },
+        "special": {
+            "key": "suminagasheet",
+            "aliases": [],
+            "name": {
+                "en_US": "Splattercolor Screen",
+                "ja_JP": "スミナガシート"
+            }
+        },
+        "reskin_of": "spygadget_sorella"
+    },
+    {
+        "key": "furuido",
+        "aliases": [
+            "7030",
+            "wellstring_v"
+        ],
+        "type": {
+            "key": "stringer",
+            "aliases": [],
+            "name": {
+                "en_US": "Stringers",
+                "ja_JP": "ストリンガー"
+            }
+        },
+        "name": {
+            "en_US": "Wellstring V",
+            "ja_JP": "フルイドV"
+        },
+        "matching_range": 23,
+        "main": "furuido",
+        "sub": {
+            "key": "robotbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Autobomb",
+                "ja_JP": "ロボットボム"
+            }
+        },
+        "special": {
+            "key": "ultrahanko",
+            "aliases": [],
+            "name": {
+                "en_US": "Ultra Stamp",
+                "ja_JP": "ウルトラハンコ"
+            }
+        },
+        "reskin_of": "furuido"
+    },
+    {
+        "key": "furuido_custom",
+        "aliases": [
+            "7031",
+            "custom_wellstring_v"
+        ],
+        "type": {
+            "key": "stringer",
+            "aliases": [],
+            "name": {
+                "en_US": "Stringers",
+                "ja_JP": "ストリンガー"
+            }
+        },
+        "name": {
+            "en_US": "Custom Wellstring V",
+            "ja_JP": "フルイドVカスタム"
+        },
+        "matching_range": 23,
+        "main": "furuido",
+        "sub": {
+            "key": "pointsensor",
+            "aliases": [],
+            "name": {
+                "en_US": "Point Sensor",
+                "ja_JP": "ポイントセンサー"
+            }
+        },
+        "special": {
+            "key": "hopsonar",
+            "aliases": [],
+            "name": {
+                "en_US": "Wave Breaker",
+                "ja_JP": "ホップソナー"
+            }
+        },
+        "reskin_of": "furuido_custom"
+    },
+    {
+        "key": "lact450",
+        "aliases": [
+            "reef_lux_450",
+            "7020"
+        ],
+        "type": {
+            "key": "stringer",
+            "aliases": [],
+            "name": {
+                "en_US": "Stringers",
+                "ja_JP": "ストリンガー"
+            }
+        },
+        "name": {
+            "en_US": "REEF-LUX 450",
+            "ja_JP": "LACT-450"
+        },
+        "matching_range": 15,
+        "main": "lact450",
+        "sub": {
+            "key": "curlingbomb",
+            "aliases": [],
+            "name": {
+                "en_US": "Curling Bomb",
+                "ja_JP": "カーリングボム"
+            }
+        },
+        "special": {
+            "key": "missile",
+            "aliases": [],
+            "name": {
+                "en_US": "Tenta Missiles",
+                "ja_JP": "マルチミサイル"
+            }
+        },
+        "reskin_of": "lact450"
+    },
+    {
+        "key": "lact450_deco",
+        "aliases": [
+            "7021",
+            "reef_lux_450_deco"
+        ],
+        "type": {
+            "key": "stringer",
+            "aliases": [],
+            "name": {
+                "en_US": "Stringers",
+                "ja_JP": "ストリンガー"
+            }
+        },
+        "name": {
+            "en_US": "REEF-LUX 450 Deco",
+            "ja_JP": "LACT-450デコ"
+        },
+        "matching_range": 15,
+        "main": "lact450",
+        "sub": {
+            "key": "splashshield",
+            "aliases": [],
+            "name": {
+                "en_US": "Splash Wall",
+                "ja_JP": "スプラッシュシールド"
+            }
+        },
+        "special": {
+            "key": "sameride",
+            "aliases": [],
+            "name": {
+                "en_US": "Reefslider",
+                "ja_JP": "サメライド"
+            }
+        },
+        "reskin_of": "lact450_deco"
+    },
+    {
+        "key": "lact450_milk",
+        "aliases": [
+            "7022",
+            "reef_lux_450_mil_k"
+        ],
+        "type": {
+            "key": "stringer",
+            "aliases": [],
+            "name": {
+                "en_US": "Stringers",
+                "ja_JP": "ストリンガー"
+            }
+        },
+        "name": {
+            "en_US": "REEF-LUX 450 MIL-K",
+            "ja_JP": "LACT-450MILK"
+        },
+        "matching_range": 15,
+        "main": "lact450",
+        "sub": {
+            "key": "torpedo",
+            "aliases": [],
+            "name": {
+                "en_US": "Torpedo",
+                "ja_JP": "トーピード"
+            }
+        },
+        "special": {
+            "key": "nicedama",
+            "aliases": [],
+            "name": {
+                "en_US": "Booyah Bomb",
+                "ja_JP": "ナイスダマ"
+            }
+        },
+        "reskin_of": "lact450_milk"
+    },
+    {
+        "key": "order_stringer_replica",
+        "aliases": [
+            "7015"
+        ],
+        "type": {
+            "key": "stringer",
+            "aliases": [],
+            "name": {
+                "en_US": "Stringers",
+                "ja_JP": "ストリンガー"
+            }
+        },
+        "name": {
+            "en_US": "Order Stringer Replica",
+            "ja_JP": "オーダーストリンガー レプリカ"
+        },
+        "matching_range": 25,
+        "main": "tristringer",
+        "sub": {
+            "key": "poisonmist",
+            "aliases": [],
+            "name": {
+                "en_US": "Toxic Mist",
+                "ja_JP": "ポイズンミスト"
+            }
+        },
+        "special": {
+            "key": "megaphone51",
+            "aliases": [],
+            "name": {
+                "en_US": "Killer Wail 5.1",
+                "ja_JP": "メガホンレーザー5.1ch"
+            }
+        },
+        "reskin_of": "tristringer"
+    },
+    {
+        "key": "tristringer",
+        "aliases": [
+            "tri_stringer",
+            "7010"
+        ],
+        "type": {
+            "key": "stringer",
+            "aliases": [],
+            "name": {
+                "en_US": "Stringers",
+                "ja_JP": "ストリンガー"
+            }
+        },
+        "name": {
+            "en_US": "Tri-Stringer",
+            "ja_JP": "トライストリンガー"
+        },
+        "matching_range": 25,
+        "main": "tristringer",
+        "sub": {
+            "key": "poisonmist",
+            "aliases": [],
+            "name": {
+                "en_US": "Toxic Mist",
+                "ja_JP": "ポイズンミスト"
+            }
+        },
+        "special": {
+            "key": "megaphone51",
+            "aliases": [],
+            "name": {
+                "en_US": "Killer Wail 5.1",
+                "ja_JP": "メガホンレーザー5.1ch"
+            }
+        },
+        "reskin_of": "tristringer"
+    },
+    {
+        "key": "tristringer_collabo",
+        "aliases": [
+            "7011",
+            "inkline_tri_stringer"
+        ],
+        "type": {
+            "key": "stringer",
+            "aliases": [],
+            "name": {
+                "en_US": "Stringers",
+                "ja_JP": "ストリンガー"
+            }
+        },
+        "name": {
+            "en_US": "Inkline Tri-Stringer",
+            "ja_JP": "トライストリンガーコラボ"
+        },
+        "matching_range": 25,
+        "main": "tristringer",
+        "sub": {
+            "key": "sprinkler",
+            "aliases": [],
+            "name": {
+                "en_US": "Sprinkler",
+                "ja_JP": "スプリンクラー"
+            }
+        },
+        "special": {
+            "key": "decoy",
+            "aliases": [],
+            "name": {
+                "en_US": "Super Chump",
+                "ja_JP": "デコイチラシ"
+            }
+        },
+        "reskin_of": "tristringer_collabo"
+    },
+    {
+        "key": "tristringer_tou",
+        "aliases": [
+            "7012",
+            "bulbz_tri_stringer"
+        ],
+        "type": {
+            "key": "stringer",
+            "aliases": [],
+            "name": {
+                "en_US": "Stringers",
+                "ja_JP": "ストリンガー"
+            }
+        },
+        "name": {
+            "en_US": "Bulbz Tri-Stringer",
+            "ja_JP": "トライストリンガー燈"
+        },
+        "matching_range": 25,
+        "main": "tristringer",
+        "sub": {
+            "key": "linemarker",
+            "aliases": [],
+            "name": {
+                "en_US": "Angle Shooter",
+                "ja_JP": "ラインマーカー"
+            }
+        },
+        "special": {
+            "key": "jetpack",
+            "aliases": [],
+            "name": {
+                "en_US": "Inkjet",
+                "ja_JP": "ジェットパック"
+            }
+        },
+        "reskin_of": "tristringer_tou"
+    }
+]

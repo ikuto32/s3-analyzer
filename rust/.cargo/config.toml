@@ -1,0 +1,7 @@
+# ONNX Runtime prebuilt binaries are downloaded into this cache by the ort-sys build script, and the
+# DLLs next to s3.exe are symbolic links into it. The default cache (%LOCALAPPDATA%\ort.pyke.io) is
+# not safe here: a build started from an MSIX-packaged app (the Claude desktop app, Store PowerShell)
+# writes AppData into that app's private storage, so the links resolve only inside that app and
+# s3.exe exits silently (0xC0000135, DLL not found) everywhere else. Keep the cache on the project drive.
+[env]
+ORT_CACHE_DIR = { value = ".ort-cache", relative = true }

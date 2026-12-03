@@ -1,0 +1,94 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "s3-app",
+      "runtimeExecutable": "V:/projects/s3_analyzer/rust/target/release/s3_app.exe",
+      "runtimeArgs": [
+        "app",
+        "--addr",
+        "127.0.0.1:8765"
+      ],
+      "port": 8765
+    },
+    {
+      "name": "s3-app-test",
+      "runtimeExecutable": "V:/projects/s3_analyzer/rust/target/release/s3_app.exe",
+      "runtimeArgs": [
+        "app",
+        "--addr",
+        "127.0.0.1:8766"
+      ],
+      "port": 8766
+    },
+    {
+      "name": "s3-static",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "V:/projects/s3_analyzer/tools/serve.mjs",
+        "--root",
+        "V:/projects/s3_analyzer/dist",
+        "--port",
+        "8770"
+      ],
+      "port": 8770
+    },
+    {
+      "name": "s3-static-coi",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "V:/projects/s3_analyzer/tools/serve.mjs",
+        "--root",
+        "V:/projects/s3_analyzer/dist",
+        "--port",
+        "8771",
+        "--coi"
+      ],
+      "port": 8771
+    },
+    {
+      "name": "s3-dev",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "V:/projects/s3_analyzer/tools/serve.mjs",
+        "--root",
+        "V:/projects/s3_analyzer/rust/web/app",
+        "--root",
+        "V:/projects/s3_analyzer/dist",
+        "--port",
+        "8772",
+        "--coi"
+      ],
+      "port": 8772
+    },
+    {
+      "name": "s3-static-test",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "V:/projects/s3_analyzer/tools/serve.mjs",
+        "--root",
+        "V:/projects/s3_analyzer/dist",
+        "--root",
+        "V:/projects/s3_analyzer/rust/web/app/test",
+        "--port",
+        "8773",
+        "--cors"
+      ],
+      "port": 8773
+    },
+    {
+      "name": "s3-live-test",
+      "runtimeExecutable": "V:/projects/s3_analyzer/rust/target/release/s3.exe",
+      "runtimeArgs": [
+        "live",
+        "--http",
+        "127.0.0.1:8774",
+        "--source",
+        "V:/projects/s3_analyzer/rust/web/app/test/clips/battle.mp4",
+        "--out",
+        "V:/projects/s3_analyzer/data/ui_check/live_test.json"
+      ],
+      "port": 8774
+    }
+  ]
+}

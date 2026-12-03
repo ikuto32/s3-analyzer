@@ -1,0 +1,23 @@
+// 公開サイトを Cloudflare Workers (静的アセットだけ、Worker のコードなし) に置く設定。
+//
+//   node tools/build.mjs --offline     dist/ を作る (s3 site build --out dist --public)
+//   npx wrangler deploy                dist/ の中身を https://s3-analyzer.ikutotest.xyz/ に置く
+//
+// html_handling "none": ファイルの名前どおりに配る (live.html を /live に転送しない)。ページどうしの
+// リンク、OBS に登録した stream.html?l=... のアドレス、サービスワーカーの範囲が、手元の
+// tools/serve.mjs で確認したものと同じになる。
+// workers_dev / preview_urls は切る: ブラウザの保存 (IndexedDB) はアドレスごとなので、同じサイトが
+// 別のアドレスでも開けると、記録が分かれて見える。
+{
+  "$schema": "https://unpkg.com/wrangler@4/config-schema.json",
+  "name": "s3-analyzer",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "none",
+    "not_found_handling": "none"
+  },
+  "routes": [{ "pattern": "s3-analyzer.ikutotest.xyz", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false
+}

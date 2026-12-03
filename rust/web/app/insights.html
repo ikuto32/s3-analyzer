@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-vR6J03s80lOUKxypze6jDJu6Ff6twf4voh7cQ+FSLWg='; style-src 'self' 'unsafe-inline'; img-src 'self' blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="スプラトゥーン3の試合を画面から読み取り、試合の振り返りと配信用の画面を作る、非公式のファンメイドツールです。映像・録画・戦績はこのブラウザーの中だけで処理します。">
+<title>勝敗の分析 - s3 analyzer</title>
+<script type="application/json" id="texts-en">{"title":"Win/loss analysis - s3 analyzer","app.name":"s3 analyzer","ins.b.head":"Each battle explained","ins.b.more":"Show more","ins.b.note":"Each player's impact: how much their kills, deaths and turf inked, compared with a typical player of their weapon at your level in the same rule, moved your team's win chance (from an even battle; + helps your team). It shows relationships in the numbers, not necessarily causes.","ins.credit":"The numbers about battles in general come from the battle data stat.ink publishes.","ins.g.head":"Gear","ins.g.note":"Players of your weapons at your level, with at least one main's worth of the ability against those without (small numbers: without). Bold impacts differ beyond the noise. It includes differences in who chooses the ability.","ins.m.caution":"From X Battles at your level posted to stat.ink. These are relationships in the numbers, not necessarily causes (a winning team also gets to ink more, and so on).","ins.m.head":"What decides battles at your level","ins.nav.battles":"Battles","ins.nav.gear":"Gear","ins.nav.label":"Sections of the analysis","ins.nav.model":"What decides battles","ins.nav.summary":"Summary","ins.nav.trends":"Tendencies","ins.nav.weapons":"Weapons","ins.run.progress":"Analysis progress","ins.setup.clear":"Remove the analysis","ins.setup.head":"Analyse your battles","ins.setup.how1":"Download your Splatoon 3 JSON export (statink-\u003cname>.json.gz) from your stat.ink page.","ins.setup.how2":"Press “Choose your export…” and pick that file.","ins.setup.how3":"When the analysis is done, the results appear on this page (many battles take a little while).","ins.setup.lead":"The battles you post to stat.ink are compared with X Battles in general at your X Power.","ins.setup.pick":"Choose your export…","ins.setup.private":"The file is read inside this browser. Nothing is sent anywhere, and the result is kept in this browser only.","ins.sum.head":"Key points","ins.t.head":"Your tendencies","ins.title":"Win/loss analysis","ins.w.head":"By weapon","ins.w.note":"Per minute. Small numbers: a typical player of the weapon at your level (per rule, in the mix of rules you played). Green: better than typical, red: worse.","nav.about":"About","nav.insights":"Win/loss analysis","nav.label":"Pages","nav.lang":"Language","nav.live":"Live analysis","nav.review":"Recording review","nav.skip":"Skip to content","nav.stream":"Stream layout","nav.textsize":"Text size"}</script>
+<script data-from="head.js">
+(function () {
+  var q = new URLSearchParams(location.search);
+  var old = q.get("layout");
+  if ((old === "stream" || old === "edit") && /(^|\/)(index\.html)?$/.test(location.pathname)) {
+    q.delete("layout");
+    var rest = q.toString();
+    location.replace((old === "stream" ? "./stream.html" : "./layout.html") + (rest ? "?" + rest : ""));
+    return;
+  }
+  var lang = "";
+  try {
+    var z = +localStorage.getItem("s3.textsize");
+    if (z > 0) document.documentElement.style.setProperty("--fs", String(z));
+    lang = localStorage.getItem("s3.lang") || "";
+  } catch (e) { /* no storage: the default size */ }
+  var pre = self.__s3pre = {};
+  var ask = function (rel) {
+    try {
+      var url = new URL(rel, location.href).href;
+      pre[url] = fetch(url, { cache: "no-cache" });
+      pre[url].catch(function () { /* the module asks again */ });
+    } catch (e) { /* the module asks itself */ }
+  };
+  ask("./locales/ja.json");
+  ask("./locales/en.json");
+  ask("./locales/index.json");
+  ask("./data/manifest.json");
+  lang = (q.get("lang") || lang).toLowerCase();
+  if (lang && lang !== "ja" && lang !== "en" && /^[a-z0-9-]{2,12}$/.test(lang)) ask("./locales/" + lang + ".json");
+  var box = document.getElementById("texts-en");
+  if (box && (lang || ((navigator.language || "ja").toLowerCase().indexOf("ja") === 0 ? "ja" : "en")) === "en") {
+    try {
+      var en = JSON.parse(box.textContent);
+      var ATTRS = [["data-i18n-label", "aria-label"], ["data-i18n-title", "title"], ["data-i18n-alt", "alt"]];
+      var put = function (el) {
+        var id = el.getAttribute("data-i18n");
+        if (id && typeof en[id] === "string" && el.textContent !== en[id]) el.textContent = en[id];
+        for (var i = 0; i < ATTRS.length; i++) {
+          id = el.getAttribute(ATTRS[i][0]);
+          if (id && typeof en[id] === "string" && el.getAttribute(ATTRS[i][1]) !== en[id]) el.setAttribute(ATTRS[i][1], en[id]);
+        }
+      };
+      var met = function (node) {
+        if (node.nodeType === 3) { if (node.parentNode && node.parentNode.nodeType === 1) put(node.parentNode); return; }
+        if (node.nodeType !== 1) return;
+        put(node);
+        var inner = node.querySelectorAll("[data-i18n],[data-i18n-label],[data-i18n-title],[data-i18n-alt]");
+        for (var i = 0; i < inner.length; i++) put(inner[i]);
+      };
+      document.documentElement.lang = "en";
+      if (typeof en.title === "string") document.title = en.title;
+      var reading = new MutationObserver(function (list) {
+        for (var i = 0; i < list.length; i++) {
+          if (list[i].type === "characterData") met(list[i].target);
+          else for (var k = 0; k < list[i].addedNodes.length; k++) met(list[i].addedNodes[k]);
+        }
+      });
+      reading.observe(document.documentElement, { childList: true, subtree: true, characterData: true });
+      document.addEventListener("DOMContentLoaded", function () { reading.disconnect(); });
+    } catch (e) { /* the modules put the texts in when the catalog is there */ }
+  }
+})();
+</script>
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./ui.css">
+<!-- modules: what insights.js imports, asked for together (tools/pages.mjs writes this list) -->
+<link rel="modulepreload" href="./i18n.js">
+<link rel="modulepreload" href="./shell.js">
+<link rel="modulepreload" href="./dom.js">
+<link rel="modulepreload" href="./env.js">
+<link rel="modulepreload" href="./tags.js">
+<link rel="modulepreload" href="./store.js">
+<link rel="modulepreload" href="./features.js">
+<link rel="modulepreload" href="./data.js">
+<link rel="modulepreload" href="./zip.js">
+<!-- /modules -->
+</head>
+<body class="page-insights" data-page="insights">
+<header class="appbar">
+  <a class="skip" href="#main" data-i18n="nav.skip">本文へ移動</a>
+  <a class="brand" href="./" data-page="./"><img src="./icon.svg" alt="" width="22" height="22"><span data-i18n="app.name">s3 analyzer</span></a>
+  <nav aria-label="ページ" data-i18n-label="nav.label">
+    <a href="./live.html" data-page="live.html" data-nav="live" data-i18n="nav.live">ライブ解析</a>
+    <a href="./layout.html" data-page="layout.html" data-nav="layout" data-i18n="nav.stream">配信画面</a>
+    <a href="./review.html" data-page="review.html" data-nav="review" data-i18n="nav.review">録画の振り返り</a>
+    <a href="./insights.html" data-page="insights.html" data-nav="insights" data-i18n="nav.insights">勝敗の分析</a>
+  </nav>
+  <div class="end">
+    <label class="vh" for="lang" data-i18n="nav.lang">表示言語</label>
+    <select id="lang"></select>
+    <label class="vh" for="textsize" data-i18n="nav.textsize">文字の大きさ</label>
+    <select id="textsize"></select>
+    <a href="./about.html" data-page="about.html" data-nav="about" data-i18n="nav.about">このサイトについて</a>
+  </div>
+  <p class="texts-failed" id="texts_failed" role="alert" hidden><span lang="ja" data-ja="nav.texts_failed">文字を読み込めませんでした。ページを読み込み直してください。</span> <span lang="en" data-en="nav.texts_failed">Texts could not be loaded. Reload the page.</span></p>
+</header>
+<main id="main" class="ins">
+  <noscript><p class="intro">このサイトを使うには JavaScript を有効にしてください。 / This site needs JavaScript.</p></noscript>
+  <h1 data-i18n="ins.title">勝敗の分析</h1>
+  <section class="card" id="own" aria-labelledby="own_h">
+    <h2 id="own_h" data-i18n="ins.setup.head">自分の試合を分析する</h2>
+    <p><span data-i18n="ins.setup.lead">stat.ink に投稿している自分の試合を、同じ X パワー帯の X マッチ全体の傾向と比べます。</span> <span data-i18n="ins.setup.private">ファイルはこのブラウザーの中で読み取ります。どこにも送信しません。結果もこのブラウザーの中だけに保存します。</span></p>
+    <ol class="how" id="own_how">
+      <li data-i18n="ins.setup.how1">stat.ink の自分のページから、Splatoon 3 の JSON のエクスポート (statink-&lt;名前&gt;.json.gz) をダウンロードします。</li>
+      <li data-i18n="ins.setup.how2">「エクスポートを選ぶ…」を押して、そのファイルを選びます。</li>
+      <li data-i18n="ins.setup.how3">分析が終わると、このページに結果が出ます (試合が多いと少し時間がかかります)。</li>
+    </ol>
+    <div class="acts">
+      <button class="primary" id="pick" type="button" data-i18n="ins.setup.pick">エクスポートを選ぶ…</button>
+      <button id="clear" type="button" class="danger" hidden data-i18n="ins.setup.clear">分析を消す</button>
+      <input type="file" id="file" accept=".gz,.json,application/gzip,application/json" hidden aria-label="エクスポートを選ぶ…" data-i18n-label="ins.setup.pick">
+      <span class="meta" id="own_now"></span>
+    </div>
+    <div class="prog" id="own_prog" role="progressbar" hidden aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="分析の進み具合" data-i18n-label="ins.run.progress"><i></i></div>
+    <p class="msg" id="own_msg" role="status" aria-live="polite"></p>
+  </section>
+  <nav class="jump" id="inav" hidden aria-label="分析の目次" data-i18n-label="ins.nav.label">
+    <a href="#summary" data-i18n="ins.nav.summary">概要</a>
+    <a href="#battles" data-i18n="ins.nav.battles">試合ごと</a>
+    <a href="#weapons" data-i18n="ins.nav.weapons">ブキ</a>
+    <a href="#gear" data-i18n="ins.nav.gear">ギア</a>
+    <a href="#trends" data-i18n="ins.nav.trends">傾向</a>
+    <a href="#model" data-i18n="ins.nav.model">勝敗を決めるもの</a>
+  </nav>
+  <p class="src" id="src" hidden></p>
+  <section class="card result" id="summary" hidden aria-labelledby="summary_h"><h2 id="summary_h" data-i18n="ins.sum.head">要点</h2><ul class="points" id="points"></ul></section>
+  <section class="card result" id="battles" hidden aria-labelledby="battles_h">
+    <h2 id="battles_h" data-i18n="ins.b.head">試合ごとの説明</h2>
+    <p class="note" data-i18n="ins.b.note">各プレイヤーの「影響」は、そのブキの同じ帯・同じルールの平均的なプレイヤーと比べたキル・デスと塗りが、味方の勝率をどれだけ動かしたかです (五分の試合を基準に、+ は味方に有利)。数字の関係を示すもので、原因とは限りません。</p>
+    <div id="blist"></div>
+    <button id="bmore" type="button" data-i18n="ins.b.more">さらに表示</button>
+  </section>
+  <section class="card result" id="weapons" hidden aria-labelledby="weapons_h">
+    <h2 id="weapons_h" data-i18n="ins.w.head">ブキごとの成績</h2>
+    <p class="note" data-i18n="ins.w.note">1 分あたり。小さい数字は同じブキ・同じ帯の平均的なプレイヤー (ルールごとの平均を、あなたの試合のルールの割合で)。緑は平均より良い、赤は悪い。</p>
+    <div class="scroll" id="wtable"></div>
+  </section>
+  <section class="card result" id="gear" hidden aria-labelledby="gear_h">
+    <h2 id="gear_h" data-i18n="ins.g.head">ギア</h2>
+    <p class="note" data-i18n="ins.g.note">あなたのよく使うブキを、同じ帯で使うプレイヤーのうち、そのギアパワーを 1 つ分 (メイン 1 つ) 以上付けている人と付けていない人の比較 (小さい数字が付けていない人)。影響が太字のものは誤差を超えた差。付ける人の腕前や戦い方の違いも含みます。</p>
+    <div id="gearbox"></div>
+  </section>
+  <section class="card result" id="trends" hidden aria-labelledby="trends_h">
+    <h2 id="trends_h" data-i18n="ins.t.head">あなたの傾向</h2>
+    <p class="note" id="tnote"></p>
+    <div class="grid2" id="tbox"></div>
+  </section>
+  <section class="card result" id="model" hidden aria-labelledby="model_h">
+    <h2 id="model_h" data-i18n="ins.m.head">この帯で勝敗を決めるもの</h2>
+    <p class="note" data-i18n="ins.m.caution">stat.ink に投稿された、あなたと同じ帯の X マッチから。数字の関係を示すもので、原因とは限りません (勝っているチームは塗りやすい、など)。</p>
+    <div id="mbox"></div>
+  </section>
+  <p class="credit" id="credit" hidden><span data-i18n="ins.credit">全体の傾向は、stat.ink が公開している戦績データから作りました。</span> <a href="https://stat.ink/" rel="noopener" target="_blank">stat.ink</a> ・ <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener license" target="_blank">CC BY 4.0</a></p>
+</main>
+<script type="module" src="./insights.js"></script>
+</body>
+</html>

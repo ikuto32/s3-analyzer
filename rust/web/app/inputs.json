@@ -1,0 +1,19 @@
+{
+  "about": "What a capture device's name says it is. Parts of names in lower case, looked for in this order: a virtual camera (a program's output, such as OBS Virtual Camera: never chosen or started by itself), a camera (a webcam), a capture card (chosen first). Used by the pages (engine.js) and by s3 live (rust/src/host/inputs.rs).",
+  "virtual": [
+    "virtual", "vcam", "obs-camera", "obs camera", "manycam", "snap camera", "xsplit", "nvidia broadcast", "streamlabs",
+    "camo", "droidcam", "ivcam", "epoccam", "splitcam", "youcam", "altercam", "e2esoft", "vmix", "wirecast",
+    "logi capture", "chromacam", "mmhmm", "prism lens", "twitch studio", "screen capture recorder", "screen-capture-recorder",
+    "unitycapture", "unity video capture", "dshow screen"
+  ],
+  "camera": [
+    "webcam", "web cam", "web camera", "integrated", "facetime", "hd camera", "usb camera", "ir camera", "front camera",
+    "rear camera", "c920", "c922", "c930", "brio", "streamcam", "kiyo", "lifecam", "hd pro webcam"
+  ],
+  "capture": [
+    "capture", "live gamer", "avermedia", "elgato", "cam link", "game capture", "hd60", "4k60", "hdmi", "usb video",
+    "usb3 video", "video grabber", "razer ripsaw", "ripsaw", "magewell", "blackmagic", "decklink", "hauppauge", "genki",
+    "shadowcast", "mirabox", "live streamer", "evga xr1", "nzxt signal", "gc311", "gc513", "gc553", "gc573", "gc575",
+    "uvc", "ezcap", "acasis", "j5create", "digital av"
+  ]
+}

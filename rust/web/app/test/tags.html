@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<!-- The gear views with made-up players, to look at the names shown in place of icons.
+     test/tags.html?lang=ja|en  &icons=off (as a site built without the icons, whatever the site has)
+     &w=420 or &w=340,420 (panel widths instead of the usual row)  &z=0.9 (a stream panel's text size)
+     window.check() in the console lists, per panel, what reaches past its edges (all 0 when it holds)
+     The names come from test/gear_names.json (node test/tags.mjs &#45;&#45;fixture test/gear_names.json). -->
+<base href="../">
+<title>names in place of icons</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="ui.css">
+<link rel="stylesheet" href="panels.css">
+<style>
+  body { padding:14px 18px 60px; }
+  h1 { font-size:16px; margin:0 0 4px; } h3 { font-size:12px; color:var(--dim); margin:18px 0 6px; }
+  .cols { display:flex; flex-wrap:wrap; gap:14px; align-items:flex-start; }
+  .box { background:var(--panel); border-radius:8px; }
+  .box .w { font-size:11px; color:var(--dim); padding:4px 10px 0; }
+  .box .panel { padding:8px 12px; }
+  .names { display:grid; grid-template-columns:repeat(auto-fill, minmax(250px, 1fr)); gap:3px 18px; font-size:12px; }
+  .names > div { display:flex; gap:8px; align-items:center; border-bottom:1px solid #262c34; padding:2px 0; }
+  .names .full { color:var(--dim); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .wlist { columns:5 220px; font-size:12px; line-height:1.55; }
+</style>
+</head>
+<body class="page-live">
+<h1 id="head"></h1>
+<div class="note" id="mode"></div>
+<h3>gear panel</h3>
+<div class="cols" id="gears"></div>
+<h3>deaths</h3>
+<div class="cols" id="deaths"></div>
+<h3>abilities</h3><div class="names" id="n_ability"></div>
+<h3>subs</h3><div class="names" id="n_sub"></div>
+<h3>specials</h3><div class="names" id="n_special"></div>
+<h3>weapons (whole names)</h3><div class="wlist" id="n_weapon"></div>
+<script type="module">
+const q = new URLSearchParams(location.search);
+const lang = q.get("lang") || "ja";
+if (q.get("icons") === "off") {
+  // as a site built without the icons: its list of files names none
+  const plain = window.fetch.bind(window);
+  window.fetch = async (url, init) => {
+    const r = await plain(url, init);
+    if (!String(url).endsWith("data/manifest.json") || !r.ok) return r;
+    const m = await r.json();
+    for (const k of Object.keys(m.files)) if (k.startsWith("assets/")) delete m.files[k];
+    return new Response(JSON.stringify(m), { headers: { "Content-Type": "application/json" } });
+  };
+}
+const { setLang, t } = await import("./i18n.js");
+const tags = await import("./tags.js");
+const dash = await import("./dashboard.js");
+await setLang(lang);
+const pictures = await tags.loadIcons();
+const N = await (await fetch("test/gear_names.json")).json();
+const nm = it => (lang === "ja" ? it.ja : it.en);
+const item = it => it && ({ key: it.key, name: nm(it), icon: it.icon });
+const by = (list, key) => list.find(x => x.key === key);
+const ab = key => (key === "unknown" ? { key, name: t("ui.gear.unknown"), icon: "assets/skill/Unknown.png" } : item(by(N.abilities, key)));
+document.getElementById("head").textContent = `${lang} / ${pictures ? "icons" : "names"}`;
+document.getElementById("mode").textContent = pictures ? "the site has the icons" : "no icons: every weapon, sub, special and ability by name";
+
+// ---- made-up players: the longest names, a whole build, mains only, one ability twelve times,
+// twelve different abilities, slots not unlocked yet, a player not seen
+const longest = list => list.slice().sort((a, b) => nm(b).length - nm(a).length)[0];
+const player = (wkey, gear, o = {}) => {
+  const w = by(N.weapons, wkey);
+  const pieces = gear.map(pc => pc.map(k => (k ? ab(k) : null)));
+  const ap = new Map();
+  gear.forEach(pc => pc.forEach((k, j) => { if (k && k !== "unknown") ap.set(k, (ap.get(k) || 0) + (j ? 3 : 10)); }));
+  return { team: 0, me: false, seen: 3, weapon: item(w), sub: item(by(N.subs, w.sub)), special: item(by(N.specials, w.special)), gear: pieces,
+           ap: [...ap].sort((a, b) => b[1] - a[1]), full: gear.some(pc => pc.slice(1).some(Boolean)), ...o };
+};
+const mains = (a, b, c) => [[a, null, null, null], [b, null, null, null], [c, null, null, null]];
+const P = [
+  player("sshooter_collabo", [["comeback", "swim_speed_up", "swim_speed_up", "special_saver"], ["ninja_squid", "swim_speed_up", "sub_resistance_up", "sub_resistance_up"], ["stealth_jump", "ink_resistance_up", "quick_super_jump", "special_saver"]], { me: true }),
+  player(longest(N.weapons).key, mains("last_ditch_effort", "ink_saver_main", "ink_recovery_up")),
+  player("nzap85", mains("special_charge_up", "special_charge_up", "special_saver")),
+  player("nzap89", [["quick_respawn", "quick_respawn", "quick_respawn", "quick_respawn"], ["quick_respawn", "quick_respawn", "quick_respawn", "quick_respawn"], ["quick_respawn", "quick_respawn", "quick_respawn", "quick_respawn"]]),
+  player("examiner_hue", [["ink_saver_main", "ink_saver_sub", "ink_recovery_up", "run_speed_up"], ["swim_speed_up", "special_charge_up", "special_saver", "special_power_up"], ["quick_respawn", "quick_super_jump", "sub_power_up", "intensify_action"]], { team: 1 }),
+  player("campingshelter_sorella", [["tenacity", "ink_resistance_up", "unknown", "unknown"], ["respawn_punisher", "sub_resistance_up", "sub_power_up", "unknown"], ["object_shredder", "special_power_up", "special_power_up", "run_speed_up"]], { team: 1 }),
+  player("liter4k_scope_custom", mains("opening_gambit", "thermal_ink", "drop_roller"), { team: 1 }),
+  { team: 1, me: false, seen: 0, weapon: null, sub: null, special: null, gear: [[null, null, null, null], [null, null, null, null], [null, null, null, null]], ap: [], full: false },
+];
+const G = { index: 1, players: P, splatters: [], abilities: [...N.abilities.map(item), ab("unknown")] };
+const keysOf = p => p.gear.map(pc => pc.map(a => a && a.key));
+const deaths = [
+  { t: 100, timer: 251, cause: { kind: "main", name: nm(by(N.weapons, "examiner_hue")) }, progress: 0.5, alive_ours: 3, alive_theirs: 4, count_ours: 100, count_theirs: 62, special_before: 80, special_after: 40, life: 31, killer_gear: keysOf(P[4]) },
+  { t: 160, timer: 191, cause: { kind: "sub", name: nm(by(N.subs, "splashshield")) }, progress: 0.7, alive_ours: 2, alive_theirs: 4, count_ours: 100, count_theirs: 44, special_before: 100, special_full: true, life: 12 },
+  { t: 220, timer: 131, cause: { kind: "special", name: nm(longest(N.specials)) }, progress: 0.3, alive_ours: 4, alive_theirs: 4, count_ours: 71, count_theirs: 44, special_before: 12, special_after: 9, life: 48, killer_gear: keysOf(P[5]) },
+  { t: 260, timer: 91, cause: { kind: "main", name: nm(by(N.weapons, "nzap89")) }, progress: 0.2, alive_ours: 1, alive_theirs: 3, count_ours: 71, count_theirs: 20, special_before: 55, special_after: 30, life: 20, killer_gear: keysOf(P[3]) },
+];
+
+// ---- the panels at several widths (the pages' own drawing code fills the one live panel, whose
+// markup is then kept)
+const widths = q.get("w") ? q.get("w").split(",").map(Number) : [340, 420, 509, 620, 780];
+const z = parseFloat(q.get("z") || "1");
+const gearHtml = `<h2><span>${t("ui.gear.title")}</span> <span class="note" id="gear_note"></span></h2><div class="gear-body" id="gear_body"></div>`;
+const deathHtml = `<h2><span>${t("ui.deaths.title")}</span></h2><div class="tablewrap" id="dwrap"><table><thead><tr><th>#</th><th>${t("ui.deaths.col.time")}</th><th class="l">${t("ui.deaths.col.by")}</th><th class="l c-zone">${t("ui.deaths.col.where")}</th><th class="c-alive">${t("ui.deaths.col.players")}</th><th class="c-count">${t("ui.deaths.col.count")}</th><th>${t("ui.deaths.col.sp")}</th><th class="c-life">${t("ui.deaths.col.alive")}</th></tr></thead><tbody id="dtable"></tbody></table></div><div class="sum" id="dsum"></div><ul id="dadvice"></ul>`;
+function show(host, html, draw) {
+  for (const w of widths) {
+    const box = document.createElement("div");
+    box.className = "box";
+    box.innerHTML = `<div class="w">${w} px${z !== 1 ? ` × ${z}` : ""}</div><section class="panel" style="width:${w * z + 24}px"><div class="inner" style="zoom:${z}">${html}</div></section>`;
+    host.appendChild(box);
+    draw();
+    // the ids move on to the next copy
+    for (const el of box.querySelectorAll("[id]")) el.removeAttribute("id");
+  }
+}
+show(document.getElementById("gears"), gearHtml, () => dash.drawGear(G));
+show(document.getElementById("deaths"), deathHtml, () => dash.drawDeaths(deaths, null, [], G, { trim: false }));
+
+// ---- every name
+for (const [kind, list] of [["ability", [...N.abilities, { key: "unknown", ja: t("ui.gear.unknown"), en: t("ui.gear.unknown") }]], ["sub", N.subs], ["special", N.specials]]) {
+  document.getElementById("n_" + kind).innerHTML = list.map(it => {
+    const i = kind === "ability" ? ab(it.key) : item(it);
+    const tag = kind === "ability" ? tags.abilityChips([[it.key, it.key, null, null]], () => i, { points: true }) : tags.kitName(kind, i).replace('class="s"', 'class="s" style="display:inline;margin-left:8px;font-weight:700"');
+    return `<div>${tag}<span class="full">${dash.esc(i.name)}</span></div>`;
+  }).join("");
+}
+document.getElementById("n_weapon").innerHTML = N.weapons.map(w => `<div>${dash.esc(nm(w))}</div>`).join("");
+// Whether everything stays inside its panel: per panel the elements that reach past its edges,
+// the texts cut short, and how far a table is wider than its panel (all 0 when the layout holds).
+window.check = () => [...document.querySelectorAll(".box")].map(box => {
+  const inner = box.querySelector(".inner"), pr = inner.getBoundingClientRect(), tb = inner.querySelector("table");
+  let over = 0, cut = 0, n = 0;
+  for (const el of inner.querySelectorAll("*")) {
+    const r = el.getBoundingClientRect();
+    if (!r.width || !r.height) continue;
+    n++;
+    if (r.right > pr.right + 1 || r.left < pr.left - 1 || r.bottom > pr.bottom + 1) over++;
+    const cs = getComputedStyle(el);
+    if ((cs.overflowX === "hidden" || cs.textOverflow === "ellipsis") && el.scrollWidth > el.clientWidth + 1) cut++;
+  }
+  return { panel: (tb ? "deaths " : "gear ") + box.querySelector(".w").textContent, height: Math.round(inner.offsetHeight), elements: n, over, cut, table: tb ? Math.max(0, tb.scrollWidth - inner.clientWidth) : 0 };
+});
+window.done = true;
+</script>
+</body>
+</html>

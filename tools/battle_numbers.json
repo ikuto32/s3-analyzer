@@ -1,0 +1,19 @@
+{
+ "clip": "rust/web/app/test/clips/battle.mp4",
+ "read": "rust/web/app/test/analyze.mjs --jobs 1 (the wasm core in Node, the HUD ten times a second)",
+ "battles": [
+  {
+   "rule": "asari",
+   "stage": "decaline",
+   "result": "Lose",
+   "knockout": false,
+   "our_count": 41,
+   "their_count": 41,
+   "judge_our": 58,
+   "judge_their": 59,
+   "my_kills": 5,
+   "my_deaths": 8,
+   "specials_used": 1
+  }
+ ]
+}

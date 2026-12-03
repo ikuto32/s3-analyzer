@@ -1,0 +1,43 @@
+# The repository is public. What may not be public stays out of it: the user's data and recordings,
+# the icons and stage drawings of other authors, cookies and stat.ink exports (all under data/, ignored below).
+
+# the user's data, recordings and large assets (never in the repository)
+# data/ stays out except the small models and glyph templates that change together with the code
+data/*
+!data/models/
+data/models/*
+!data/models/hud/
+!data/models/eval/
+!data/glyphs/
+data/glyphs/*
+!data/glyphs/fonts.json
+!data/glyphs/fonts.report.json
+video/
+video1080/
+clips/
+
+# built things
+dist/
+rust/target/
+rust/target-dev/
+rust/wasm/target/
+rust/.ort-cache/
+rust/web/app/pkg/
+
+# test recordings of the browser app
+rust/web/app/test/clips/
+rust/web/app/test/*.mp4
+
+# Python environments and caches (tools/)
+.venv/
+.venv-sfm/
+.pytest_cache/
+__pycache__/
+*.pyc
+
+# other working copies made for parallel work
+.claude/worktrees/
+node_modules/
+
+# wrangler (Cloudflare Workers): local state of `wrangler dev` / `wrangler deploy`
+.wrangler/

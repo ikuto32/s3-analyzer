@@ -1,0 +1,58 @@
+[
+    {
+        "key": "regular",
+        "name": {
+            "en_US": "Regular Battle",
+            "ja_JP": "レギュラーマッチ"
+        }
+    },
+    {
+        "key": "bankara_challenge",
+        "name": {
+            "en_US": "Anarchy Battle (Series)",
+            "ja_JP": "バンカラマッチ (チャレンジ)"
+        }
+    },
+    {
+        "key": "bankara_open",
+        "name": {
+            "en_US": "Anarchy Battle (Open)",
+            "ja_JP": "バンカラマッチ (オープン)"
+        }
+    },
+    {
+        "key": "xmatch",
+        "name": {
+            "en_US": "X Battle",
+            "ja_JP": "Xマッチ"
+        }
+    },
+    {
+        "key": "event",
+        "name": {
+            "en_US": "Challenge",
+            "ja_JP": "イベントマッチ"
+        }
+    },
+    {
+        "key": "splatfest_challenge",
+        "name": {
+            "en_US": "Splatfest (Pro)",
+            "ja_JP": "フェスマッチ（チャレンジ）"
+        }
+    },
+    {
+        "key": "splatfest_open",
+        "name": {
+            "en_US": "Splatfest (Open)",
+            "ja_JP": "フェスマッチ（オープン）"
+        }
+    },
+    {
+        "key": "private",
+        "name": {
+            "en_US": "Private Battle",
+            "ja_JP": "プライベートマッチ"
+        }
+    }
+]

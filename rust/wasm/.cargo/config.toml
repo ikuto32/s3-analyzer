@@ -1,0 +1,4 @@
+# WebAssembly SIMD (every Chromium since 91, OBS's browser source included): the pixel loops
+# of the HUD readers vectorise
+[target.wasm32-unknown-unknown]
+rustflags = ["-C", "target-feature=+simd128"]

@@ -1,0 +1,486 @@
+/* The data panels (what dashboard.js draws) and the three places they stand in:
+     body.page-live     the live page: panels in a grid under the top bar
+     body.page-stream   the OBS browser source: a 1920x1080 stage, panels placed by the saved layout
+     body.page-layout   the stream layout editor: the same stage scaled into the window, with handles
+   (the review page lays the same panels out itself, ui.css). Colours come from ui.css. */
+
+/* ------------------------------------------------------------ panel contents */
+.panel { min-width:0; }
+.panel > .inner { min-width:0; container-type:inline-size; }
+.panel h2 { margin:0 0 8px; font-size:13.5px; color:var(--dim); font-weight:600; letter-spacing:.03em; flex:none; }
+.panel h2 .note { font-weight:400; letter-spacing:0; }
+.timer { font-size:30px; font-weight:700; font-variant-numeric:tabular-nums; line-height:1.1; }
+.score { display:flex; align-items:baseline; gap:8px; }
+.score .n { font-size:30px; font-weight:800; font-variant-numeric:tabular-nums; line-height:1.1; }
+.score .ours { color:var(--ours); } .score .theirs { color:var(--theirs); }
+.score .lab { font-size:12px; color:var(--dim); }
+.pill { padding:3px 10px; border-radius:999px; background:var(--raised); font-weight:700; font-variant-numeric:tabular-nums; }
+.pill.adv { background:#1f5a34; } .pill.dis { background:#6e2a28; }
+.pill.ready { background:#c2410c; color:#fff; }
+.lead { font-weight:700; }
+.spbar { display:inline-block; width:90px; height:10px; background:#2a323d; border-radius:5px; overflow:hidden; vertical-align:middle; }
+.spbar > div { height:100%; background:#f08020; }
+.spbar.ready > div { background:#fff; }
+.sc .sc-head { display:flex; flex-wrap:wrap; gap:2px 10px; align-items:baseline; color:var(--dim); font-size:13px; }
+.sc .sc-head #ot { color:#ffa94d; font-weight:700; }
+#pen b.ours { color:var(--ours); } #pen b.theirs { color:var(--theirs); }
+.sc .sc-main { display:flex; gap:6px 16px; align-items:center; flex-wrap:wrap; }
+.sc .sc-row { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+.squids { display:inline-flex; gap:3px; align-items:center; }
+.squids i { display:inline-block; width:14px; height:11px; border-radius:5px 5px 3px 3px; background:var(--ours); position:relative; }
+.squids i.t { background:var(--theirs); }
+.squids i.gap { width:6px; background:none; }
+.squids i.dead { background:#3b424b; }
+.squids i.dead::after { content:"✕"; position:absolute; inset:-3px 0 0; font-size:10px; line-height:14px; text-align:center; color:#ff8078; font-style:normal; font-weight:700; }
+.squids i.me { outline:2px solid #fff; outline-offset:1px; }
+/* the special is ready: the game's pastel glow (pink, yellow, white), sliding. It slides as a strip
+   three repeats wide moved by transform, which the compositor does by itself: a moving
+   background-position had the page drawn anew at every frame of the display while a special was
+   ready (on the stream page, most of a battle) */
+.squids i.sp { background:none; overflow:hidden; box-shadow:0 0 6px rgba(255,240,200,.9); }
+.squids i.sp::before { content:""; position:absolute; top:0; bottom:0; left:0; width:900%; background:linear-gradient(120deg, #ffc2ea, #fff6b0, #ffffff, #ffc2ea) 0 0 / calc(100% / 3) 100%; }
+@media (prefers-reduced-motion: no-preference) { .squids i.sp::before { animation:spglow 1.6s linear infinite; } }
+@keyframes spglow { to { transform:translateX(calc(-200% / 3)); } }
+#spteam { margin-left:4px; font-size:.95em; }
+#spteam b { margin-right:6px; font-variant-numeric:tabular-nums; }
+.otbar { display:inline-block; width:10px; height:14px; border:1px solid #9aa5b1; border-radius:2px; margin:0 4px; vertical-align:middle; position:relative; overflow:hidden; background:#111; }
+.otbar i { position:absolute; left:0; right:0; bottom:0; }
+#kdline b { font-size:1.25em; font-variant-numeric:tabular-nums; margin-right:2px; }
+#kdline span.k { margin-right:10px; color:var(--dim); }
+#postline:empty { display:none; }
+#postline { flex-wrap:wrap; gap:4px 6px; }
+#postline .award { padding:1px 6px; border-radius:var(--radius-s); background:var(--raised); border:1px solid var(--line); white-space:nowrap; }
+#flow { width:100%; height:auto; display:block; }
+.legend { display:flex; flex-wrap:wrap; gap:4px 14px; font-size:12px; color:var(--dim); margin-top:4px; flex:none; }
+.legend i { display:inline-block; width:12px; height:8px; border-radius:2px; margin-right:4px; vertical-align:middle; }
+.legend i.spsw { background:linear-gradient(90deg, #ffc2ea, #fff6b0, #ffffff); }
+.legend .mydeath { color:#ff8078; }
+#map { position:relative; width:100%; background:#fff; border-radius:6px; overflow:hidden; }
+#map svg.stage { display:block; width:100%; height:auto; }
+#map .nomap { padding:36px 12px; text-align:center; color:var(--dim); background:var(--raised); border-radius:6px; }
+.mapnote { margin:6px 0 0; font-size:12.5px; color:var(--dim); }
+#stage.onstage .mapnote { margin:4px 0 0; flex:none; }
+#map.nodrawing { background:var(--raised); }
+#map.nodrawing::before { content:attr(data-nodrawing); display:block; padding:6px 8px; font-size:12.5px; color:var(--dim); }
+/* advice and knowledge: the battle's (its panel), a splat's and a life's (rows under theirs) */
+.adv-items { list-style:none; margin:0; padding:0; font-size:13.5px; }
+#advice_list { max-height:340px; overflow-y:auto; }
+.adv-items li { padding:4px 0; border-bottom:1px solid var(--line); white-space:pre-wrap; }
+.adv-items li:last-child { border-bottom:0; }
+.adv-kind { display:inline-block; font-size:11px; font-weight:700; padding:0 6px; margin-right:6px; border-radius:4px; background:var(--raised); color:var(--dim); vertical-align:1px; }
+.adv-kind.advice { color:#ffd27a; } .adv-kind.knowledge { color:#9fd0ff; } .adv-kind.why { color:#ff9f8f; } .adv-kind.note { color:#b9e3a3; }
+tr.advr td { border-top:0; padding-top:0; }
+tr.advr .adv-items { font-size:12.5px; }
+/* the live and review pages show the splat log's advice in the advice panel */
+body.page-live #dadvice, body.page-review #dadvice { display:none; }
+.sum { display:flex; flex-wrap:wrap; gap:6px 14px; margin:8px 0 4px; font-size:12.5px; color:var(--dim); flex:none; }
+.sum b { color:var(--fg); font-variant-numeric:tabular-nums; }
+#dadvice { margin:6px 0 0; padding-left:18px; color:var(--warn); font-size:13.5px; flex:none; }
+#history tr.sel td { background:#27313d; }
+#history tr.sel td:first-child { box-shadow:inset 3px 0 0 var(--accent); }
+.review { color:#ffd84d; font-weight:700; }
+#snap, #gamemsg { display:none; }
+
+/* gear: one row per player (weapon, sub, special, then each piece's main and sub abilities) */
+.gear-body { display:flex; flex-direction:column; gap:6px; min-height:0; }
+.gteam { display:flex; flex-direction:column; }
+.gp { display:flex; align-items:center; gap:6px; padding:2px 0; border-bottom:1px solid var(--line); min-height:26px; white-space:nowrap; overflow:hidden; }
+.gp .who { width:4.6em; flex:none; font-size:11.5px; color:var(--dim); overflow:hidden; text-overflow:ellipsis; }
+.gp.ours .who { color:var(--ours); } .gp.theirs .who { color:var(--theirs); } .gp.me .who { color:#fff; font-weight:700; }
+.gp.unseen .meta { font-size:12px; }
+.gp .kit { display:inline-flex; gap:3px; align-items:center; flex:none; }
+.gp img, .kg img, .gnote img, .gp .none, .gp .txt, .kg .txt { display:inline-block; vertical-align:middle; flex:none; }
+.gp img.w { height:20px; width:34px; object-fit:contain; }
+.gp img.s { width:18px; height:18px; object-fit:contain; }
+.gp .none { width:18px; height:18px; }
+/* a picture the site lacks among the others: the short name in its place; a weapon's name shows */
+.gp .txt, .kg .txt, .gnote .txt { font-size:10.5px; line-height:1.2; padding:1px 3px; border-radius:3px; background:var(--raised); color:var(--fg); white-space:nowrap; }
+.gp.now .wn { display:block; }
+.gp img.m, .kg img.m { width:22px; height:22px; border-radius:50%; background:#0b0e12; object-fit:contain; }
+.gp img.a, .kg img.a, .gnote img.a { width:15px; height:15px; border-radius:50%; background:#0b0e12; object-fit:contain; }
+.gp .pcs { display:inline-flex; flex:none; }
+.gp .pc, .kg .pc { display:inline-flex; align-items:center; gap:1px; margin-right:5px; }
+.gp .wn { font-size:12px; color:var(--fg); overflow:hidden; text-overflow:ellipsis; min-width:0; }
+.gp .ap { font-size:12px; color:var(--dim); margin-left:auto; }
+.gp .ap b, .gnote b { color:var(--fg); font-variant-numeric:tabular-nums; }
+.gnote { font-size:12px; color:var(--dim); padding:3px 0 0; display:flex; flex-wrap:wrap; gap:2px 10px; align-items:center; }
+.gnote img.a { margin-right:2px; }
+.kg { display:inline-flex; margin-left:6px; vertical-align:middle; }
+.kg img.m { width:16px; height:16px; }
+.kg img.a { width:12px; height:12px; }
+.panel.no-ap .gp .ap { display:none; }
+.panel.no-notes .gnote { display:none; }
+@container (max-width: 620px) { .gp .wn { display:none; } }
+@container (max-width: 520px) { .gp .ap, .kg img.a { display:none; } }
+@container (max-width: 400px) { .gp img.a { display:none; } }
+/* gear by name (a site without the icons, tags.js): the weapon's whole name with its sub and its
+   special, then the build: each ability's short name with a large dot per main slot and a small
+   dot per sub slot (in threes), the abilities only a main slot can hold set apart. The build
+   stands beside the names when it fits on their line, under them when it does not. */
+.gp.tx { display:grid; grid-template-columns:4.6em minmax(0, 1fr); column-gap:6px; align-items:start; white-space:normal; overflow:visible; padding:3px 0 4px; min-height:0; }
+.gp.tx .who { padding-top:2px; }
+.gx { display:flex; flex-wrap:wrap; align-items:center; gap:2px 10px; min-width:0; }
+.gk { display:flex; flex-wrap:wrap; align-items:baseline; gap:0 9px; min-width:0; }
+.gp.tx .wn { display:inline; font-size:13px; font-weight:700; color:#f3f6f9; white-space:nowrap; overflow:visible; }
+.gp.tx .wn.unk { font-weight:400; font-size:12px; color:var(--dim); }
+.kt { font-size:12px; color:#cfd6de; white-space:nowrap; }
+.kt.sp { color:#ffd9a0; }
+.kt .s { display:none; }
+.gb { display:flex; flex-wrap:wrap; align-items:center; gap:3px 4px; min-width:0; }
+.abil { display:inline-flex; align-items:center; gap:3px; font-size:11px; line-height:1.2; padding:1px 5px; border-radius:4px; background:#262e38; color:#e8edf3; white-space:nowrap; }
+.abil.only { background:#d5dbe3; color:#12161b; font-weight:700; }
+.abil.unk { background:none; box-shadow:inset 0 0 0 1px #3a4553; color:var(--dim); }
+.dots { display:inline-flex; align-items:center; gap:1.5px; color:#aab4c0; }
+.dots i { display:block; width:4.5px; height:4.5px; border-radius:50%; background:currentColor; flex:none; }
+.dots i.M { width:8px; height:8px; }
+.dots i.g { margin-left:2px; }
+.abil.f-ink .dots { color:#63b3ff; } .abil.f-move .dots { color:#6fdc8c; } .abil.f-spc .dots { color:#ffb454; }
+.abil.f-back .dots { color:#ff8fb1; } .abil.f-sub .dots { color:#c3a6ff; } .abil.f-res .dots { color:#4fd6e0; }
+.gnote .nt { white-space:nowrap; color:var(--fg); }
+.glegend { display:flex; justify-content:flex-end; gap:10px; font-size:11px; color:var(--dim); flex:none; }
+.glegend .lg { display:inline-flex; align-items:center; gap:3px; }
+/* (the layout's "ability totals" switched off: the names without their dots) */
+.panel.no-ap .abil .dots, .panel.no-ap .abil.unk, .panel.no-ap .glegend { display:none; }
+@container (max-width: 520px) { .kt .f { display:none; } .kt .s { display:inline; } }
+/* narrow panels show the main slots alone, as they do with icons (the sub abilities' icons go at
+   the same widths): no ability that fills sub slots only, no small dots */
+@container (max-width: 520px) { .kgb .abil.m0, .kgb .dots i:not(.M) { display:none; } .kgb .abil { font-size:10.5px; } tr.kgr td { padding-bottom:1px; } }
+@container (max-width: 400px) { .gp.tx .abil.m0, .gp.tx .dots i:not(.M), .glegend .lg.sub { display:none; } }
+/* (a very narrow panel, a phone at a large text size: a long weapon name goes on two lines, still whole) */
+@container (max-width: 260px) { .gp.tx .wn, .gp.tx .txt { white-space:normal; overflow-wrap:anywhere; } }
+/* (and a stream panel too short for its rows: layout.js) */
+.gear-body.mains-only .gp.tx .abil.m0, .gear-body.mains-only .gp.tx .dots i:not(.M), .gear-body.mains-only .glegend .lg.sub { display:none; }
+/* (by name, a weapon's whole name is all that tells it: in a table too narrow for it, the name
+   goes on to a second line instead of being cut off at the panel's edge) */
+.no-icons td.c-by { white-space:normal; }
+/* the splatter's build, on a line of its own under the death */
+tr.kgr td { white-space:normal; padding-top:0; }
+.panel:not(.no-gear) tr:has(+ tr.kgr) td { border-bottom:0; padding-bottom:1px; }
+.kgb { display:flex; align-items:baseline; gap:6px; }
+.kgb .kgl { font-size:11px; color:var(--dim); white-space:nowrap; flex:none; }
+.panel.no-gear .kg, .panel.no-gear tr.kgr { display:none; }
+
+/* every player: one table per team (side by side when they fit), kills, deaths and specials as the
+   result screen has them; after the battle each with the number counted during it and the result
+   screen's side by side. Fixed column widths in the text's size: the two tables line up. */
+.pl-body { display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 42em), 1fr)); gap:10px 18px; align-items:start; min-height:0; }
+.pl-body.live { grid-template-columns:repeat(auto-fit, minmax(min(100%, 31em), 1fr)); }
+.pl-wrap { min-width:0; overflow-x:auto; }
+#stage.onstage .pl-wrap { overflow:hidden; }
+.pl-team { font-size:13px; font-variant-numeric:tabular-nums; width:100%; table-layout:fixed; }
+.pl-team col.c-now { width:4em; } .pl-team col.c-res { width:3.8em; } .pl-team col.c-vs { width:4.6em; }
+.pl-team thead th.w { white-space:normal; overflow-wrap:anywhere; }
+.pl-team td.r { background:rgba(255,255,255,.035); }
+.pl-team td, .pl-team th { padding:3px 6px; }
+.pl-team tr.grp th { font-size:11.5px; font-weight:600; text-align:center; border-bottom:0; padding-bottom:0; }
+.pl-team tr.grp th.team { text-align:left; font-size:13px; font-weight:700; }
+.pl-team.ours tr.grp th.team { color:var(--ours); } .pl-team.theirs tr.grp th.team { color:var(--theirs); }
+.pl-team thead tr:last-child th { font-size:11.5px; font-weight:400; }
+/* a line before each pair (counted | result) and before the opponents' たおした / やられた */
+.pl-team th.pair, .pl-team.res tbody > tr > :nth-child(2n):not(.v), .pl-team.res tfoot > tr > :nth-child(2n):not(.v), .pl-team.res thead tr:last-child > :nth-child(2n):not(.v),
+.pl-team .v:not(.v ~ .v):not(.e) { border-left:1px solid var(--line-strong); }
+.pl-team th.who { font-weight:400; color:var(--fg); }
+.pl-team .nm { display:inline-flex; align-items:center; gap:5px; white-space:nowrap; vertical-align:middle; }
+.pl-team .nm .wn.unk { color:var(--dim); font-size:12px; }
+.pl-team .nm img.w { height:18px; width:30px; object-fit:contain; flex:none; }
+.pl-team .squids i { width:12px; height:10px; }
+.pl-team .tag { font-size:11px; font-weight:700; padding:0 5px; border-radius:4px; background:var(--raised); color:#fff; }
+.pl-team tr.me th.who .wn, .pl-team tr.me td { font-weight:700; }
+.pl-team td.na { color:var(--dim); }
+.pl-team tfoot th, .pl-team tfoot td { color:var(--dim); border-bottom:0; }
+.pl-team tfoot td { color:var(--fg); }
+.pl-foot { margin:6px 0 0; font-size:12px; color:var(--dim); flex:none; }
+.panel.no-help .pl-foot { display:none; }
+/* a narrow panel: the column names and the weapons' names wrap, the weapon pictures go */
+@container (max-width: 440px) {
+  .pl-team thead th.w { white-space:normal; }
+  .pl-team .nm { white-space:normal; flex-wrap:wrap; gap:2px 4px; }
+  .pl-team .nm .wn { overflow-wrap:anywhere; min-width:0; }
+  .pl-team .nm img.w { display:none; }
+  .pl-team td, .pl-team th { padding:3px 4px; }
+}
+
+/* narrow panels drop the least needed columns (measured in the panel's own text size) */
+@container (max-width: 960px) { .c-ev .evtag { display:none; } }
+@container (max-width: 860px) { .c-spt { display:none; } }
+@container (max-width: 600px) { .c-ev { display:none; } }
+@container (max-width: 760px) { .c-cause { display:none; } }
+@container (max-width: 660px) { .c-wpn { display:none; } }
+@container (max-width: 560px) { .c-ink { display:none; } }
+@container (max-width: 520px) { .c-count, .c-life { display:none; } }
+@container (max-width: 480px) { .c-cnt { display:none; } }
+@container (max-width: 440px) { td .kind { display:none; } }
+@container (max-width: 400px) { .c-xp { display:none; } }
+@container (max-width: 700px) { .c-ch { display:none; } }
+@container (max-width: 1100px) { .c-aw { display:none; } }
+@container (max-width: 380px) { .c-zone { display:none; } }
+/* (the place of a death comes from the positions: a site without them has no such column) */
+body.no-positions .c-zone { display:none; }
+@container (max-width: 320px) { .c-alive { display:none; } }
+
+/* the evaluation: value, win chance, factors, curve, big swings, the scoreboard review */
+.ev { display:flex; flex-direction:column; }
+.ev .ev-top { display:flex; align-items:center; gap:4px 14px; flex-wrap:wrap; flex:none; }
+.ev .ev-num { font-size:34px; font-weight:800; font-variant-numeric:tabular-nums; min-width:3.2em; line-height:1.1; }
+.ev .ev-win { display:flex; align-items:center; gap:6px; flex:1; min-width:150px; font-variant-numeric:tabular-nums; }
+.ev .ev-win b.ours { color:var(--ours); } .ev .ev-win b.theirs { color:var(--theirs); }
+.ev-bar { flex:1; height:12px; background:var(--theirs); border-radius:6px; overflow:hidden; display:block; }
+/* (the bar is as wide as its box, scaled to the chance: a transform moves on the compositor, where a
+   moving width had the page laid out at every frame of the display, four times a second on the
+   stream page) */
+.ev-bar i { display:block; height:100%; background:var(--ours); transform-origin:left; transition:transform .25s; }
+.ev-factors { display:grid; grid-template-columns:auto minmax(50px, 1fr) 3.4em; gap:2px 8px; align-items:center; font-size:13px; margin:6px 0 2px; flex:none; }
+.ev-factors .lab { white-space:nowrap; } .ev-factors .lab .d { color:var(--dim); margin-left:6px; font-size:.95em; }
+.ev-factors .fb { position:relative; height:10px; background:#232b35; border-radius:3px; }
+.ev-factors .fb i { position:absolute; top:0; bottom:0; border-radius:3px; }
+.ev-factors .fb .mid { position:absolute; top:-2px; bottom:-2px; left:50%; width:1px; background:#657384; }
+.ev-factors .pt { text-align:right; font-variant-numeric:tabular-nums; font-weight:700; }
+#ev_curve { width:100%; display:block; flex:1 1 auto; min-height:56px; }
+.ev-swings { list-style:none; margin:4px 0 0; padding:0; font-size:12.5px; flex:none; }
+.ev-swings li { display:flex; gap:8px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.ev-swings .t, .ev-swings .w { color:var(--dim); font-variant-numeric:tabular-nums; }
+.ev-swings .v { font-weight:700; font-variant-numeric:tabular-nums; min-width:3.2em; text-align:right; }
+/* the input shows no game: what is wrong, and a button to choose another */
+.inputwarn { display:flex; flex-wrap:wrap; gap:6px 12px; align-items:center; margin:6px 0 10px; max-width:none; }
+.inputwarn button { flex:none; }
+.ev-swings li > span:last-child { min-width:0; overflow:hidden; text-overflow:ellipsis; }
+/* (a narrow phone at a large text size: the table scrolls in its own box, never widens the page) */
+.ev-review { font-size:12.5px; flex:none; overflow-x:auto; }
+.ev-review .head { color:var(--dim); margin:6px 0 2px; display:flex; flex-wrap:wrap; gap:2px 10px; }
+.ev-review .head b { color:var(--fg); }
+.ev-review td, .ev-review th { padding:1px 5px; border-bottom:1px solid #222a33; white-space:nowrap; }
+.ev-review th { text-align:right; } .ev-review th.l, .ev-review td.l { text-align:left; }
+.ev-review td { text-align:right; font-variant-numeric:tabular-nums; }
+.ev-review td.l { max-width:11em; overflow:hidden; text-overflow:ellipsis; }
+.ev-review tr.o td.l { border-left:3px solid var(--ours); } .ev-review tr.t td.l { border-left:3px solid var(--theirs); }
+.ev-review tr.me td { font-weight:700; }
+.ev-review .typ { color:var(--dim); font-size:.9em; margin-left:2px; }
+.ev-review .bar { position:relative; display:inline-block; width:70px; height:8px; background:#232b35; border-radius:3px; vertical-align:middle; }
+.ev-review .bar i { position:absolute; top:0; bottom:0; border-radius:3px; } .ev-review .bar .mid { position:absolute; top:-2px; bottom:-2px; left:50%; width:1px; background:#657384; }
+@container (max-width: 470px) { .ev-review .c-sp, .ev-review .c-bar { display:none; } .ev-review td.l { max-width:9.5em; } }
+@container (max-width: 400px) { .ev-review .typ { display:none; } }
+@container (max-width: 360px) { .ev-review td, .ev-review th { padding:1px 3px; } .ev-review th { white-space:normal; line-height:1.15; } .ev-review td.l { max-width:6.5em; } }
+@container (max-width: 340px) { .ev-review .c-bar { display:none; } .ev-factors .lab .d { display:none; } }
+.sc-ev .evmini { display:inline-block; width:90px; height:10px; background:var(--theirs); border-radius:5px; overflow:hidden; vertical-align:middle; }
+.sc-ev .evmini i { display:block; height:100%; background:var(--ours); }
+.sc-ev b { font-variant-numeric:tabular-nums; }
+td.c-ev { white-space:nowrap; font-variant-numeric:tabular-nums; }
+.evtag { margin-left:6px; padding:0 6px; border-radius:8px; font-size:.9em; font-weight:700; color:#fff; }
+.evtag.up { background:#1f5a34; } .evtag.down { background:#6e2a28; }
+/* switched off in the layout */
+.panel.no-curve #ev_curve { display:none; }
+.panel.no-swings #ev_swings { display:none; }
+.panel.no-review #ev_review { display:none; }
+.panel.no-title h2 { display:none; }
+.panel.no-legend .legend, .panel.no-legend .legend-note { display:none; }
+.panel.no-sum .sum { display:none; }
+.panel.no-advice #dadvice { display:none; }
+
+/* ------------------------------------------------------------ panels as cards (live page, review page) */
+body.page-live .panel, body.page-review .panel { background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:11px 13px; }
+body.page-review #flow { aspect-ratio:960 / 300; max-height:340px; }
+body.page-review #ev_curve { aspect-ratio:480 / 130; max-height:220px; }
+body.page-review .ev-swings li { align-items:center; flex-wrap:wrap; white-space:normal; overflow:visible; padding:3px 0; border-bottom:1px solid var(--line); row-gap:0; }
+body.page-review .ev-swings li > span:last-child { flex:1 1 14em; min-width:0; }
+body.page-review .rv-battles td.l { white-space:normal; min-width:9em; }
+body.page-review #dtable td:first-child { white-space:nowrap; }
+@container (max-width: 640px) { .rv-battles .c-xp { display:none; } }
+/* the review page's lives: one row a life, the one the playhead is in marked */
+body.page-review .lives-bar { display:flex; align-items:center; flex-wrap:wrap; gap:6px 10px; margin:0 0 8px; }
+body.page-review .lives-bar .meta { flex:1 1 18em; font-size:12.5px; }
+body.page-review table.lives td:first-child { white-space:nowrap; }
+body.page-review table.lives td.l { white-space:normal; min-width:8em; }
+body.page-review table.lives tr.sel td { background:#27313d; }
+body.page-review table.lives tr.sel td:first-child { box-shadow:inset 3px 0 0 var(--accent); }
+@container (max-width: 860px) { table.lives .c-count { display:none; } }
+@container (max-width: 560px) { table.lives .c-lnum { display:none; } }
+
+/* ------------------------------------------------------------ the live page */
+.livepage { max-width:1760px; margin:0 auto; padding:12px var(--pad) 40px; }
+.livebar { display:flex; align-items:center; flex-wrap:wrap; gap:6px 16px; margin:0 0 10px; }
+.livebar #status { font-weight:600; }
+.livebar .acts { margin-left:auto; }
+#notes { list-style:none; margin:0 0 10px; padding:0; font-size:13px; color:var(--warn); }
+.newtab { margin:-4px 0 10px; font-size:12.5px; }
+/* the battle's recording: on / off, what is being recorded and what is kept */
+.recbar { display:flex; align-items:center; flex-wrap:wrap; gap:6px 14px; margin:0 0 10px; padding:8px 12px; background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); }
+.recbar .check { margin:0; font-weight:600; }
+.recbar #rec_state:empty { display:none; }
+.recbar .acts { display:flex; flex-wrap:wrap; gap:6px; margin-left:auto; }
+.recbar .recnote { flex:1 1 100%; margin:0; font-size:12.5px; }
+#notes:empty { margin:0; }
+#notes li { padding:2px 0; }
+#notes li.bad { color:var(--bad); }
+/* the game with the evaluation beside it, the flow under both, then the lists side by side */
+body.page-live #stage { display:grid; grid-template-columns:minmax(0, 1.35fr) minmax(360px, 1fr); gap:12px; align-items:start;
+  grid-template-areas:"score score" "game eval" "flow flow" "advice advice" "players players" "deaths gear" "session session"; }
+/* (a site with the stage drawings has the map's row above the session) */
+body.page-live:not(.no-map) #stage { grid-template-areas:"score score" "game eval" "flow flow" "advice advice" "players players" "deaths gear" "map map" "session session"; }
+body.page-live #p_score { grid-area:score; } body.page-live #p_game { grid-area:game; } body.page-live #p_eval { grid-area:eval; }
+body.page-live #p_flow { grid-area:flow; } body.page-live #p_players { grid-area:players; } body.page-live #p_deaths { grid-area:deaths; } body.page-live #p_gear { grid-area:gear; }
+body.page-live #p_map { grid-area:map; } body.page-live #p_advice { grid-area:advice; }
+/* while a battle is on: the picture and that it is being read, nothing of the analysis */
+body.page-live.in-battle #stage > .panel:not(#p_game) { display:none; }
+.hold { background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:12px 14px; margin:0 0 12px; }
+.hold h2 { margin:0 0 4px; font-size:16px; }
+.hold p { margin:0; color:var(--dim); max-width:80ch; }
+body.page-live #p_session { grid-area:session; }
+@media (max-width: 1100px) {
+  body.page-live #stage, body.page-live:not(.no-map) #stage { grid-template-columns:minmax(0, 1fr); grid-template-areas:"score" "game" "eval" "flow" "advice" "players" "deaths" "gear" "session"; }
+  body.page-live:not(.no-map) #stage { grid-template-areas:"score" "game" "eval" "flow" "advice" "players" "deaths" "gear" "map" "session"; }
+}
+body.page-live #p_score > .inner { container-type:normal; }
+body.page-live #p_score .sc-grid { display:flex; flex-wrap:wrap; gap:6px 22px; align-items:center; }
+body.page-live #p_score .sc-head { order:5; font-size:14px; }
+body.page-live #p_game { padding:0; overflow:hidden; background:#000; position:relative; }
+body.page-live #video, body.page-live #snap { display:block; width:100%; aspect-ratio:16 / 9; max-height:calc(64vh / var(--fs)); background:#000; object-fit:contain; }
+body.page-live #snap { display:none; }
+body.page-live.viewing #video { display:none; }
+body.page-live.viewing #snap { display:block; }
+body.page-live #flow { aspect-ratio:960 / 300; max-height:340px; }
+body.page-live #ev_curve { aspect-ratio:480 / 120; max-height:200px; }
+/* choosing the input: in the game's place until a capture runs, over the game when it is changed */
+#setup { background:var(--panel); padding:16px 18px; }
+body.page-live #p_game.choosing #video, body.page-live #p_game.choosing #snap { display:none; }
+#setup h2 { margin:0 0 4px; font-size:17px; color:var(--fg); letter-spacing:0; }
+#setup_msg { white-space:pre-line; }
+#setup .intro { color:var(--dim); margin:0 0 12px; max-width:70ch; }
+#setup .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(min(210px, 100%), 1fr)); gap:0 14px; }
+#setup .foot { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:2px; }
+#setup .other { margin:14px 0 0; padding-top:12px; border-top:1px solid var(--line); color:var(--dim); font-size:13.5px; }
+
+/* ------------------------------------------------------------ the stream stage (OBS) and the editor */
+body.page-stream, body.page-layout { overflow:hidden; }
+body.page-stream { background:transparent; }
+body.page-stream #viewport { position:fixed; inset:0; overflow:hidden; }
+/* (`--bar`: the top bar's height as shell.js measures it; until then, what it is on one line at the
+   text size chosen, so that the stage does not jump when the measure comes) */
+body.page-layout #viewport { position:fixed; left:0; top:var(--bar, calc(50px * var(--fs))); bottom:0; right:calc(380px * var(--fs)); overflow:hidden; background:#07090c; }
+#stage.onstage { position:absolute; left:0; top:0; width:1920px; height:1080px; transform-origin:0 0; overflow:hidden; font-size:15px; }
+#stage.bg-dark { background:#0d1015; }
+#stage.bg-black { background:#000; }
+#stage.bg-transparent { background:transparent; }
+body.page-layout #stage.bg-transparent { background:repeating-conic-gradient(#1a1e24 0% 25%, #12151a 0% 50%) 0 0 / 40px 40px; }
+#stage.onstage .panel { position:absolute; overflow:hidden; border-radius:12px; background:rgba(22,26,32,var(--a,0.9)); }
+#stage.onstage .panel > .inner { width:100%; height:100%; zoom:calc(var(--z,1) * var(--stage-text,1) * var(--fit,1)); padding:8px 12px; display:flex; flex-direction:column; overflow:hidden; }
+#stage.onstage .panel.off { display:none; }
+#stage.onstage #p_game { border-radius:0; background:#000; }
+#stage.onstage #p_game > .inner { padding:0; zoom:1; position:relative; }
+body.page-stream #video { width:100%; height:100%; object-fit:contain; background:#000; display:block; }
+body.page-layout #video { display:none; }
+body.page-layout #snap { display:block; width:100%; height:100%; object-fit:contain; }
+#stage.onstage #gamemsg.on { display:flex; position:absolute; inset:0; align-items:center; justify-content:center; padding:40px; text-align:center; font-size:26px; line-height:1.6; color:#e8ecf1; background:rgba(0,0,0,.6); white-space:pre-wrap; }
+/* contents fill the panel */
+#stage.onstage #p_score > .inner { container-type:size; justify-content:center; }
+#stage.onstage .sc-grid { display:flex; flex-direction:column; gap:7px; flex:none; }
+/* natural heights (the text-fitting measures them; a squeezed block would always look as if it fits) */
+#stage.onstage #p_players .inner > * { flex:none; }
+/* a wide, low box: the time and counts on the left, players and special on the right */
+@container (min-aspect-ratio: 5/2) {
+  .sc-grid { display:grid !important; grid-template-columns:minmax(0, 1.15fr) minmax(0, 1fr); grid-template-areas:"head head" "main alive" "main sp" "kd kd" "post post"; column-gap:20px; row-gap:6px; align-items:center; }
+  .sc-grid .sc-head { grid-area:head; }
+  .sc-grid .sc-main { grid-area:main; }
+  .sc-grid .sc-alive { grid-area:alive; }
+  .sc-grid .sc-sp { grid-area:sp; }
+  .sc-grid .sc-kd { grid-area:kd; }
+  .sc-grid .sc-post { grid-area:post; }
+}
+#stage.onstage .sc .sc-head { font-size:14px; color:#c9d1da; }
+#stage.onstage .sc .timer, #stage.onstage .score .n { font-size:34px; }
+#stage.onstage .spbar { width:120px; height:12px; }
+#stage.onstage #p_flow > .inner { display:grid; grid-template-columns:auto 1fr; grid-template-rows:auto minmax(0, 1fr); column-gap:16px; }
+#stage.onstage #p_flow h2 { grid-row:1; grid-column:1; margin-bottom:4px; white-space:nowrap; }
+#stage.onstage #p_flow .legend { grid-row:1; grid-column:2; justify-content:flex-end; margin:0 0 4px; align-self:center; }
+#stage.onstage #p_flow.no-title .legend { grid-column:1 / -1; justify-content:flex-start; }
+#stage.onstage #flow { grid-row:2; grid-column:1 / -1; width:100%; height:100%; min-height:0; }
+#stage.onstage #map { flex:1 1 auto; min-height:0; background:transparent; }
+#stage.onstage #map svg.stage { width:100%; height:100%; }
+#stage.onstage .tablewrap { flex:1 1 auto; min-height:0; overflow:hidden; }
+#stage.onstage #advice_list { flex:1 1 auto; min-height:0; max-height:none; overflow:hidden; font-size:14px; }
+/* on the stage the evaluation has a fixed box: fewer lines when it is short, and once the battle
+   is over the scoreboard review takes the factors' and the swings' place */
+#stage.onstage #p_eval > .inner { container-type:size; }
+#stage.onstage .ev.final #ev_factors, #stage.onstage .ev.final #ev_swings { display:none; }
+@container (max-height: 380px) { .ev.final #ev_curve { display:none; } .ev-review td, .ev-review th { line-height:1.25; } }
+@container (max-height: 300px) { .ev.final .ev-top { display:none; } }
+@container (max-height: 330px) { .ev-swings li:nth-child(n+3) { display:none; } .ev-review .head span:not(:last-child) { display:none; } }
+@container (max-height: 270px) { .ev-swings li:nth-child(n+2) { display:none; } .ev .ev-num { font-size:28px; } }
+@container (max-height: 220px) { .ev-swings { display:none; } .ev-factors .lab .d { display:none; } }
+
+/* the editor's handles (the stage is scaled down: --inv keeps them a fixed size on screen) */
+body.page-layout .panel > .inner, body.editing .panel > .inner { pointer-events:none; }
+.ed-frame { position:absolute; inset:0; z-index:3; border:calc(2px * var(--inv,1)) dashed rgba(255,255,255,.4); cursor:move; touch-action:none; }
+.panel.sel .ed-frame { border-style:solid; border-color:var(--accent); background:rgba(124,192,255,.07); }
+.ed-label { position:absolute; left:0; top:0; background:rgba(0,0,0,.82); color:#fff; font-size:calc(13px * var(--inv,1)); padding:calc(2px * var(--inv,1)) calc(8px * var(--inv,1)); border-bottom-right-radius:calc(6px * var(--inv,1)); pointer-events:none; white-space:nowrap; display:none; }
+.ed-frame:hover .ed-label, .panel.sel .ed-label { display:block; }
+.panel.sel .ed-label { background:#0b3a66; }
+.ed-warn { position:absolute; left:0; bottom:0; background:#a32121; color:#fff; font-size:calc(12px * var(--inv,1)); padding:calc(2px * var(--inv,1)) calc(8px * var(--inv,1)); border-top-right-radius:calc(6px * var(--inv,1)); pointer-events:none; white-space:nowrap; display:none; }
+.panel.overflow .ed-warn { display:block; }
+.ed-h { position:absolute; width:calc(14px * var(--inv,1)); height:calc(14px * var(--inv,1)); background:var(--accent); border:calc(2px * var(--inv,1)) solid #fff; border-radius:calc(3px * var(--inv,1)); display:none; transform:translate(-50%,-50%); }
+.panel.sel .ed-h { display:block; }
+.ed-h.nw { left:0; top:0; cursor:nwse-resize; } .ed-h.n { left:50%; top:0; cursor:ns-resize; } .ed-h.ne { left:100%; top:0; cursor:nesw-resize; }
+.ed-h.w { left:0; top:50%; cursor:ew-resize; } .ed-h.e { left:100%; top:50%; cursor:ew-resize; }
+.ed-h.sw { left:0; top:100%; cursor:nesw-resize; } .ed-h.s { left:50%; top:100%; cursor:ns-resize; } .ed-h.se { left:100%; top:100%; cursor:nwse-resize; }
+.ed-guide { position:absolute; z-index:50; background:#ff4fd8; pointer-events:none; }
+.ed-guide.v { top:0; bottom:0; width:calc(1px * var(--inv,1)); }
+.ed-guide.h { left:0; right:0; height:calc(1px * var(--inv,1)); }
+.ed-size { position:absolute; right:0; bottom:0; background:rgba(0,0,0,.78); color:#fff; font-size:calc(12px * var(--inv,1)); padding:calc(1px * var(--inv,1)) calc(6px * var(--inv,1)); pointer-events:none; display:none; font-variant-numeric:tabular-nums; }
+.panel.sel .ed-size { display:block; }
+
+/* the editor's side: what to show, the selected panel, the input, how to put it into OBS */
+#editor { position:fixed; right:0; top:var(--bar, calc(50px * var(--fs))); bottom:0; width:380px; overflow-y:auto; background:var(--panel); border-left:1px solid var(--line); padding:14px 16px 40px; font-size:13.5px; }
+body.page-layout #editor { width:calc(380px * var(--fs)); padding:0; }
+body.page-layout #editor > * { zoom:var(--fs); }
+body.page-layout #editor > :first-child { padding-top:14px; }
+body.page-layout #editor > * { padding-left:16px; padding-right:16px; }
+body.page-layout #editor > :last-child { padding-bottom:40px; }
+#editor h1 { font-size:18px; margin:0 0 2px; }
+#editor h2 { font-size:14px; color:var(--fg); margin:20px 0 8px; padding-top:14px; border-top:1px solid var(--line); letter-spacing:0; font-weight:700; }
+#editor h3 { font-size:12.5px; color:var(--dim); margin:14px 0 6px; font-weight:600; }
+#editor .saved { font-size:12.5px; color:var(--dim); min-height:1.5em; }
+#editor .saved.ok { color:var(--ok); }
+#editor .saved.bad { color:var(--bad); }
+#editor .presets { display:grid; gap:6px; }
+#editor .presets button { justify-content:flex-start; text-align:left; }
+#editor ul.plist { list-style:none; margin:0; padding:0; }
+#editor ul.plist li { display:grid; grid-template-columns:auto 1fr; align-items:start; gap:2px 8px; padding:4px 6px; border-radius:6px; }
+#editor ul.plist li.sel { background:#1b3149; }
+#editor ul.plist li input { margin-top:5px; }
+#editor ul.plist li button { min-height:0; display:block; width:100%; text-align:left; padding:3px 6px; border:0; background:transparent; font-weight:600; justify-content:flex-start; }
+#editor ul.plist li button:hover { background:var(--raised); }
+#editor ul.plist li label { display:block; padding:3px 6px; color:var(--dim); font-size:13.5px; font-weight:500; line-height:1.2; cursor:pointer; }
+#editor ul.plist li small { display:block; color:var(--dim); font-size:12px; font-weight:400; }
+#editor .grid2 { display:grid; grid-template-columns:auto 1fr auto 1fr; gap:6px 8px; align-items:center; }
+#editor input[type=number] { width:100%; min-height:28px; }
+#editor .slider { display:grid; grid-template-columns:92px 1fr 48px; gap:8px; align-items:center; margin-top:6px; }
+#editor .slider input { width:100%; }
+#editor .slider span:last-child { text-align:right; font-variant-numeric:tabular-nums; }
+#editor .opts { display:flex; flex-wrap:wrap; gap:4px 14px; margin-top:8px; }
+#editor .btns, #editor .tools2 { display:flex; gap:8px; margin-top:10px; flex-wrap:wrap; }
+#editor select { width:100%; }
+#editor label.blk { display:block; margin:8px 0 3px; color:var(--dim); font-size:12.5px; }
+#editor .radio { display:flex; flex-direction:column; gap:4px; }
+#editor ol { margin:4px 0 0; padding-left:20px; line-height:1.6; }
+#editor .url { display:flex; gap:6px; align-items:center; margin:4px 0; }
+#editor .url code { flex:1; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; user-select:all; }
+#editor .live { margin-top:6px; font-size:12.5px; }
+#editor .live.on { color:var(--ok); }
+#editor .live.off { color:var(--warn); }
+#editor .hint { color:var(--dim); font-size:12.5px; margin-top:6px; line-height:1.5; }
+#editor .hint.bad { color:var(--bad); }
+#editor .none { color:var(--dim); }
+#editor textarea { width:100%; min-height:64px; font:12px/1.4 ui-monospace, Consolas, monospace; resize:vertical; }
+#editor .msg { font-size:12.5px; }
+@media (max-width: 900px) {
+  /* a narrow window: the stage on top, the settings under it */
+  body.page-layout { overflow:auto; }
+  body.page-layout #viewport { position:relative; left:auto; right:auto; top:auto; bottom:auto; height:56vw; }
+  #editor { position:static; width:auto; border-left:0; border-top:1px solid var(--line); }
+}
+
+/* the stream page edited in place (OBS: Interact) */
+#obsbar { position:fixed; right:12px; top:12px; z-index:30; }
+#obsbar button { background:rgba(22,27,34,.94); border-color:var(--accent); padding:8px 14px; font-size:14px; }
+body.page-stream #editor { top:0; z-index:40; box-shadow:-8px 0 24px rgba(0,0,0,.5); background:rgba(22,27,34,.97); }
+body.page-stream #editor.left { right:auto; left:0; border-left:0; border-right:1px solid var(--line); box-shadow:8px 0 24px rgba(0,0,0,.5); }
+body.page-stream:not(.editing) .ed-frame, body.page-stream:not(.editing) #editor { display:none; }

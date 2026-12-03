@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-vR6J03s80lOUKxypze6jDJu6Ff6twf4voh7cQ+FSLWg='; style-src 'self' 'unsafe-inline'; img-src 'self' blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="スプラトゥーン3の試合を画面から読み取り、試合の振り返りと配信用の画面を作る、非公式のファンメイドツールです。映像・録画・戦績はこのブラウザーの中だけで処理します。">
+<title>配信画面 - s3 analyzer</title>
+<script type="application/json" id="texts-en">{"title":"Stream layout - s3 analyzer","app.name":"s3 analyzer","nav.about":"About","nav.insights":"Win/loss analysis","nav.label":"Pages","nav.lang":"Language","nav.live":"Live analysis","nav.review":"Recording review","nav.skip":"Skip to content","nav.stream":"Stream layout","nav.textsize":"Text size"}</script>
+<script data-from="head.js">
+(function () {
+  var q = new URLSearchParams(location.search);
+  var old = q.get("layout");
+  if ((old === "stream" || old === "edit") && /(^|\/)(index\.html)?$/.test(location.pathname)) {
+    q.delete("layout");
+    var rest = q.toString();
+    location.replace((old === "stream" ? "./stream.html" : "./layout.html") + (rest ? "?" + rest : ""));
+    return;
+  }
+  var lang = "";
+  try {
+    var z = +localStorage.getItem("s3.textsize");
+    if (z > 0) document.documentElement.style.setProperty("--fs", String(z));
+    lang = localStorage.getItem("s3.lang") || "";
+  } catch (e) { /* no storage: the default size */ }
+  var pre = self.__s3pre = {};
+  var ask = function (rel) {
+    try {
+      var url = new URL(rel, location.href).href;
+      pre[url] = fetch(url, { cache: "no-cache" });
+      pre[url].catch(function () { /* the module asks again */ });
+    } catch (e) { /* the module asks itself */ }
+  };
+  ask("./locales/ja.json");
+  ask("./locales/en.json");
+  ask("./locales/index.json");
+  ask("./data/manifest.json");
+  lang = (q.get("lang") || lang).toLowerCase();
+  if (lang && lang !== "ja" && lang !== "en" && /^[a-z0-9-]{2,12}$/.test(lang)) ask("./locales/" + lang + ".json");
+  var box = document.getElementById("texts-en");
+  if (box && (lang || ((navigator.language || "ja").toLowerCase().indexOf("ja") === 0 ? "ja" : "en")) === "en") {
+    try {
+      var en = JSON.parse(box.textContent);
+      var ATTRS = [["data-i18n-label", "aria-label"], ["data-i18n-title", "title"], ["data-i18n-alt", "alt"]];
+      var put = function (el) {
+        var id = el.getAttribute("data-i18n");
+        if (id && typeof en[id] === "string" && el.textContent !== en[id]) el.textContent = en[id];
+        for (var i = 0; i < ATTRS.length; i++) {
+          id = el.getAttribute(ATTRS[i][0]);
+          if (id && typeof en[id] === "string" && el.getAttribute(ATTRS[i][1]) !== en[id]) el.setAttribute(ATTRS[i][1], en[id]);
+        }
+      };
+      var met = function (node) {
+        if (node.nodeType === 3) { if (node.parentNode && node.parentNode.nodeType === 1) put(node.parentNode); return; }
+        if (node.nodeType !== 1) return;
+        put(node);
+        var inner = node.querySelectorAll("[data-i18n],[data-i18n-label],[data-i18n-title],[data-i18n-alt]");
+        for (var i = 0; i < inner.length; i++) put(inner[i]);
+      };
+      document.documentElement.lang = "en";
+      if (typeof en.title === "string") document.title = en.title;
+      var reading = new MutationObserver(function (list) {
+        for (var i = 0; i < list.length; i++) {
+          if (list[i].type === "characterData") met(list[i].target);
+          else for (var k = 0; k < list[i].addedNodes.length; k++) met(list[i].addedNodes[k]);
+        }
+      });
+      reading.observe(document.documentElement, { childList: true, subtree: true, characterData: true });
+      document.addEventListener("DOMContentLoaded", function () { reading.disconnect(); });
+    } catch (e) { /* the modules put the texts in when the catalog is there */ }
+  }
+})();
+</script>
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./ui.css">
+<link rel="stylesheet" href="./panels.css">
+<!-- modules: what layout_page.js imports, asked for together (tools/pages.mjs writes this list) -->
+<link rel="modulepreload" href="./features.js">
+<link rel="modulepreload" href="./shell.js">
+<link rel="modulepreload" href="./dom.js">
+<link rel="modulepreload" href="./i18n.js">
+<link rel="modulepreload" href="./dashboard.js">
+<link rel="modulepreload" href="./panels.js">
+<link rel="modulepreload" href="./layout_model.js">
+<link rel="modulepreload" href="./stage.js">
+<link rel="modulepreload" href="./layout_store.js">
+<link rel="modulepreload" href="./link.js">
+<link rel="modulepreload" href="./env.js">
+<link rel="modulepreload" href="./editor.js">
+<link rel="modulepreload" href="./tags.js">
+<link rel="modulepreload" href="./dash_base.js">
+<link rel="modulepreload" href="./dash_battle.js">
+<link rel="modulepreload" href="./dash_flow.js">
+<link rel="modulepreload" href="./dash_map.js">
+<link rel="modulepreload" href="./dash_gear.js">
+<link rel="modulepreload" href="./dash_players.js">
+<link rel="modulepreload" href="./dash_deaths.js">
+<link rel="modulepreload" href="./dash_score.js">
+<link rel="modulepreload" href="./dash_eval.js">
+<link rel="modulepreload" href="./dash_session.js">
+<link rel="modulepreload" href="./zip.js">
+<link rel="modulepreload" href="./engine.js">
+<link rel="modulepreload" href="./data.js">
+<!-- /modules -->
+</head>
+<body class="page-layout" data-page="layout">
+<header class="appbar">
+  <a class="skip" href="#main" data-i18n="nav.skip">本文へ移動</a>
+  <a class="brand" href="./" data-page="./"><img src="./icon.svg" alt="" width="22" height="22"><span data-i18n="app.name">s3 analyzer</span></a>
+  <nav aria-label="ページ" data-i18n-label="nav.label">
+    <a href="./live.html" data-page="live.html" data-nav="live" data-i18n="nav.live">ライブ解析</a>
+    <a href="./layout.html" data-page="layout.html" data-nav="layout" data-i18n="nav.stream">配信画面</a>
+    <a href="./review.html" data-page="review.html" data-nav="review" data-i18n="nav.review">録画の振り返り</a>
+    <a href="./insights.html" data-page="insights.html" data-nav="insights" data-i18n="nav.insights">勝敗の分析</a>
+  </nav>
+  <div class="end">
+    <label class="vh" for="lang" data-i18n="nav.lang">表示言語</label>
+    <select id="lang"></select>
+    <label class="vh" for="textsize" data-i18n="nav.textsize">文字の大きさ</label>
+    <select id="textsize"></select>
+    <a href="./about.html" data-page="about.html" data-nav="about" data-i18n="nav.about">このサイトについて</a>
+  </div>
+  <p class="texts-failed" id="texts_failed" role="alert" hidden><span lang="ja" data-ja="nav.texts_failed">文字を読み込めませんでした。ページを読み込み直してください。</span> <span lang="en" data-en="nav.texts_failed">Texts could not be loaded. Reload the page.</span></p>
+</header>
+<main id="main">
+  <noscript><p class="intro">このサイトを使うには JavaScript を有効にしてください。 / This site needs JavaScript.</p></noscript>
+  <div id="viewport"><div id="stage" class="onstage"></div></div>
+  <aside id="editor" aria-labelledby="ed_title"></aside>
+</main>
+<script type="module" src="./layout_page.js"></script>
+</body>
+</html>
