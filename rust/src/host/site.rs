@@ -25,6 +25,14 @@ use serde_json::{json, Value};
 /// JSON files at least this large are stored compressed.
 const GZIP_FROM: u64 = 256 << 10;
 
+/// The response headers a host is asked to add (`_headers`, read by Cloudflare and Netlify): the two
+/// that make every file cross-origin isolated, and `no-transform` on the pages (why: where the
+/// file is written). The second rule is for the address without a file name, the third for the
+/// pages by their names.
+const HEADERS: &[u8] = b"/*\n  Cross-Origin-Opener-Policy: same-origin\n  Cross-Origin-Embedder-Policy: require-corp\n\
+/\n  Cache-Control: public, max-age=0, must-revalidate, no-transform\n\
+/*.html\n  Cache-Control: public, max-age=0, must-revalidate, no-transform\n";
+
 /// The largest file a site holds unless told otherwise: under Cloudflare Pages' 25 MiB a file.
 pub const MAX_FILE_DEFAULT: u64 = 24 << 20;
 
@@ -531,8 +539,12 @@ pub fn build(app: &Path, data: &Path, out: &Path, opts: &BuildOptions) -> Result
     std::fs::write(out.join(".nojekyll"), b"")?;
     written.insert(PathBuf::from(".nojekyll"));
     // Cloudflare Pages and Netlify read their response headers from this file: the two headers that
-    // make the pages cross-origin isolated (hosts without such a file get them from `sw.js`)
-    std::fs::write(out.join("_headers"), b"/*\n  Cross-Origin-Opener-Policy: same-origin\n  Cross-Origin-Embedder-Policy: require-corp\n")?;
+    // make the pages cross-origin isolated (hosts without such a file get them from `sw.js`).
+    // The pages also say `no-transform`: a host's proxy may otherwise rewrite the HTML it passes on
+    // (Cloudflare adds its Web Analytics script to every page of a zone that has it on; the pages'
+    // content policy refuses that script, which leaves an error in the console of every page).
+    // Only the pages: the same word on the scripts and the data would stop the proxy compressing them.
+    std::fs::write(out.join("_headers"), HEADERS)?;
     written.insert(PathBuf::from("_headers"));
     // The site's address without a file name opens the home page. Hosts that serve files by their
     // exact names only (Cloudflare Workers with `html_handling: "none"`, see wrangler.jsonc) answer
@@ -646,7 +658,12 @@ mod tests {
         assert_eq!(r.app_files, 8);
         assert!(out.join("index.html").is_file() && out.join("pkg/s3_web_bg.wasm").is_file());
         // the files hosts read: headers, the home page at the bare address, no Jekyll
-        assert!(out.join("_headers").is_file() && out.join(".nojekyll").is_file());
+        assert!(out.join(".nojekyll").is_file());
+        let headers = std::fs::read_to_string(out.join("_headers")).unwrap();
+        assert!(headers.starts_with("/*\n  Cross-Origin-Opener-Policy: same-origin\n  Cross-Origin-Embedder-Policy: require-corp\n"));
+        // the pages, and only they, are kept from being rewritten on the way
+        assert_eq!(headers.matches("no-transform").count(), 2);
+        assert!(headers.contains("\n/\n  Cache-Control:") && headers.contains("\n/*.html\n  Cache-Control:"));
         assert_eq!(std::fs::read(out.join("_redirects")).unwrap(), b"/ /index.html 200\n");
         assert!(!out.join("test").exists() && !out.join("pkg/s3_web.d.ts").exists() && !out.join("old.txt").exists());
         // large JSON compressed, private files never copied, drawings renamed and the index with them

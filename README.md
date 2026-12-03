@@ -497,6 +497,10 @@ localhost でしか使えません)。
   `tools/serve.mjs` と同じ動き)。この設定ではアドレスの末尾が `/` のとき 404 になるので、`s3 site build` が
   `dist/_redirects` に `/ /index.html 200` を書き、ドメインの直下でホームを出します。`*.workers.dev` と版ごとの
   プレビューのアドレスは切ってあります(ブラウザーの保存はアドレスごとなので、記録が分かれて見えないように)。
+  `dist/_headers` はページ(HTML)に `Cache-Control: … no-transform` も付けます。このドメインは Cloudflare の
+  Web Analytics が全ページに計測用のスクリプトを自動で差し込む設定で、ページのコンテンツ セキュリティ ポリシーが
+  それを止めるため、どのページのコンソールにもエラーが 1 つ出ていました。`no-transform` があると Cloudflare は
+  ページを書き換えません(スクリプトとデータには付けません: 付けると圧縮もされなくなるため)。
 - **公開しているソース**: <https://github.com/ikuto32/s3-analyzer>。載せるのは `main` のファイルだけで、履歴は
   載せません(履歴はリポジトリが非公開だったあいだに書いたもので、一度公開すると取り消せないため)。`main` のうち
   `private/`(公開しないメモ)と `tools/archives.py` も載せません(`tools/publish.mjs` の `PRIVATE`)。公開のたびに、
