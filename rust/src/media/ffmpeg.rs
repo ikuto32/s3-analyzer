@@ -102,6 +102,16 @@ pub struct DecodeOptions {
     pub threads: usize,
 }
 
+/// The width frames larger than 1080p are read at when no width is asked for: the browser reads every
+/// recording at 1280x720, and the readers' pixel rules (the glyph reader's outline and shadow radii,
+/// blob sizes) are set for 720p and 1080p. A 4K recording read at its own size lost its timer,
+/// counts and intro text (2026-12-04: no battle found in a 4K60 AV1 OBS recording).
+pub const READ_WIDTH: usize = 1280;
+
+fn above_1080p(w: usize, h: usize) -> bool {
+    w > 1920 || h > 1080
+}
+
 /// A rectangle (x, y, w, h in source pixels) cut out of every decoded frame before any scaling, for
 /// the whole process (`s3 analyze --crop`): a recording of the stream page (the OBS output) has the
 /// game in its panel, not across the frame. The position pass decodes the same video again, so it
@@ -147,7 +157,8 @@ impl VideoSource {
             Some((_, _, cw, ch)) => (cw.min(info.width), ch.min(info.height)),
             None => (info.width, info.height),
         };
-        if let Some(tw) = o.width {
+        let width = o.width.or_else(|| above_1080p(w, h).then_some(READ_WIDTH));
+        if let Some(tw) = width {
             if tw < w {
                 h = ((h as f64 * tw as f64 / w as f64).round() as usize) / 2 * 2;
                 w = tw;
@@ -159,7 +170,7 @@ impl VideoSource {
         };
         let mut last_err = None;
         for mode in modes {
-            match Self::spawn(path, o, mode, w, h, o.width.is_some(), info.fps) {
+            match Self::spawn(path, o, mode, w, h, width.is_some(), info.fps) {
                 Ok(mut src) => {
                     // probe the first frame so a failing hwaccel falls back immediately
                     if src.peek_ready() {
